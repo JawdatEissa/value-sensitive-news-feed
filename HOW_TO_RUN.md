@@ -33,11 +33,13 @@ cd C:\Users\Incre\OneDrive\Desktop\CMPT419_Project\value-news-feed
 ```
 
 **Verify you're in the right place:**
+
 ```powershell
 dir
 ```
 
 **You should see:**
+
 - `app.py`
 - `classifier.py`
 - `data_loader.py`
@@ -54,9 +56,11 @@ dir
 **Expected output:** Your prompt should now show `(venv)` at the start
 
 **If you get an error about execution policy:**
+
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
+
 Then try activating again.
 
 ### 1.4 Verify Dependencies
@@ -66,12 +70,14 @@ pip list | findstr "streamlit transformers torch pandas"
 ```
 
 **You should see:**
+
 - streamlit (version ~1.51.0)
 - transformers (version ~4.57.0)
 - torch (version ~2.9.0)
 - pandas (version ~2.3.0)
 
 **If anything is missing:**
+
 ```powershell
 pip install -r requirements.txt
 ```
@@ -88,11 +94,13 @@ pip install -r requirements.txt
 ### 2.1 Test Data Loader (5 minutes)
 
 **Run the test:**
+
 ```powershell
 python data_loader.py
 ```
 
 **Expected Output:**
+
 ```
 ============================================================
 Testing Data Loader Module
@@ -112,6 +120,7 @@ First article:
 ```
 
 **What to check:**
+
 - ✅ No errors appear
 - ✅ 5 mock articles are displayed
 - ✅ Each article has title, source, description
@@ -119,6 +128,7 @@ First article:
 **Test with your NewsAPI key (optional):**
 
 When prompted, paste your API key (get one free at https://newsapi.org):
+
 ```
 Enter NewsAPI key (or press Enter to skip): [YOUR_KEY_HERE]
 ```
@@ -133,16 +143,19 @@ If you don't have a key, just press Enter to skip.
 
 **⚠️ IMPORTANT:** This will download ~1.6GB BART model on first run.  
 Make sure you have:
+
 - Internet connection
 - 2GB free disk space
 - 5-10 minutes for download
 
 **Run the test:**
+
 ```powershell
 python classifier.py
 ```
 
 **Expected Output (First Time):**
+
 ```
 ============================================================
 Testing Value Scoring Engine
@@ -197,6 +210,7 @@ based on user values - this is DATA-CENTRIC AI in action!
 ```
 
 **What to check:**
+
 - ✅ Model downloads successfully (first time only)
 - ✅ All 3 articles are scored
 - ✅ Scores are between 0 and 100
@@ -217,11 +231,13 @@ based on user values - this is DATA-CENTRIC AI in action!
 ### 3.1 Launch Streamlit App
 
 **Run:**
+
 ```powershell
 streamlit run app.py
 ```
 
 **Expected Output:**
+
 ```
   You can now view your Streamlit app in your browser.
 
@@ -232,17 +248,20 @@ streamlit run app.py
 Your browser should **automatically open** to the app.
 
 **If browser doesn't open:**
+
 - Manually go to: http://localhost:8501
 
 ### 3.2 Initial UI Check (2 minutes)
 
 **What you should see:**
 
-1. **Header:** 
+1. **Header:**
+
    - "📰 Value-Sensitive News Feed"
    - Subtitle: "Beyond Engagement: Rank news by your values, not clicks"
 
 2. **Sidebar (left):**
+
    - "⚙️ Controls"
    - API Key input field
    - Topic search field (default: "Technology")
@@ -279,6 +298,7 @@ Your browser should **automatically open** to the app.
 2. **Model loads:** "🤖 Scoring 10 articles with AI model..." (takes 10-30 seconds)
 3. **Success message:** "✅ Successfully scored 10 articles!"
 4. **Summary metrics appear:**
+
    - Total Articles: 10
    - Avg Score: ~50/100
    - Top Priority: (varies)
@@ -290,6 +310,7 @@ Your browser should **automatically open** to the app.
    - Articles are ranked by weighted score
 
 **What to check:**
+
 - ✅ 10 articles are displayed
 - ✅ Each article has a score (0-100)
 - ✅ Value breakdown bars are visible
@@ -305,6 +326,7 @@ Your browser should **automatically open** to the app.
 2. **Move all other sliders to 0**
 
 **Expected behavior:**
+
 - Articles **instantly re-rank** (< 1 second)
 - Articles with high "Optimistic" scores move to top
 - Score badges update immediately
@@ -316,11 +338,13 @@ Your browser should **automatically open** to the app.
 2. **Move "Optimistic" to 0**
 
 **Expected behavior:**
+
 - Different articles move to top
 - Articles about disasters/warnings rank higher
 - Re-ranking is instant
 
 **Test all sliders:**
+
 - Adjust each slider individually
 - Confirm articles re-rank each time
 - Confirm it's instantaneous (no delay)
@@ -340,10 +364,12 @@ Your browser should **automatically open** to the app.
 3. Click "📥 Download as CSV"
 
 **Expected behavior:**
+
 - File downloads: `news_ranked_Technology_YYYYMMDD_HHMMSS.csv`
 - Open it in Excel or text editor
 
 **CSV should contain:**
+
 - Rank, Title, Source, URL, Weighted Score
 - Individual value scores (Optimistic, Educational, Urgent, Controversial)
 
@@ -363,6 +389,7 @@ Your browser should **automatically open** to the app.
 #### Part A: Optimistic Configuration
 
 **Setup:**
+
 1. In sidebar, set Topic: **"Climate Change"**
 2. Set sliders:
    - Optimistic: **100**
@@ -375,6 +402,7 @@ Your browser should **automatically open** to the app.
 **Data Collection:**
 
 **📸 Screenshot 1:** Full page showing top 5 articles
+
 - **Filename:** `assets/experiment1_optimistic_full.png`
 - **What to capture:** Header, sliders, top 5 article cards with scores
 
@@ -382,19 +410,21 @@ Your browser should **automatically open** to the app.
 
 Create a table like this:
 
-| Rank | Article Title | Source | Weighted Score | Opt | Edu | Urg | Con |
-|------|---------------|--------|----------------|-----|-----|-----|-----|
-| 1 | [Copy title] | [Source] | [Score] | [%] | [%] | [%] | [%] |
-| 2 | ... | ... | ... | ... | ... | ... | ... |
-| 3 | ... | ... | ... | ... | ... | ... | ... |
-| 4 | ... | ... | ... | ... | ... | ... | ... |
-| 5 | ... | ... | ... | ... | ... | ... | ... |
+| Rank | Article Title | Source   | Weighted Score | Opt | Edu | Urg | Con |
+| ---- | ------------- | -------- | -------------- | --- | --- | --- | --- |
+| 1    | [Copy title]  | [Source] | [Score]        | [%] | [%] | [%] | [%] |
+| 2    | ...           | ...      | ...            | ... | ... | ... | ... |
+| 3    | ...           | ...      | ...            | ... | ... | ... | ... |
+| 4    | ...           | ...      | ...            | ... | ... | ... | ... |
+| 5    | ...           | ...      | ...            | ... | ... | ... | ... |
 
 **Observations to note:**
+
 - What themes dominate the top results? (solutions, innovations, positive developments?)
 - Are there any disaster/warning articles? If so, what rank?
 
 **📥 Export CSV:**
+
 - Click "Download as CSV"
 - **Filename:** `experiment1_climate_optimistic.csv`
 - Save to `assets/` folder
@@ -404,6 +434,7 @@ Create a table like this:
 #### Part B: Urgent Configuration
 
 **Setup:**
+
 1. **DO NOT re-fetch news** (use same articles)
 2. Adjust sliders:
    - Optimistic: **0**
@@ -412,12 +443,14 @@ Create a table like this:
    - Controversial: **0**
 
 **Watch what happens:**
+
 - Articles should **instantly re-rank**
 - No loading spinner (proves it's not re-running AI)
 
 **Data Collection:**
 
 **📸 Screenshot 2:** Full page showing top 5 articles
+
 - **Filename:** `assets/experiment1_urgent_full.png`
 
 **📋 Record in Notebook:**
@@ -425,11 +458,13 @@ Create a table like this:
 Same table format as Part A.
 
 **Observations to note:**
+
 - What themes dominate now? (crises, warnings, urgent calls to action?)
 - Are any articles from Part A's top 5 still in top 5?
 - **KEY FINDING:** Note any article that ranked high in Part A but low in Part B (or vice versa)
 
 **📥 Export CSV:**
+
 - **Filename:** `experiment1_climate_urgent.csv`
 
 ---
@@ -441,17 +476,19 @@ Same table format as Part A.
 **Create a comparison table:**
 
 | Article Title | Rank (Opt=100) | Rank (Urg=100) | Change |
-|---------------|----------------|----------------|--------|
-| Article A | 1 | 15 | ↓14 |
-| Article B | 12 | 2 | ↑10 |
-| ... | ... | ... | ... |
+| ------------- | -------------- | -------------- | ------ |
+| Article A     | 1              | 15             | ↓14    |
+| Article B     | 12             | 2              | ↑10    |
+| ...           | ...            | ...            | ...    |
 
 **Key metrics to calculate:**
+
 - How many articles moved by 5+ positions?
 - Which article had the largest rank change?
 - Average rank change?
 
 **Key insight for report:**
+
 > "Article '[TITLE]' ranked #[X] under Optimistic=100 but #[Y] under Urgent=100, demonstrating that 'good data' is relative to evaluation criteria (Mazumder et al., 2023)."
 
 ✅ **Experiment 1 Complete!**
@@ -471,14 +508,17 @@ Same table format as Part A.
 #### Part A: Baseline (Balanced)
 
 **Setup:**
+
 1. Set all sliders to **50** (balanced)
 
 **Data Collection:**
 
 **📸 Screenshot 3:** Top 10 articles
+
 - **Filename:** `assets/experiment2_baseline.png`
 
 **📋 Record headlines:**
+
 - Copy all 10 article titles
 - Note which ones seem sensationalist vs. educational
 - Sensationalist patterns: "You won't believe...", "SHOCKING", "This one trick...", question-based clickbait
@@ -488,6 +528,7 @@ Same table format as Part A.
 #### Part B: Educational Priority
 
 **Setup:**
+
 1. Adjust sliders:
    - Optimistic: **0**
    - Educational: **100**
@@ -499,25 +540,29 @@ Same table format as Part A.
 **Data Collection:**
 
 **📸 Screenshot 4:** Top 10 articles (after re-ranking)
+
 - **Filename:** `assets/experiment2_educational.png`
 
 **📋 Create comparison table:**
 
-| Article Title | Rank (Baseline) | Rank (Edu=100) | Type | Change |
-|---------------|-----------------|----------------|------|--------|
-| "You Won't Believe..." | 3 | 15 | Clickbait | ↓12 |
-| "Understanding AI: A Guide" | 8 | 1 | Educational | ↑7 |
-| ... | ... | ... | ... | ... |
+| Article Title               | Rank (Baseline) | Rank (Edu=100) | Type        | Change |
+| --------------------------- | --------------- | -------------- | ----------- | ------ |
+| "You Won't Believe..."      | 3               | 15             | Clickbait   | ↓12    |
+| "Understanding AI: A Guide" | 8               | 1              | Educational | ↑7     |
+| ...                         | ...             | ...            | ...         | ...    |
 
 **Observations:**
+
 - Which article types rose to top? (explainers, guides, tutorials?)
 - Which dropped? (sensational, vague, curiosity-gap headlines?)
 - Are there any surprises?
 
 **📥 Export CSV:**
+
 - **Filename:** `experiment2_tech_educational.csv`
 
 **Key insight for report:**
+
 > "When Educational=100, sensationalist headlines like '[TITLE]' dropped from rank #[X] to #[Y], while explanatory content like '[TITLE]' rose from #[A] to #[B]. This demonstrates value-sensitive filtering in action, contrasting with Zhu et al.'s argument that algorithms should serve user intent (learning) not impulse (curiosity)."
 
 ✅ **Experiment 2 Complete!**
@@ -543,6 +588,7 @@ Same table format as Part A.
 9. Note top article's value scores
 
 **What to check:**
+
 - Do solution-oriented articles consistently score high on "Optimistic"?
 - Do explainer articles consistently score high on "Educational"?
 - Any anomalies?
@@ -655,16 +701,19 @@ assets/
 **Add annotations:**
 
 **For experiment1_optimistic_full.png:**
+
 - Draw arrow pointing to top article: "Ranks #1: Solution-focused"
 - Draw arrow to sliders: "Optimistic=100, others=0"
 - Highlight the score: "Score: 85/100"
 
 **For experiment1_urgent_full.png:**
+
 - Draw arrow: "Ranks #1: Crisis-focused"
 - Circle slider showing "Urgent=100"
 - Note: "Same data, different ranking!"
 
 **Save annotated versions:**
+
 - `experiment1_optimistic_annotated.png`
 - `experiment1_urgent_annotated.png`
 - etc.
@@ -678,6 +727,7 @@ assets/
 ### Problem: "streamlit: command not found"
 
 **Solution:**
+
 ```powershell
 # Make sure venv is activated
 .\venv\Scripts\Activate.ps1
@@ -691,6 +741,7 @@ pip install streamlit
 ### Problem: "Model download failed"
 
 **Solution:**
+
 1. Check internet connection
 2. Check you have 2GB free disk space:
    ```powershell
@@ -706,10 +757,12 @@ pip install streamlit
 ### Problem: "App is very slow"
 
 **Expected behavior:**
+
 - First fetch: 20-30 seconds (model loads + scores articles)
 - Slider changes: < 1 second (just math)
 
 **If slower:**
+
 - Close other applications
 - Use mock data (faster, no API needed)
 - Reduce max_articles to 5 in data_loader.py (line 115)
@@ -719,11 +772,13 @@ pip install streamlit
 ### Problem: "Articles not re-ranking when I move sliders"
 
 **Check:**
+
 1. Did you click "Fetch & Score News" first?
 2. Are articles displayed below sliders?
 3. Try moving slider all the way to 0 or 100 (subtle changes might not be visible)
 
 **If still broken:**
+
 - Refresh browser (F5)
 - Stop Streamlit (Ctrl+C) and restart
 
@@ -732,6 +787,7 @@ pip install streamlit
 ### Problem: "No articles found for topic"
 
 **Solution:**
+
 1. Use mock data mode (leave API key blank)
 2. Try different topic (simpler terms work better):
    - ✅ Good: "Technology", "Climate", "Sports"
@@ -742,6 +798,7 @@ pip install streamlit
 ### Problem: "CSV won't download"
 
 **Solution:**
+
 1. Check browser's download settings
 2. Try different browser
 3. Look in your Downloads folder - it might be there
@@ -775,17 +832,20 @@ After completing all steps, verify:
 
 1. **Open:** `REPORT_TEMPLATE.md`
 2. **Fill in Section 4 (Results):**
+
    - Copy data from your experiment notes
    - Insert screenshots as figures
    - Describe findings quantitatively
 
 3. **Fill in Section 5 (Discussion):**
+
    - Use the 5 themes outlined
    - Reference your experimental findings
    - Quote course readings directly
    - Be honest about limitations
 
 4. **Create Visual Abstract:**
+
    - Use draw.io or Figma
    - Show: NewsAPI → BART → Sliders → Rankings
 
@@ -796,18 +856,21 @@ After completing all steps, verify:
 ## 💡 TIPS FOR SUCCESS
 
 ### During Experiments:
+
 - **Take more screenshots than you think you need**
 - **Write observations immediately** (you'll forget later)
 - **Test with mock data first** (faster, more reliable for demo)
 - **Note unexpected findings** (these make great discussion points!)
 
 ### For Report:
+
 - **Use specific numbers:** "Article X moved from rank #1 to #15"
 - **Quote directly:** Find relevant quotes in course readings
 - **Connect to experiments:** "This is consistent with Shneiderman's..."
 - **Be honest:** Acknowledge what didn't work perfectly
 
 ### For Demo:
+
 - **Practice the "Mood Swing" effect** - it's your killer demo
 - **Have backup screenshots** in case live demo fails
 - **Use mock data for presentations** (no internet needed, faster)
@@ -825,4 +888,3 @@ You now have:
 **Time to write that A+ report!** 📝
 
 Good luck! 🚀
-
