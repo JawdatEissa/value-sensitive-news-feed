@@ -153,7 +153,7 @@ if fetch_button:
         st.info("🔄 Fetching articles...")
     
     # Step 1: Fetch articles
-    result = fetch_news(topic, api_key=api_key if api_key else None, max_articles=10)
+    result = fetch_news(topic, api_key=api_key if api_key else None, max_articles=20)
     
     # Handle errors with fallback
     if result['status'] == 'error':
