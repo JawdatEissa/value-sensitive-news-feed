@@ -79,6 +79,30 @@ with st.sidebar:
         placeholder="Enter your API key or leave blank"
     )
     
+    # Show API key status
+    if api_key and len(api_key) > 10:
+        st.success("✅ API key detected - Will fetch REAL news")
+        
+        # Add test button for API key
+        if st.button("🧪 Test API Key", help="Quick test to verify your API key works"):
+            with st.spinner("Testing API key..."):
+                test_result = fetch_news("test", api_key=api_key, max_articles=1)
+                if test_result['status'] == 'success' and test_result.get('articles'):
+                    st.success("✅ API key works! Real news will be fetched.")
+                elif test_result['status'] == 'error':
+                    if '401' in test_result.get('message', ''):
+                        st.error("❌ Invalid API key - Please check your key at newsapi.org")
+                    elif '429' in test_result.get('message', ''):
+                        st.warning("⚠️ API rate limit reached - Key works but you've hit daily limit")
+                    else:
+                        st.error(f"❌ API Error: {test_result.get('message', 'Unknown error')}")
+                else:
+                    st.warning("⚠️ API key might not be working correctly")
+    elif api_key and len(api_key) <= 10:
+        st.warning("⚠️ API key seems too short - Check your key")
+    else:
+        st.info("ℹ️ No API key - Using demo/mock data")
+    
     # Topic search
     st.subheader("2️⃣ Topic Search")
     topic = st.text_input(
@@ -136,13 +160,17 @@ if fetch_button:
         st.warning(result['message'])
         if 'fallback_articles' in result:
             articles = result['fallback_articles']
-            st.info("Using demo articles instead.")
+            st.info("ℹ️ Using demo/mock articles instead of real news.")
         else:
             st.error("No articles available. Please try again.")
             st.stop()
     else:
         articles = result['articles']
-        st.success(result['message'])
+        # Show clear message about data source
+        if api_key and len(api_key) > 10:
+            st.success(f"✅ {result['message']} (Using REAL NewsAPI data)")
+        else:
+            st.info(f"ℹ️ {result['message']} (Using demo/mock data - add API key for real news)")
     
     # Check if we have articles
     if not articles:
@@ -184,6 +212,13 @@ if st.session_state.get('fetched', False) and st.session_state.get('scored_artic
     
     # Summary metrics
     st.markdown("---")
+    
+    # Add data source badge
+    if api_key and len(api_key) > 10:
+        st.success("📡 Data Source: **REAL NEWS** from NewsAPI")
+    else:
+        st.info("🎭 Data Source: **DEMO/MOCK DATA** (add API key for real news)")
+    
     col1, col2, col3, col4 = st.columns(4)
     with col1:
         st.metric("📊 Total Articles", len(ranked_articles))
