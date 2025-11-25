@@ -407,21 +407,11 @@ These are additional analyses providing deeper insights for the report.
 
 ---
 
-## Analysis A: Ghost Data (Invisible Articles)
+## Analysis A: Ghost Data Deep Dive (4 Separate Figures)
 
-**Filename:** `reports/figures/analysis_a_ghost_data.png`
+The Ghost Data analysis is split into 4 separate figures for clarity.
 
-### Description
-
-A pie chart showing what percentage of articles NEVER appear in the Top 10 results, regardless of how users configure their value sliders.
-
-### What It Shows
-
-- Out of 250 articles, only 69 (27.6%) ever appear in Top 10 across 1000+ user configurations
-- 181 articles (72.4%) are "ghost data" - technically available but algorithmically invisible
-- This proves that engagement-style ranking creates severe content exclusion
-
-### Key Data Points
+### Overview Statistics
 
 | Metric                | Value       |
 | --------------------- | ----------- |
@@ -430,19 +420,141 @@ A pie chart showing what percentage of articles NEVER appear in the Top 10 resul
 | Ghost Articles        | 181 (72.4%) |
 | Configurations Tested | 1,019       |
 
-### Key Insight
+---
 
-**"72% of articles are algorithmically invisible across 1000+ user configurations"**
+### Figure A1: Ghost Articles by Topic
 
-### Relevance to Report
+**Filename:** `reports/figures/analysis_a1_ghost_by_topic.png`
 
-This directly proves the concept of **Data Cascades**. Even with value-sensitive ranking, most content remains hidden because:
+#### Description
 
-1. Ranking algorithms can only show a few items at the top
-2. The "long tail" of mediocre-scoring content never surfaces
-3. Users never know what they're missing
+A horizontal bar chart showing what percentage of articles from each news topic are "invisible" (never appear in Top 10).
 
-This is a fundamental limitation of ranked recommendation systems.
+#### What It Shows
+
+| Topic            | Ghost % | Interpretation                    |
+| ---------------- | ------- | --------------------------------- |
+| Science Research | 84%     | Most invisible - research hidden  |
+| Politics         | 80%     | High controversy, but crowded     |
+| Climate Change   | 80%     | Urgent but outcompeted            |
+| Technology       | 78%     | High volume, many hidden          |
+| Sports           | 75%     | Moderate visibility               |
+| Health           | 71%     | Near average                      |
+| Economy/Business | 70%     | Slightly better than average      |
+| **Education**    | **20%** | **Most visible - 80% surface!**   |
+
+#### Key Insight
+
+> **"Science Research articles are 84% invisible - the most hidden of all topics. Meanwhile, Education articles are 80% visible. This isn't algorithmic bias - Education articles score high on the Educational dimension that users can prioritize."**
+
+#### Why This Matters
+
+- The topic with the most "research value" (Science Research) is the most hidden
+- Education articles dominate because they score 73% on Educational dimension
+- This reveals a tension: valuable research content is algorithmically suppressed
+
+---
+
+### Figure A2: Score Profiles - Visible vs Ghost
+
+**Filename:** `reports/figures/analysis_a2_score_profiles.png`
+
+#### Description
+
+A grouped bar chart comparing average scores for visible articles vs ghost articles across all four value dimensions.
+
+#### What It Shows
+
+| Dimension     | Visible Avg | Ghost Avg | Difference |
+| ------------- | ----------- | --------- | ---------- |
+| Optimistic    | 18%         | 8%        | +10%       |
+| Educational   | 41%         | 14%       | **+27%**   |
+| Urgent        | 83%         | 74%       | +9%        |
+| Controversial | 86%         | 75%       | +11%       |
+
+#### Key Insight
+
+> **"Visible articles score 27% HIGHER on the Educational dimension. This is the biggest differentiator - articles that teach or inform have a significant advantage in reaching users."**
+
+#### Why This Matters
+
+- Educational value is the strongest predictor of visibility
+- Optimistic content also helps (+10%)
+- Simply being Urgent or Controversial isn't enough - everyone has that
+
+---
+
+### Figure A3: Why Are Articles Invisible?
+
+**Filename:** `reports/figures/analysis_a3_why_invisible.png`
+
+#### Description
+
+A pie chart categorizing the 181 ghost articles by WHY they are invisible.
+
+#### What It Shows
+
+| Category                                | Count | Percentage |
+| --------------------------------------- | ----- | ---------- |
+| High Controversial, low everything else | 98    | **54%**    |
+| Other moderate patterns                 | 46    | 25%        |
+| High Urgent, low everything else        | 13    | 7%         |
+| Mediocre on ALL dimensions              | 12    | 7%         |
+| Very low Educational value              | 12    | 7%         |
+
+#### Key Insight
+
+> **"54% of invisible articles are 'one-dimensional' - they score high on Controversial but low on everything else. They get outcompeted by articles that score well across MULTIPLE values."**
+
+#### Why This Matters
+
+- Being controversial alone isn't enough to surface
+- Multi-dimensional value profiles win the ranking game
+- This explains why "doom scroll" content (just controversial) actually loses to richer content
+
+---
+
+### Figure A4: Hidden Gems
+
+**Filename:** `reports/figures/analysis_a4_hidden_gems.png`
+
+#### Description
+
+A bar chart showing the top 10 "hidden gems" - articles with high Educational or Optimistic scores that NEVER appear in Top 10.
+
+#### Sample Hidden Gems
+
+| Article Title                                             | Educational | Optimistic |
+| --------------------------------------------------------- | ----------- | ---------- |
+| "Beyond Ultra-Processed Foods: Can Farmers Fix Health..." | 77%         | 9%         |
+| "What has 11 questions and makes you feel smart?"         | 74%         | 11%        |
+| "Don't obsess over 8 hours sleep: Health tips..."         | 74%         | 9%         |
+| "Everything a sports dietitian eats to fuel her day..."   | 70%         | 15%        |
+| "3 CEOs on driverless tech challenged my assumptions..."  | 69%         | 5%         |
+
+#### Key Insight
+
+> **"We found 37 'hidden gems' - articles with 60%+ Educational value (health tips, science explainers, how-to guides) that NEVER appear in Top 10. The ranking ceiling creates invisible quality content."**
+
+#### Why This Matters
+
+- High-quality educational content exists but is algorithmically suppressed
+- These articles would benefit users seeking to learn
+- The Top 10 limit creates an artificial ceiling that hides valuable content
+
+---
+
+### Analysis A: Key Quotable Insights for Report
+
+Use these quotes in your academic report:
+
+1. > "72% of articles are algorithmically invisible across 1000+ user configurations - proving the Data Cascades problem exists even in value-sensitive systems."
+
+2. > "Science Research is 84% invisible, while Education is 80% visible. The algorithm doesn't create this bias - it reflects that Education articles score 27% higher on the Educational dimension."
+
+3. > "54% of ghost articles are one-dimensional - high on Controversial but low on everything else. They get outcompeted by multi-dimensional content."
+
+4. > "We identified 37 'hidden gems' with 60%+ Educational value that never surface. The ranking ceiling creates invisible quality content."
 
 ---
 
@@ -542,7 +654,10 @@ This proves the concept of **Value Tensions** in Value-Sensitive Design:
 | C              | fig_c_feed_difference.png         | Simple    | 95% different content possible                    |
 | D              | fig_d_filter_bubble.png           | Simple    | Engagement creates filter bubbles                 |
 | E              | fig_e_headline_distortion.png     | Simple    | Headlines misrepresent content                    |
-| **Analysis A** | analysis_a_ghost_data.png         | Deep      | **72% of articles are algorithmically invisible** |
+| **A1**         | analysis_a1_ghost_by_topic.png    | Deep      | **Science Research 84% invisible, Education 80% visible** |
+| **A2**         | analysis_a2_score_profiles.png    | Deep      | **Visible articles score 27% higher on Educational** |
+| **A3**         | analysis_a3_why_invisible.png     | Deep      | **54% of ghosts are one-dimensional (high Controversial only)** |
+| **A4**         | analysis_a4_hidden_gems.png       | Deep      | **37 hidden gems with 60%+ Educational never appear** |
 | **Analysis C** | analysis_c_topic_bias_heatmap.png | Deep      | **Politics is 90% Controversial**                 |
 | **Analysis D** | analysis_d_tradeoffs.png          | Deep      | **Optimistic vs Controversial = -0.35 trade-off** |
 
@@ -550,7 +665,7 @@ This proves the concept of **Value Tensions** in Value-Sensitive Design:
 
 # 🎯 Recommended Figures for Report
 
-## For Academic Report (Technical Depth) - 8 figures
+## For Academic Report (Technical Depth) - 11 figures
 
 Use these figures:
 
@@ -559,9 +674,12 @@ Use these figures:
 3. **Figure 5** - Quantitative diversity analysis
 4. **Figure 6** - Filter bubble visualization
 5. **Figure 7** - Headline distortion finding
-6. **Analysis A** - Ghost Data (Data Cascades proof)
-7. **Analysis C** - Topic Bias Heatmap (Data-Centric AI proof)
-8. **Analysis D** - Value Trade-offs (Value Tensions proof)
+6. **A1** - Ghost Data by Topic (Science Research 84% invisible)
+7. **A2** - Score Profiles (Educational +27% for visible)
+8. **A3** - Why Invisible (54% one-dimensional)
+9. **A4** - Hidden Gems (37 high-quality articles hidden)
+10. **Analysis C** - Topic Bias Heatmap (Data-Centric AI proof)
+11. **Analysis D** - Value Trade-offs (Value Tensions proof)
 
 ## For Presentation (Audience-Friendly) - 5 figures
 
@@ -573,11 +691,19 @@ Use these figures:
 4. **Figure D** - Problem: "Filter bubbles"
 5. **Figure E** - Insight: "Headlines lie"
 
-## NEW Analysis Figures (Deep Insights)
+## Ghost Data Deep Dive (4 figures with quotable insights)
 
-1. **Analysis A** - "72% of articles are invisible" (Data Cascades)
-2. **Analysis C** - "Politics is 90% Controversial" (Topic Bias)
-3. **Analysis D** - "Value trade-offs are real" (Correlation proof)
+| Figure | Key Quotable Insight |
+|--------|---------------------|
+| **A1** | "Science Research is 84% invisible, while Education is 80% visible" |
+| **A2** | "Visible articles score 27% HIGHER on Educational dimension" |
+| **A3** | "54% of ghost articles are one-dimensional - high Controversial, low everything else" |
+| **A4** | "37 hidden gems with 60%+ Educational value NEVER appear in Top 10" |
+
+## Other Deep Analysis Figures
+
+1. **Analysis C** - "Politics is 90% Controversial, Education is 73% Educational"
+2. **Analysis D** - "Optimistic vs Controversial = -0.35 trade-off confirmed"
 
 ---
 
