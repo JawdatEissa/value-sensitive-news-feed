@@ -423,12 +423,12 @@ A pie chart showing what percentage of articles NEVER appear in the Top 10 resul
 
 ### Key Data Points
 
-| Metric | Value |
-|--------|-------|
-| Total Articles | 250 |
-| Visible Articles | 69 (27.6%) |
-| Ghost Articles | 181 (72.4%) |
-| Configurations Tested | 1,019 |
+| Metric                | Value       |
+| --------------------- | ----------- |
+| Total Articles        | 250         |
+| Visible Articles      | 69 (27.6%)  |
+| Ghost Articles        | 181 (72.4%) |
+| Configurations Tested | 1,019       |
 
 ### Key Insight
 
@@ -437,6 +437,7 @@ A pie chart showing what percentage of articles NEVER appear in the Top 10 resul
 ### Relevance to Report
 
 This directly proves the concept of **Data Cascades**. Even with value-sensitive ranking, most content remains hidden because:
+
 1. Ranking algorithms can only show a few items at the top
 2. The "long tail" of mediocre-scoring content never surfaces
 3. Users never know what they're missing
@@ -455,13 +456,13 @@ A heatmap showing average scores for each news topic across all four value dimen
 
 ### What It Shows
 
-| Topic | Most Biased Toward |
-|-------|-------------------|
-| Education | Educational (73.4%) |
-| Politics | Controversial (90.2%) |
-| Climate Change | Urgent (83.5%) |
-| Economy/Business | Optimistic (19.3%) |
-| Sports | Educational (26.3%) - least controversial topic |
+| Topic            | Most Biased Toward                              |
+| ---------------- | ----------------------------------------------- |
+| Education        | Educational (73.4%)                             |
+| Politics         | Controversial (90.2%)                           |
+| Climate Change   | Urgent (83.5%)                                  |
+| Economy/Business | Optimistic (19.3%)                              |
+| Sports           | Educational (26.3%) - least controversial topic |
 
 ### Key Data Points
 
@@ -477,6 +478,7 @@ A heatmap showing average scores for each news topic across all four value dimen
 ### Relevance to Report
 
 This proves **Data-Centric AI** principles:
+
 - The same AI algorithm produces different outputs based on input data characteristics
 - Users seeking "Educational" content will naturally see more education/science articles
 - The algorithm doesn't create bias - it reflects the bias inherent in news content itself
@@ -490,17 +492,18 @@ This proves **Data-Centric AI** principles:
 ### Description
 
 A two-panel figure:
+
 - **Panel A:** Correlation heatmap showing relationships between all four value dimensions
 - **Panel B:** Scatter plot of Optimistic vs Urgent scores with trend line
 
 ### What It Shows
 
-| Correlation Pair | Value | Meaning |
-|-----------------|-------|---------|
-| Optimistic ↔ Urgent | -0.12 | Weak negative (trade-off exists) |
-| Optimistic ↔ Controversial | -0.35 | Moderate negative (clear trade-off) |
-| Urgent ↔ Controversial | +0.52 | Strong positive (appear together) |
-| Educational ↔ others | Near 0 | Independent dimension |
+| Correlation Pair           | Value  | Meaning                             |
+| -------------------------- | ------ | ----------------------------------- |
+| Optimistic ↔ Urgent        | -0.12  | Weak negative (trade-off exists)    |
+| Optimistic ↔ Controversial | -0.35  | Moderate negative (clear trade-off) |
+| Urgent ↔ Controversial     | +0.52  | Strong positive (appear together)   |
+| Educational ↔ others       | Near 0 | Independent dimension               |
 
 ### Key Data Points
 
@@ -515,6 +518,7 @@ A two-panel figure:
 ### Relevance to Report
 
 This proves the concept of **Value Tensions** in Value-Sensitive Design:
+
 - Users cannot maximize all values simultaneously
 - Choosing optimism means accepting less controversy
 - Breaking news (Urgent) tends to be controversial
@@ -524,23 +528,23 @@ This proves the concept of **Value Tensions** in Value-Sensitive Design:
 
 # 📋 Quick Reference Table
 
-| Figure | Filename                         | Category | Key Insight                                   |
-| ------ | -------------------------------- | -------- | --------------------------------------------- |
-| 1      | fig1_bart_bias.png               | Technical| BART scores 77% urgent, 11% optimistic        |
-| 2      | fig2_score_by_topic.png          | Technical| Topics have distinct value profiles           |
-| 3      | fig3_config_comparison.png       | Technical| Configs produce different score distributions |
-| 4      | fig4_engagement_vs_values.png    | Technical| 176-position ranking swings possible          |
-| 5      | fig5_diversity_entropy.png       | Technical| 60% higher diversity with balanced values     |
-| 6      | fig6_filter_bubble.png           | Technical| 65% controversy concentration in engagement   |
-| 7      | fig7_headline_distortion.png     | Technical| Headlines hide 10% educational value          |
-| A      | fig_a_ai_news_perception.png     | Simple   | AI sees mostly urgency/controversy            |
-| B      | fig_b_ranking_swings.png         | Simple   | Same articles rank completely differently     |
-| C      | fig_c_feed_difference.png        | Simple   | 95% different content possible                |
-| D      | fig_d_filter_bubble.png          | Simple   | Engagement creates filter bubbles             |
-| E      | fig_e_headline_distortion.png    | Simple   | Headlines misrepresent content                |
-| **Analysis A** | analysis_a_ghost_data.png  | Deep     | **72% of articles are algorithmically invisible** |
-| **Analysis C** | analysis_c_topic_bias_heatmap.png | Deep | **Politics is 90% Controversial**             |
-| **Analysis D** | analysis_d_tradeoffs.png   | Deep     | **Optimistic vs Controversial = -0.35 trade-off** |
+| Figure         | Filename                          | Category  | Key Insight                                       |
+| -------------- | --------------------------------- | --------- | ------------------------------------------------- |
+| 1              | fig1_bart_bias.png                | Technical | BART scores 77% urgent, 11% optimistic            |
+| 2              | fig2_score_by_topic.png           | Technical | Topics have distinct value profiles               |
+| 3              | fig3_config_comparison.png        | Technical | Configs produce different score distributions     |
+| 4              | fig4_engagement_vs_values.png     | Technical | 176-position ranking swings possible              |
+| 5              | fig5_diversity_entropy.png        | Technical | 60% higher diversity with balanced values         |
+| 6              | fig6_filter_bubble.png            | Technical | 65% controversy concentration in engagement       |
+| 7              | fig7_headline_distortion.png      | Technical | Headlines hide 10% educational value              |
+| A              | fig_a_ai_news_perception.png      | Simple    | AI sees mostly urgency/controversy                |
+| B              | fig_b_ranking_swings.png          | Simple    | Same articles rank completely differently         |
+| C              | fig_c_feed_difference.png         | Simple    | 95% different content possible                    |
+| D              | fig_d_filter_bubble.png           | Simple    | Engagement creates filter bubbles                 |
+| E              | fig_e_headline_distortion.png     | Simple    | Headlines misrepresent content                    |
+| **Analysis A** | analysis_a_ghost_data.png         | Deep      | **72% of articles are algorithmically invisible** |
+| **Analysis C** | analysis_c_topic_bias_heatmap.png | Deep      | **Politics is 90% Controversial**                 |
+| **Analysis D** | analysis_d_tradeoffs.png          | Deep      | **Optimistic vs Controversial = -0.35 trade-off** |
 
 ---
 

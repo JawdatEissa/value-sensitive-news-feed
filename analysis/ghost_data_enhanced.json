@@ -1,0 +1,166 @@
+{
+  "topic_breakdown": {
+    "Science Research": {
+      "total": 25,
+      "ghost": 21,
+      "visible": 4,
+      "ghost_pct": 84.0
+    },
+    "Politics": {
+      "total": 40,
+      "ghost": 32,
+      "visible": 8,
+      "ghost_pct": 80.0
+    },
+    "Climate Change": {
+      "total": 30,
+      "ghost": 24,
+      "visible": 6,
+      "ghost_pct": 80.0
+    },
+    "Technology": {
+      "total": 50,
+      "ghost": 39,
+      "visible": 11,
+      "ghost_pct": 78.0
+    },
+    "Sports": {
+      "total": 20,
+      "ghost": 15,
+      "visible": 5,
+      "ghost_pct": 75.0
+    },
+    "Health": {
+      "total": 35,
+      "ghost": 25,
+      "visible": 10,
+      "ghost_pct": 71.4
+    },
+    "Economy Business": {
+      "total": 30,
+      "ghost": 21,
+      "visible": 9,
+      "ghost_pct": 70.0
+    },
+    "Education": {
+      "total": 20,
+      "ghost": 4,
+      "visible": 16,
+      "ghost_pct": 20.0
+    }
+  },
+  "most_invisible_topic": {
+    "name": "Science Research",
+    "ghost_pct": 84.0
+  },
+  "most_visible_topic": {
+    "name": "Education",
+    "visible_pct": 80.0
+  },
+  "score_profile_comparison": {
+    "visible_averages": {
+      "Optimistic": 18.2,
+      "Educational": 41.0,
+      "Urgent": 83.3,
+      "Controversial": 86.0
+    },
+    "ghost_averages": {
+      "Optimistic": 8.4,
+      "Educational": 13.9,
+      "Urgent": 73.9,
+      "Controversial": 74.5
+    },
+    "differences": {
+      "Optimistic": 9.8,
+      "Educational": 27.2,
+      "Urgent": 9.4,
+      "Controversial": 11.5
+    }
+  },
+  "ghost_categories": {
+    "mediocre_all": 12,
+    "high_controversial": 98,
+    "high_urgent": 13,
+    "balanced_moderate": 46,
+    "low_educational": 12
+  },
+  "hidden_gems_count": 37,
+  "hidden_gems_sample": [
+    {
+      "title": "Beyond Ultra-Processed Foods: Can Farmers Fix Our Health and the Planet?",
+      "topic": "health",
+      "optimistic": 8.57,
+      "educational": 77.37,
+      "reason": "High Educational"
+    },
+    {
+      "title": "What has 11 questions and makes you feel smart? Our news quiz!",
+      "topic": "politics",
+      "optimistic": 10.6,
+      "educational": 73.93,
+      "reason": "High Educational"
+    },
+    {
+      "title": "Don't obsess over 8 hours sleep: Health tips from the BBC's twin doctors",
+      "topic": "health",
+      "optimistic": 9.29,
+      "educational": 73.67,
+      "reason": "High Educational"
+    },
+    {
+      "title": "Everything a sports dietitian — and busy mom of 2 — eats to build muscle and fuel for workouts",
+      "topic": "sports",
+      "optimistic": 14.94,
+      "educational": 69.89,
+      "reason": "High Educational"
+    },
+    {
+      "title": "The MAHA Movement Has a New Misunderstood Hero: Elizabeth Holmes",
+      "topic": "health",
+      "optimistic": 1.88,
+      "educational": 69.84,
+      "reason": "High Educational"
+    },
+    {
+      "title": "3 CEOs on the frontlines of driverless tech challenged my assumptions on autonomy",
+      "topic": "technology",
+      "optimistic": 4.79,
+      "educational": 68.97,
+      "reason": "High Educational"
+    },
+    {
+      "title": "Meta's CTO explains why you should treat your relationships like investments",
+      "topic": "economy business",
+      "optimistic": 18.99,
+      "educational": 59.05,
+      "reason": "High Educational"
+    },
+    {
+      "title": "Growing up as young man 'not easy' says PM in letter to son",
+      "topic": "health",
+      "optimistic": 0.72,
+      "educational": 58.41,
+      "reason": "High Educational"
+    },
+    {
+      "title": "The History of the War That Shaped ‘The Phantom Menace’",
+      "topic": "politics",
+      "optimistic": 0.32,
+      "educational": 57.72,
+      "reason": "High Educational"
+    },
+    {
+      "title": "This Is How Long Your Walks Should Be to Keep You Healthiest, Study Finds",
+      "topic": "health",
+      "optimistic": 19.25,
+      "educational": 57.66,
+      "reason": "High Educational"
+    }
+  ],
+  "key_insights": [
+    "Most invisible topic: Science Research (84.0% hidden)",
+    "Most visible topic: Education (80.0% visible)",
+    "Visible articles score 27.2% higher on Educational",
+    "37 'hidden gem' articles with high positive values never appear"
+  ]
+}
