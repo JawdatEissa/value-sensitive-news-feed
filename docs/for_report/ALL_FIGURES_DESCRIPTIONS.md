@@ -432,16 +432,16 @@ A horizontal bar chart showing what percentage of articles from each news topic 
 
 #### What It Shows
 
-| Topic            | Ghost % | Interpretation                    |
-| ---------------- | ------- | --------------------------------- |
-| Science Research | 84%     | Most invisible - research hidden  |
-| Politics         | 80%     | High controversy, but crowded     |
-| Climate Change   | 80%     | Urgent but outcompeted            |
-| Technology       | 78%     | High volume, many hidden          |
-| Sports           | 75%     | Moderate visibility               |
-| Health           | 71%     | Near average                      |
-| Economy/Business | 70%     | Slightly better than average      |
-| **Education**    | **20%** | **Most visible - 80% surface!**   |
+| Topic            | Ghost % | Interpretation                   |
+| ---------------- | ------- | -------------------------------- |
+| Science Research | 84%     | Most invisible - research hidden |
+| Politics         | 80%     | High controversy, but crowded    |
+| Climate Change   | 80%     | Urgent but outcompeted           |
+| Technology       | 78%     | High volume, many hidden         |
+| Sports           | 75%     | Moderate visibility              |
+| Health           | 71%     | Near average                     |
+| Economy/Business | 70%     | Slightly better than average     |
+| **Education**    | **20%** | **Most visible - 80% surface!**  |
 
 #### Key Insight
 
@@ -640,26 +640,26 @@ This proves the concept of **Value Tensions** in Value-Sensitive Design:
 
 # 📋 Quick Reference Table
 
-| Figure         | Filename                          | Category  | Key Insight                                       |
-| -------------- | --------------------------------- | --------- | ------------------------------------------------- |
-| 1              | fig1_bart_bias.png                | Technical | BART scores 77% urgent, 11% optimistic            |
-| 2              | fig2_score_by_topic.png           | Technical | Topics have distinct value profiles               |
-| 3              | fig3_config_comparison.png        | Technical | Configs produce different score distributions     |
-| 4              | fig4_engagement_vs_values.png     | Technical | 176-position ranking swings possible              |
-| 5              | fig5_diversity_entropy.png        | Technical | 60% higher diversity with balanced values         |
-| 6              | fig6_filter_bubble.png            | Technical | 65% controversy concentration in engagement       |
-| 7              | fig7_headline_distortion.png      | Technical | Headlines hide 10% educational value              |
-| A              | fig_a_ai_news_perception.png      | Simple    | AI sees mostly urgency/controversy                |
-| B              | fig_b_ranking_swings.png          | Simple    | Same articles rank completely differently         |
-| C              | fig_c_feed_difference.png         | Simple    | 95% different content possible                    |
-| D              | fig_d_filter_bubble.png           | Simple    | Engagement creates filter bubbles                 |
-| E              | fig_e_headline_distortion.png     | Simple    | Headlines misrepresent content                    |
-| **A1**         | analysis_a1_ghost_by_topic.png    | Deep      | **Science Research 84% invisible, Education 80% visible** |
-| **A2**         | analysis_a2_score_profiles.png    | Deep      | **Visible articles score 27% higher on Educational** |
+| Figure         | Filename                          | Category  | Key Insight                                                     |
+| -------------- | --------------------------------- | --------- | --------------------------------------------------------------- |
+| 1              | fig1_bart_bias.png                | Technical | BART scores 77% urgent, 11% optimistic                          |
+| 2              | fig2_score_by_topic.png           | Technical | Topics have distinct value profiles                             |
+| 3              | fig3_config_comparison.png        | Technical | Configs produce different score distributions                   |
+| 4              | fig4_engagement_vs_values.png     | Technical | 176-position ranking swings possible                            |
+| 5              | fig5_diversity_entropy.png        | Technical | 60% higher diversity with balanced values                       |
+| 6              | fig6_filter_bubble.png            | Technical | 65% controversy concentration in engagement                     |
+| 7              | fig7_headline_distortion.png      | Technical | Headlines hide 10% educational value                            |
+| A              | fig_a_ai_news_perception.png      | Simple    | AI sees mostly urgency/controversy                              |
+| B              | fig_b_ranking_swings.png          | Simple    | Same articles rank completely differently                       |
+| C              | fig_c_feed_difference.png         | Simple    | 95% different content possible                                  |
+| D              | fig_d_filter_bubble.png           | Simple    | Engagement creates filter bubbles                               |
+| E              | fig_e_headline_distortion.png     | Simple    | Headlines misrepresent content                                  |
+| **A1**         | analysis_a1_ghost_by_topic.png    | Deep      | **Science Research 84% invisible, Education 80% visible**       |
+| **A2**         | analysis_a2_score_profiles.png    | Deep      | **Visible articles score 27% higher on Educational**            |
 | **A3**         | analysis_a3_why_invisible.png     | Deep      | **54% of ghosts are one-dimensional (high Controversial only)** |
-| **A4**         | analysis_a4_hidden_gems.png       | Deep      | **37 hidden gems with 60%+ Educational never appear** |
-| **Analysis C** | analysis_c_topic_bias_heatmap.png | Deep      | **Politics is 90% Controversial**                 |
-| **Analysis D** | analysis_d_tradeoffs.png          | Deep      | **Optimistic vs Controversial = -0.35 trade-off** |
+| **A4**         | analysis_a4_hidden_gems.png       | Deep      | **37 hidden gems with 60%+ Educational never appear**           |
+| **Analysis C** | analysis_c_topic_bias_heatmap.png | Deep      | **Politics is 90% Controversial**                               |
+| **Analysis D** | analysis_d_tradeoffs.png          | Deep      | **Optimistic vs Controversial = -0.35 trade-off**               |
 
 ---
 
@@ -693,12 +693,12 @@ Use these figures:
 
 ## Ghost Data Deep Dive (4 figures with quotable insights)
 
-| Figure | Key Quotable Insight |
-|--------|---------------------|
-| **A1** | "Science Research is 84% invisible, while Education is 80% visible" |
-| **A2** | "Visible articles score 27% HIGHER on Educational dimension" |
+| Figure | Key Quotable Insight                                                                  |
+| ------ | ------------------------------------------------------------------------------------- |
+| **A1** | "Science Research is 84% invisible, while Education is 80% visible"                   |
+| **A2** | "Visible articles score 27% HIGHER on Educational dimension"                          |
 | **A3** | "54% of ghost articles are one-dimensional - high Controversial, low everything else" |
-| **A4** | "37 hidden gems with 60%+ Educational value NEVER appear in Top 10" |
+| **A4** | "37 hidden gems with 60%+ Educational value NEVER appear in Top 10"                   |
 
 ## Other Deep Analysis Figures
 
