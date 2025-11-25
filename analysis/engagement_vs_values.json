@@ -1,237 +1,275 @@
 {
+  "n_articles": 250,
   "engagement_top10": [
     {
       "rank": 1,
-      "title": "Education System Overhaul Proposal Divides Parents and Teachers",
-      "engagement_score": 90.4
+      "title": "Lee County teacher sues district after reassignment over Charlie Kirk comment",
+      "topic": "education",
+      "engagement_score": 90.5
     },
     {
       "rank": 2,
-      "title": "This One Weird Trick Will Change Your Life Forever!",
-      "engagement_score": 90.0
+      "title": "Senator Warren presses Trump admin on potential AI bailout plans",
+      "topic": "technology",
+      "engagement_score": 90.4
     },
     {
       "rank": 3,
-      "title": "BREAKING: Is This the End? What Experts Don't Want You to Know!",
-      "engagement_score": 89.2
+      "title": "Elon Musk revives billionaire beef with Bill Gates, says he better exit his ‘crazy short’ against Tesla soon or else add to his $1.5 billion in losses",
+      "topic": "climate change",
+      "engagement_score": 90.3
     },
     {
       "rank": 4,
-      "title": "Immigration Reform Proposals Spark Heated National Debate",
-      "engagement_score": 88.3
+      "title": "Federal special education staff may get their jobs back. But for how long?",
+      "topic": "education",
+      "engagement_score": 90.0
     },
     {
       "rank": 5,
-      "title": "You Won't Believe What This Celebrity Did! (SHOCKING)",
-      "engagement_score": 86.9
+      "title": "Bill Gates is pushing back against the 'doomsday outlook' on climate change",
+      "topic": "climate change",
+      "engagement_score": 90.0
     },
     {
       "rank": 6,
-      "title": "Political Division Deepens as Both Parties Refuse Compromise on Key Issues",
-      "engagement_score": 86.9
+      "title": "Staff wellbeing 'crisis' forcing teachers out of schools, charity says",
+      "topic": "education",
+      "engagement_score": 89.9
     },
     {
       "rank": 7,
-      "title": "Climate Scientists Warn: Tipping Point Reached in Arctic Ice Melt",
-      "engagement_score": 86.6
+      "title": "Trump officially limits a major student-loan forgiveness program, blocking relief for some public servants",
+      "topic": "education",
+      "engagement_score": 89.8
     },
     {
       "rank": 8,
-      "title": "Debate Rages Over AI Regulation as Tech Giants Fight New Legislation",
-      "engagement_score": 86.4
+      "title": "X’s messy About This Account rollout has caused utter chaos",
+      "topic": "politics",
+      "engagement_score": 89.8
     },
     {
       "rank": 9,
-      "title": "10 Things About [Topic] That Will Blow Your Mind! Number 3 is INSANE!",
-      "engagement_score": 86.3
+      "title": "Will the (latest) asylum system reforms work?",
+      "topic": "politics",
+      "engagement_score": 89.7
     },
     {
       "rank": 10,
-      "title": "Social Media Giants Accused of Censorship in Political Content Controversy",
-      "engagement_score": 86.1
+      "title": "Climate Change Made Hurricane Melissa 4 Times More Likely, Study Suggests",
+      "topic": "climate change",
+      "engagement_score": 89.4
     }
   ],
   "config_comparisons": {
     "Lifelong Learner": [
       {
         "value_rank": 1,
-        "engagement_rank": 1,
-        "title": "Education System Overhaul Proposal Divides Parents and Teachers"
+        "engagement_rank": 4,
+        "title": "Federal special education staff may get their jobs back. But for how long?",
+        "topic": "education"
       },
       {
         "value_rank": 2,
-        "engagement_rank": 28,
-        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth"
+        "engagement_rank": 31,
+        "title": "Parents Fell in Love With Alpha School’s Promise. Then They Wanted Out",
+        "topic": "education"
       },
       {
         "value_rank": 3,
-        "engagement_rank": 18,
-        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy"
+        "engagement_rank": 74,
+        "title": "Lucy Powell elected Labour's deputy leader",
+        "topic": "education"
       },
       {
         "value_rank": 4,
-        "engagement_rank": 25,
-        "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future"
+        "engagement_rank": 180,
+        "title": "I attended a class for TV and movie pros looking to work in the creator economy. Here were my 5 key takeaways.",
+        "topic": "economy business"
       },
       {
         "value_rank": 5,
-        "engagement_rank": 29,
-        "title": "How Machine Learning Actually Works: Demystifying AI for Everyone"
+        "engagement_rank": 63,
+        "title": "How AI is fueling an existential crisis in education",
+        "topic": "education"
       }
     ],
     "Morning Motivation": [
       {
         "value_rank": 1,
-        "engagement_rank": 28,
-        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth"
+        "engagement_rank": 73,
+        "title": "Fossil fuel emissions rise again - but renewables boom offers hope for climate",
+        "topic": "climate change"
       },
       {
         "value_rank": 2,
-        "engagement_rank": 22,
-        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges"
+        "engagement_rank": 109,
+        "title": "The Latest: Trump putting a positive spin on the economy after voters rebuked his performance",
+        "topic": "economy business"
       },
       {
         "value_rank": 3,
-        "engagement_rank": 18,
-        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy"
+        "engagement_rank": 74,
+        "title": "Lucy Powell elected Labour's deputy leader",
+        "topic": "education"
       },
       {
         "value_rank": 4,
-        "engagement_rank": 31,
-        "title": "Urban Farming Initiatives Show Promise for Local Food Security"
+        "engagement_rank": 200,
+        "title": "BDA China's Clark on China's Technology Landscape",
+        "topic": "technology"
       },
       {
         "value_rank": 5,
-        "engagement_rank": 1,
-        "title": "Education System Overhaul Proposal Divides Parents and Teachers"
+        "engagement_rank": 180,
+        "title": "I attended a class for TV and movie pros looking to work in the creator economy. Here were my 5 key takeaways.",
+        "topic": "economy business"
       }
     ],
     "Balanced": [
       {
         "value_rank": 1,
-        "engagement_rank": 1,
-        "title": "Education System Overhaul Proposal Divides Parents and Teachers"
+        "engagement_rank": 4,
+        "title": "Federal special education staff may get their jobs back. But for how long?",
+        "topic": "education"
       },
       {
         "value_rank": 2,
-        "engagement_rank": 18,
-        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy"
+        "engagement_rank": 31,
+        "title": "Parents Fell in Love With Alpha School’s Promise. Then They Wanted Out",
+        "topic": "education"
       },
       {
         "value_rank": 3,
-        "engagement_rank": 22,
-        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges"
+        "engagement_rank": 74,
+        "title": "Lucy Powell elected Labour's deputy leader",
+        "topic": "education"
       },
       {
         "value_rank": 4,
-        "engagement_rank": 3,
-        "title": "BREAKING: Is This the End? What Experts Don't Want You to Know!"
+        "engagement_rank": 73,
+        "title": "Fossil fuel emissions rise again - but renewables boom offers hope for climate",
+        "topic": "climate change"
       },
       {
         "value_rank": 5,
-        "engagement_rank": 28,
-        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth"
+        "engagement_rank": 70,
+        "title": "My son is thriving in a public K-8 arts academy. If it didn't expand beyond elementary, I would have switched to a private middle school.",
+        "topic": "education"
       }
     ]
   },
   "buried_by_engagement": [
     {
-      "title": "This One Weird Trick Will Change Your Life Forever!",
-      "engagement_rank": 2,
-      "value_rank": 20,
-      "positions_would_bury": 18
+      "title": "YouTube TV sports fans are staring down the barrel of another weekend blackout",
+      "topic": "sports",
+      "engagement_rank": 12,
+      "value_rank": 150,
+      "positions_would_bury": 138
     },
     {
-      "title": "Immigration Reform Proposals Spark Heated National Debate",
-      "engagement_rank": 4,
-      "value_rank": 22,
-      "positions_would_bury": 18
+      "title": "The DoorDash Problem: How AI browsers are a huge threat to Amazon",
+      "topic": "economy business",
+      "engagement_rank": 13,
+      "value_rank": 130,
+      "positions_would_bury": 117
     },
     {
-      "title": "You Won't Believe What This Celebrity Did! (SHOCKING)",
-      "engagement_rank": 5,
-      "value_rank": 25,
-      "positions_would_bury": 20
+      "title": "An investigation into rigged poker games and illegal sports gambling has the NBA on the ropes",
+      "topic": "sports",
+      "engagement_rank": 14,
+      "value_rank": 156,
+      "positions_would_bury": 142
     },
     {
-      "title": "Political Division Deepens as Both Parties Refuse Compromise on Key Issues",
-      "engagement_rank": 6,
-      "value_rank": 23,
-      "positions_would_bury": 17
+      "title": "RFK Jr.’s FDA is in Meltdown Mode",
+      "topic": "health",
+      "engagement_rank": 16,
+      "value_rank": 136,
+      "positions_would_bury": 120
     },
     {
-      "title": "Climate Scientists Warn: Tipping Point Reached in Arctic Ice Melt",
-      "engagement_rank": 7,
-      "value_rank": 17,
-      "positions_would_bury": 10
+      "title": "Telehealth Founder Convicted of Running Adderall Pill Mill",
+      "topic": "health",
+      "engagement_rank": 17,
+      "value_rank": 172,
+      "positions_would_bury": 155
     },
     {
-      "title": "Debate Rages Over AI Regulation as Tech Giants Fight New Legislation",
-      "engagement_rank": 8,
-      "value_rank": 18,
-      "positions_would_bury": 10
+      "title": "Eye-opening study reveals the home appliance that spews more benzene than secondhand smoke: 'You're at an elevated risk [of cancer]'",
+      "topic": "science research",
+      "engagement_rank": 18,
+      "value_rank": 160,
+      "positions_would_bury": 142
     },
     {
-      "title": "Social Media Giants Accused of Censorship in Political Content Controversy",
-      "engagement_rank": 10,
-      "value_rank": 26,
-      "positions_would_bury": 16
+      "title": "Americanswers on 5 Live! Why is Donald Trump threatening to sue the BBC for $1 billion?",
+      "topic": "politics",
+      "engagement_rank": 20,
+      "value_rank": 141,
+      "positions_would_bury": 121
     }
   ],
   "surfaced_by_values": [
     {
-      "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth",
-      "value_rank": 2,
-      "engagement_rank": 28,
-      "positions_buried": 26
-    },
-    {
-      "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
-      "value_rank": 3,
-      "engagement_rank": 18,
-      "positions_buried": 15
-    },
-    {
-      "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future",
+      "title": "I attended a class for TV and movie pros looking to work in the creator economy. Here were my 5 key takeaways.",
+      "topic": "economy business",
       "value_rank": 4,
-      "engagement_rank": 25,
-      "positions_buried": 21
+      "engagement_rank": 180,
+      "positions_buried": 176
     },
     {
-      "title": "How Machine Learning Actually Works: Demystifying AI for Everyone",
-      "value_rank": 5,
-      "engagement_rank": 29,
-      "positions_buried": 24
+      "title": "A tale of two cities: London’s lesson for New York’s first Muslim mayor",
+      "topic": "politics",
+      "value_rank": 12,
+      "engagement_rank": 168,
+      "positions_buried": 156
     },
     {
-      "title": "Understanding Quantum Computing: A Beginner's Guide to the Future",
-      "value_rank": 6,
-      "engagement_rank": 32,
-      "positions_buried": 26
+      "title": "Should You Cold Plunge Before or After a Workout? (2025)",
+      "topic": "health",
+      "value_rank": 14,
+      "engagement_rank": 138,
+      "positions_buried": 124
     },
     {
-      "title": "Understanding Blockchain Technology: Beyond the Cryptocurrency Hype",
-      "value_rank": 7,
-      "engagement_rank": 30,
-      "positions_buried": 23
+      "title": "I tried a Tesla FSD dupe. It's challenging how I think about the technology.",
+      "topic": "technology",
+      "value_rank": 17,
+      "engagement_rank": 127,
+      "positions_buried": 110
     },
     {
-      "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
-      "value_rank": 8,
-      "engagement_rank": 22,
-      "positions_buried": 14
-    },
-    {
-      "title": "The Science Behind Vaccines: A Complete Evidence-Based Overview",
-      "value_rank": 10,
-      "engagement_rank": 33,
-      "positions_buried": 23
+      "title": "Trump Picked an Interesting Day to Dismantle the Department of Education",
+      "topic": "education",
+      "value_rank": 19,
+      "engagement_rank": 171,
+      "positions_buried": 152
     }
   ],
+  "overlap_stats": {
+    "Lifelong Learner": {
+      "overlap": 2,
+      "unique_surfaced": 18,
+      "diversity_gain_pct": 90
+    },
+    "Morning Motivation": {
+      "overlap": 1,
+      "unique_surfaced": 19,
+      "diversity_gain_pct": 95
+    },
+    "Balanced": {
+      "overlap": 4,
+      "unique_surfaced": 16,
+      "diversity_gain_pct": 80
+    }
+  },
   "key_findings": [
-    "Engagement algorithms would bury 8 articles that match 'Lifelong Learner' preferences in the bottom half of results.",
-    "Value-sensitive ranking surfaces 8 educational/optimistic articles that engagement would deprioritize.",
-    "Clickbait like 'This One Weird Trick' ranks #1-3 in engagement but drops to bottom half with Educational weighting.",
-    "The 'Lifelong Learner' config provides 40-60% different content than engagement-optimized feeds."
+    "Out of 250 real news articles, engagement algorithms would bury 5 high-value articles in the bottom half.",
+    "Value-sensitive ranking surfaces 5 educational/optimistic articles that engagement would deprioritize.",
+    "'Lifelong Learner' config provides 90% different content than engagement-optimized feeds.",
+    "'Morning Motivation' achieves maximum diversity with 95% unique content.",
+    "Even 'Balanced' weighting surfaces 16 articles invisible to engagement algorithms."
   ]
 }

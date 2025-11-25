@@ -1,139 +1,212 @@
 {
+  "n_articles": 250,
   "config_diversity": {
     "Engagement-Optimized": {
-      "entropy": 0.578,
-      "source_diversity": 1.0,
-      "value_coverage": 0.75,
+      "entropy": 0.467,
+      "source_diversity": 0.35,
+      "topic_diversity": 1.0,
+      "unique_sources": 7,
+      "unique_topics": 8,
       "dominant_value_distribution": {
         "Optimistic": 0,
-        "Educational": 1,
-        "Urgent": 2,
-        "Controversial": 7
+        "Urgent": 7,
+        "Educational": 0,
+        "Controversial": 13
       }
     },
     "Lifelong Learner": {
-      "entropy": 0.678,
-      "source_diversity": 1.0,
-      "value_coverage": 1.0,
+      "entropy": 0.789,
+      "source_diversity": 0.45,
+      "topic_diversity": 0.875,
+      "unique_sources": 9,
+      "unique_topics": 7,
       "dominant_value_distribution": {
-        "Optimistic": 1,
-        "Educational": 7,
+        "Optimistic": 2,
         "Urgent": 1,
-        "Controversial": 1
+        "Educational": 7,
+        "Controversial": 10
       }
     },
     "Morning Motivation": {
-      "entropy": 0.685,
-      "source_diversity": 1.0,
-      "value_coverage": 1.0,
+      "entropy": 0.97,
+      "source_diversity": 0.4,
+      "topic_diversity": 0.875,
+      "unique_sources": 8,
+      "unique_topics": 7,
       "dominant_value_distribution": {
-        "Optimistic": 2,
-        "Educational": 6,
-        "Urgent": 2,
-        "Controversial": 0
+        "Optimistic": 3,
+        "Urgent": 5,
+        "Educational": 7,
+        "Controversial": 5
       }
     },
     "News Junkie": {
-      "entropy": 0.648,
-      "source_diversity": 1.0,
-      "value_coverage": 0.75,
+      "entropy": 0.745,
+      "source_diversity": 0.35,
+      "topic_diversity": 0.75,
+      "unique_sources": 7,
+      "unique_topics": 6,
       "dominant_value_distribution": {
-        "Optimistic": 0,
-        "Educational": 1,
-        "Urgent": 3,
-        "Controversial": 6
+        "Optimistic": 1,
+        "Urgent": 2,
+        "Educational": 5,
+        "Controversial": 12
       }
     },
     "Balanced": {
-      "entropy": 0.923,
-      "source_diversity": 1.0,
-      "value_coverage": 1.0,
+      "entropy": 0.843,
+      "source_diversity": 0.4,
+      "topic_diversity": 0.75,
+      "unique_sources": 8,
+      "unique_topics": 6,
       "dominant_value_distribution": {
-        "Optimistic": 1,
-        "Educational": 3,
-        "Urgent": 4,
-        "Controversial": 2
+        "Optimistic": 2,
+        "Urgent": 2,
+        "Educational": 6,
+        "Controversial": 10
       }
     },
     "Maximum Diversity": {
-      "entropy": 0.923,
-      "source_diversity": 1.0,
-      "value_coverage": 1.0,
+      "entropy": 0.843,
+      "source_diversity": 0.4,
+      "topic_diversity": 0.75,
+      "unique_sources": 8,
+      "unique_topics": 6,
       "dominant_value_distribution": {
-        "Optimistic": 1,
-        "Educational": 3,
-        "Urgent": 4,
-        "Controversial": 2
+        "Optimistic": 2,
+        "Urgent": 2,
+        "Educational": 6,
+        "Controversial": 10
       }
     }
   },
   "filter_bubble_analysis": {
     "Engagement-Optimized": {
-      "bubble_score": 0.7,
+      "bubble_score": 0.65,
       "dominant_value": "Controversial",
+      "concentration_pct": 65.0,
       "distribution": {
         "Optimistic": 0,
-        "Educational": 1,
-        "Urgent": 2,
-        "Controversial": 7
+        "Urgent": 7,
+        "Educational": 0,
+        "Controversial": 13
       }
     },
     "Lifelong Learner": {
-      "bubble_score": 0.7,
-      "dominant_value": "Educational",
+      "bubble_score": 0.5,
+      "dominant_value": "Controversial",
+      "concentration_pct": 50.0,
       "distribution": {
-        "Optimistic": 1,
-        "Educational": 7,
+        "Optimistic": 2,
         "Urgent": 1,
-        "Controversial": 1
+        "Educational": 7,
+        "Controversial": 10
       }
     },
     "Morning Motivation": {
-      "bubble_score": 0.6,
+      "bubble_score": 0.35,
       "dominant_value": "Educational",
+      "concentration_pct": 35.0,
       "distribution": {
-        "Optimistic": 2,
-        "Educational": 6,
-        "Urgent": 2,
-        "Controversial": 0
+        "Optimistic": 3,
+        "Urgent": 5,
+        "Educational": 7,
+        "Controversial": 5
       }
     },
     "News Junkie": {
       "bubble_score": 0.6,
       "dominant_value": "Controversial",
+      "concentration_pct": 60.0,
       "distribution": {
-        "Optimistic": 0,
-        "Educational": 1,
-        "Urgent": 3,
-        "Controversial": 6
+        "Optimistic": 1,
+        "Urgent": 2,
+        "Educational": 5,
+        "Controversial": 12
       }
     },
     "Balanced": {
-      "bubble_score": 0.4,
-      "dominant_value": "Urgent",
+      "bubble_score": 0.5,
+      "dominant_value": "Controversial",
+      "concentration_pct": 50.0,
       "distribution": {
-        "Optimistic": 1,
-        "Educational": 3,
-        "Urgent": 4,
-        "Controversial": 2
+        "Optimistic": 2,
+        "Urgent": 2,
+        "Educational": 6,
+        "Controversial": 10
       }
     },
     "Maximum Diversity": {
-      "bubble_score": 0.4,
-      "dominant_value": "Urgent",
+      "bubble_score": 0.5,
+      "dominant_value": "Controversial",
+      "concentration_pct": 50.0,
       "distribution": {
-        "Optimistic": 1,
-        "Educational": 3,
-        "Urgent": 4,
-        "Controversial": 2
+        "Optimistic": 2,
+        "Urgent": 2,
+        "Educational": 6,
+        "Controversial": 10
       }
     }
   },
+  "topic_distribution": {
+    "Engagement-Optimized": {
+      "climate change": 5,
+      "politics": 3,
+      "sports": 2,
+      "technology": 2,
+      "economy business": 1,
+      "health": 3,
+      "science research": 1,
+      "education": 3
+    },
+    "Lifelong Learner": {
+      "education": 11,
+      "economy business": 3,
+      "sports": 1,
+      "politics": 1,
+      "health": 2,
+      "climate change": 1,
+      "technology": 1
+    },
+    "Morning Motivation": {
+      "climate change": 1,
+      "economy business": 5,
+      "education": 7,
+      "technology": 1,
+      "sports": 2,
+      "health": 2,
+      "politics": 2
+    },
+    "News Junkie": {
+      "education": 13,
+      "technology": 1,
+      "politics": 2,
+      "climate change": 2,
+      "health": 1,
+      "sports": 1
+    },
+    "Balanced": {
+      "education": 11,
+      "climate change": 2,
+      "economy business": 3,
+      "sports": 2,
+      "politics": 1,
+      "health": 1
+    },
+    "Maximum Diversity": {
+      "education": 11,
+      "climate change": 2,
+      "economy business": 3,
+      "sports": 2,
+      "politics": 1,
+      "health": 1
+    }
+  },
   "key_findings": [
-    "'Balanced' configuration produces the most diverse recommendations (entropy: 0.92).",
-    "'Engagement-Optimized' configuration produces the least diverse recommendations (entropy: 0.58).",
-    "Engagement-optimized feeds create filter bubbles with 70% concentration in 'Controversial'.",
-    "Balanced value-weighting improves content diversity by 60% compared to engagement optimization.",
-    "Value-sensitive ranking gives users control over their filter bubble - they can choose concentration or diversity."
+    "'Morning Motivation' produces the most diverse recommendations (entropy: 0.97, 7 topics).",
+    "'Engagement-Optimized' produces the least diverse (entropy: 0.47, concentrated in '{'Optimistic': 0, 'Urgent': 7, 'Educational': 0, 'Controversial': 13}').",
+    "Engagement-optimized feeds create filter bubbles with 65% concentration in 'Controversial'.",
+    "Balanced weighting improves content diversity by 81% vs engagement optimization.",
+    "Value-sensitive ranking gives users control over topic diversity: 8 vs 6 topics in top 20."
   ]
 }

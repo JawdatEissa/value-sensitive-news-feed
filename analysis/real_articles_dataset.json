@@ -1,0 +1,2019 @@
+{
+  "metadata": {
+    "fetched_at": "2025-11-24T18:55:50.990677",
+    "total_articles": 250,
+    "topics": [
+      "technology",
+      "politics",
+      "health",
+      "climate change",
+      "economy business",
+      "science research",
+      "education",
+      "sports"
+    ],
+    "source": "NewsAPI.org"
+  },
+  "articles": [
+    {
+      "title": "A New Light-Based Cancer Treatment Kills Tumor Cells and Spares Healthy Ones",
+      "description": "By combining LED technology and nanomaterials, researchers have created a therapy that eliminates cancer cells using localized heat without damaging healthy tissue.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-new-light-based-cancer-treatment-kills-tumor-cells-and-spares-healthy-ones/",
+      "publishedAt": "2025-11-04T09:30:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Inside the Multimillion-Dollar Plan to Make Mobile Voting Happen",
+      "description": "Political consultant Bradley Tusk has spent a fortune on mobile voting efforts. Now, he’s launching a protocol to try to mainstream the technology.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/bradley-tusk-mobile-voting-protocol/",
+      "publishedAt": "2025-11-14T17:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Is Waymo Ready for the Icy Streets of Detroit and Denver? It Had Better Be, Because It’s Coming",
+      "description": "Buckle up. Autonomous vehicle technology is moving to locales less-than-ideal conditions.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/waymo-detroit-denver-snow-2000686511",
+      "publishedAt": "2025-11-16T10:30:35Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Louvre heist inspires ad campaign for 'whisper' quiet lift",
+      "description": "Böcker is touting its \"quiet as a whisper\" technology for \"when you need to move fast\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cpd2zyl304do",
+      "publishedAt": "2025-10-24T04:35:48Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "China's investment spree in UK gave it access to military-grade technology, BBC told",
+      "description": "Tens of billions of pounds has been spent by the Chinese in the UK since 2000, Panorama has learned.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cvgmy5d7k84o",
+      "publishedAt": "2025-11-17T05:49:13Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "‘Eyes-off driving’ is coming, and we’re so not ready",
+      "description": "Last month, General Motors added its name to the growing list of automakers who are pursuing a novel type of partially automated technology called \"eyes-off driving.\" What they didn't do, though, is provide a thorough description of how they'll take responsib…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/812439/eyes-off-driving-level-3-legal-liability-crash",
+      "publishedAt": "2025-11-03T21:34:45Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Future Google TV devices might come with a solar-powered remote",
+      "description": "Epishine, a company that makes solar cells optimized for indoor lighting, has announced its technology is being used in a new remote control for Google TV devices, as spotted by 9to5Google. The remote will rely on rechargeable batteries instead of disposable …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/824255/google-tv-reference-remote-solar-power-epishine-ohsung-electronics",
+      "publishedAt": "2025-11-19T18:56:30Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Apple is planning to use a custom version of Google Gemini for Apple Intelligence",
+      "description": "Apple is preparing to power its AI-upgraded Siri with a custom version of Google’s Gemini AI model, according to a report from Bloomberg’s Mark Gurman. The iPhone maker will reportedly pay Google around $1 billion annually to gain access to the technology, wh…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/814654/apple-intelligence-google-gemini-ai-siri",
+      "publishedAt": "2025-11-05T20:12:33Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Senator Warren presses Trump admin on potential AI bailout plans",
+      "description": "Senator Elizabeth Warren (D-MA) is pressing the Trump administration for more information on potential plans to “prop up” major AI companies with money from taxpayers. In a letter to David Sacks, the White House special advisor for AI and Crypto, and Michael …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/823136/senator-elizabeth-warren-openai-trump-bailout",
+      "publishedAt": "2025-11-18T18:01:46Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "The AI Boom Is Fueling a Need for Speed in Chip Networking",
+      "description": "Next-gen networking tech, sometimes powered by light instead of electricity, is emerging as a critical piece of AI infrastructure.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-boom-networking-technology-photonics/",
+      "publishedAt": "2025-11-12T17:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "With the Rise of AI, Cisco Sounds an Urgent Alarm About the Risks of Aging Tech",
+      "description": "Generative AI is making it even easier for attackers to exploit old and often forgotten network equipment. Replacing it takes investment, but Cisco is making the case that it’s worth it.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/cisco-aging-technical-infrastructure/",
+      "publishedAt": "2025-11-20T10:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "An Introduction to DC Motor Technology",
+      "description": "[Thinking Techie] takes us back to basics in a recent video explaining how magnets, coils, brushed DC motors, and brushless DC motors work. If this is on your “to learn” list, or you ju…",
+      "source": "Hackaday",
+      "url": "https://hackaday.com/2025/11/16/an-introduction-to-dc-motor-technology/",
+      "publishedAt": "2025-11-17T06:00:36Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Immigration agents have new technology to identify and track people",
+      "description": "The Department of Homeland Security is adopting powerful new tools to monitor noncitizens. Privacy advocates are worried they erode privacy rights for immigrants and Americans alike.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/08/nx-s1-5585691/ice-facial-recognition-immigration-tracking-spyware",
+      "publishedAt": "2025-11-08T10:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Aura Ink Review (2025): Newspaper-Style Realism",
+      "description": "Aura's new digital photo frame changes the game with a fully wireless device and E Ink screen.",
+      "source": "Wired",
+      "url": "https://www.wired.com/review/aura-ink/",
+      "publishedAt": "2025-11-02T12:31:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Research: When Are Customers Willing to Try a New Technology?",
+      "description": "Marketers need to meet people during unexpected pockets of free time.",
+      "source": "Harvard Business Review",
+      "url": "https://hbr.org/2025/11/research-when-are-customers-willing-to-try-a-new-technology",
+      "publishedAt": "2025-11-05T15:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "The Worst Thing About AI Is That People Can’t Shut Up About It",
+      "description": "A plea from WIRED’s top boss: Say less.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-journalism-worst-thing-about-ai/",
+      "publishedAt": "2025-10-27T10:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Leaked details on Samsung's XR Smart Glasses: Transition lenses & built-in camera",
+      "description": "Samsung's forthcoming smart glasses, codenamed \"HAEAN,\" promise a fusion of style and technology, new leak suggests.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/gaming/virtual-reality/leaked-details-on-samsungs-xr-smart-glasses-transition-lenses-and-built-in-camera",
+      "publishedAt": "2025-11-20T13:24:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "AI Is Not God",
+      "description": "In recent times, there have been two techno-religious awakenings. Here comes the third?",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-religion-new-church-find-god/",
+      "publishedAt": "2025-10-27T10:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "The AI Data Center Boom Is Warping the US Economy",
+      "description": "Microsoft, Alphabet, Meta, and Amazon are investing tens of billions in data centers. AI infrastructure is now a key driver of US economic growth.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/data-center-ai-boom-us-economy-jobs/",
+      "publishedAt": "2025-11-05T20:45:38Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Samsung says the Galaxy S26 will get an AI upgrade with enhanced camera performance",
+      "description": "Samsung's recent earnings call hinted at the impending Galaxy S26 launch, revealing groundbreaking AI enhancements and potential new camera technology.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-says-the-galaxy-s26-will-get-an-ai-upgrade-with-enhanced-camera-performance",
+      "publishedAt": "2025-11-06T20:18:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "BDA China's Clark on China's Technology Landscape",
+      "description": "Duncan Clark, Chairman and Founder of BDA China, says China is a highly dynamic and competitive market for tech companies and that Chinese talent is a global...",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/video/bda-chinas-clark-chinas-technology-044947527.html",
+      "publishedAt": "2025-11-21T04:49:47Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Samsung previews HDR10 Plus Advanced, its answer to Dolby Vision 2",
+      "description": "During a press junket last week, Samsung showed a simulated demo of the new dynamic HDR format, and it includes six features similar to what the recently-revealed Dolby Vision 2 will offer. TVs from Samsung and any other manufacturers who support it will be a…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/813389/samsung-previews-hdr10-plus-advanced-its-answer-to-dolby-vision-2",
+      "publishedAt": "2025-11-04T18:36:19Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Anthropic will invest $50 billion in building AI data centers in the US",
+      "description": "Anthropic just announced plans to put $50 billion toward bolstering computing infrastructure in the US. As part of the initiative, the company is working with the AI cloud platform Fluidstack to build datacenters in Texas and New York, “with more sites to com…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/819072/anthropic-50-billion-infrastructure-ai-data-center-investment",
+      "publishedAt": "2025-11-12T17:17:06Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "3 CEOs on the frontlines of driverless tech challenged my assumptions on autonomy",
+      "description": "Three CEOs working on autonomy dispel some of the common misconceptions around driverless technology.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/ceos-on-autonomy-robotaxis-self-driving-nuro-kodiak-waabi-2025-11",
+      "publishedAt": "2025-11-02T08:21:01Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "I'm a UCLA student. Here's how I get the most out of OpenAI's new Atlas browser.",
+      "description": "Neuroscience & Entrepreneurship student Monica Adams shares three things she uses this new technology for.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/ucla-student-use-openai-atlas-browser-2025-10",
+      "publishedAt": "2025-10-24T15:01:01Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "October Layoffs Were the Worst Since 2003 and Hit Tech Workers Hard",
+      "description": "For coders, October royally sucked.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/october-layoffs-were-the-worst-since-2003-and-hit-tech-workers-hard-2000682936",
+      "publishedAt": "2025-11-07T14:15:59Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "In the First ‘Toy Story 5’ Trailer, the Age of Toys Is Over",
+      "description": "Greta Lee joins a cast that includes Tom Hanks and Tim Allen. The film opens June 19.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/toy-story-5-trailer-greta-lee-ipad-2000684434",
+      "publishedAt": "2025-11-11T20:12:11Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "OnePlus' latest tech promises to enhance the Android gaming experience",
+      "description": "OnePlus unveiled revolutionary gaming technology, set to enhance its flagship OnePlus 15, promising 120fps stability through cutting-edge chip-level optimizations.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/phones/oneplus/oneplus-latest-tech-promises-to-enhance-the-android-gaming-experience",
+      "publishedAt": "2025-11-04T14:14:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "How T-Mobile's 5G network is powering the F1 Las Vegas Grand Prix",
+      "description": "Formula 1 racing is surging in popularity, and T-Mobile's 5G network is set to power the Las Vegas Grand Prix using 5G technology.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/phones/t-mobile/how-t-mobiles-5g-network-is-powering-the-f1-las-vegas-grand-prix",
+      "publishedAt": "2025-11-17T14:38:39Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "This startup raised $26 million to protect data in subsea cables from hackers. Read the pitch deck.",
+      "description": "CyberRidge's technology manipulates light to conceal data from potential adversaries as it travels through fiber-optic cables.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/pitch-deck-cyberridge-funding-subsea-internet-cables-data-2025-10",
+      "publishedAt": "2025-10-28T13:02:50Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Amazon's TV and movie arm was hit during the company's broad layoffs. Here's what we know.",
+      "description": "Amazon MGM Studios was impacted by the broader layoffs announced Tuesday as the company leans into AI technology.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/amazon-layoffs-hit-mgm-studios-jobs-cut-gen-ai-2025-10",
+      "publishedAt": "2025-10-28T21:51:39Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Warren Buffett's Berkshire Hathaway reveals $4.3 billion Alphabet stake in his final weeks as CEO",
+      "description": "Berkshire Hathaway invested in Google's parent company, Alphabet, last quarter despite Warren Buffett's famous aversion to technology.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/warren-buffett-berkshire-hathaway-alphabet-google-stock-portfolio-ceo-retirement-2025-11",
+      "publishedAt": "2025-11-14T21:48:40Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "The Ultimate Pet Tech Roundup: CNET’s Pet Owners Tested Every Device to Find the Best",
+      "description": "From cameras and feeding stations to litterboxes and trackers, CNET dove into every kind of pet technology to find what’s worth your money and time.",
+      "source": "CNET",
+      "url": "https://www.cnet.com/home/smart-home/the-ultimate-pet-tech-roundup-cnets-pet-owners-tested-devices-to-find-the-best/",
+      "publishedAt": "2025-11-03T11:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "6 Women Inventors Who Changed Your Life, Even if You Didn’t Know It",
+      "description": "These are some of the women behind the technologies that make our modern world go round, from WiFi to windshield wipers.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/6-women-inventors-who-changed-your-life-even-if-you-didnt-know-it-2000687772",
+      "publishedAt": "2025-11-19T11:30:42Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "OpenAI Finalizes Corporate Restructuring, Gives Microsoft 27% Stake and Technology Access Until 2032",
+      "description": "Microsoft and OpenAI have finalized a new agreement that removes uncertainty for investors and clears the path for OpenAI to restructure as a for-profit business. Microsoft receives a 27% ownership stake in OpenAI worth approximately $135 billion and retains …",
+      "source": "Slashdot.org",
+      "url": "https://slashdot.org/story/25/10/28/149254/openai-finalizes-corporate-restructuring-gives-microsoft-27-stake-and-technology-access-until-2032",
+      "publishedAt": "2025-10-28T14:41:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Why Does So Much New Technology Feel Inspired by Dystopian Sci-Fi Movies?",
+      "description": "In a recent article published in the New York Times, author Casey Michael Henry argues that today's tech industry keeps borrowing dystopian sci-fi aesthetics and ideas -- often the parts that were meant as warnings -- and repackages them as exciting products …",
+      "source": "Slashdot.org",
+      "url": "https://entertainment.slashdot.org/story/25/11/07/0057237/why-does-so-much-new-technology-feel-inspired-by-dystopian-sci-fi-movies",
+      "publishedAt": "2025-11-07T07:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "I tried a Tesla FSD dupe. It's challenging how I think about the technology.",
+      "description": "Wayve is developing an advanced driver assistance system that is akin to Tesla's Full Self-Driving (Supervised).",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/wayve-tesla-full-self-driving-comparison-adas-2025-10",
+      "publishedAt": "2025-11-01T11:34:01Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Nvidia Bets the Future on a Robot Workforce",
+      "description": "From surgical robots to humanoid robot fleets for household chores, here's what Nvidia announced about its robots at GTC.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/nvidia-bets-the-future-on-a-robot-workforce-2000677996",
+      "publishedAt": "2025-10-28T22:10:47Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Taiwan to further tighten export controls for dual-use technology",
+      "description": "TAIPEI (Reuters) -Taiwan will tighten its export controls for potential dual-use civilian-military technology to include quantum computers and advanced...",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/taiwan-further-tighten-export-controls-011350049.html",
+      "publishedAt": "2025-11-18T01:13:50Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "AI Is the Bubble to Burst Them All",
+      "description": "I talked to the scholars who literally wrote the book on tech bubbles—and applied their test.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-bubble-will-burst/",
+      "publishedAt": "2025-10-27T10:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "NHS to offer same-day prostate cancer diagnosis",
+      "description": "The new trial, which uses AI, has been described as a \"game changer\" for treating the disease.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cq6z8r7n6d1o",
+      "publishedAt": "2025-10-28T05:53:30Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Palantir CTO says AI doomerism is driven by a lack of religion",
+      "description": "\"I think the secularists in Silicon Valley are filling the God-shaped hole in their heart,\" said Shyam Sankar, Palantir's chief technology officer.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/palantir-shyam-sankar-skeptical-ai-jobs-2025-10",
+      "publishedAt": "2025-10-30T16:18:04Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "'Code quality' doesn't matter because it won't make you successful, Block's CTO says",
+      "description": "Block's chief technology officer, Dhanji Prasanna, says clean, elegant code is overrated — what matters is building products that solve real problems.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/block-cto-code-quality-sucess-solving-problems-dhanji-prasanna-2025-10",
+      "publishedAt": "2025-10-27T06:14:33Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "My 83-year-old mom had dementia, and I lived 1,200 miles away. My oldest son visited her regularly, and I called her every day.",
+      "description": "Heather Boynton felt guilty that she lived an 18-hour drive from her mom with dementia. But technology helped them both deal with the divide.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/lived-miles-from-mom-dementia-technology-helped-us-2025-10",
+      "publishedAt": "2025-10-27T16:34:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Tired of doomscrolling? It's time to start using an 'analog bag.'",
+      "description": "TikTokers are packing \"analog bags\" to curb doomscrolling. They say it's part of a wider effort to use phones and technology more intentionally.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/analog-bags-tiktok-trend-replacing-screen-time-2025-11",
+      "publishedAt": "2025-11-06T10:34:01Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Lumia 2 earrings arrive, and they track more than your smartwatch ever could",
+      "description": "Lumia unveiled the revolutionary Lumia 2 smart earrings, which not only elevate your style but also monitor vital health metrics, offering a blend of fashion and cutting-edge technology for a personalized wellness experience.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/wearables/lumia-2-launches-as-the-first-customizable-smart-earrings-that-track-your-overall-health",
+      "publishedAt": "2025-11-18T14:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Apple Suffers 2 Defeats in One Day Amid Patent War with Masimo",
+      "description": "The Apple-Masimo saga is long and has many plot twists.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/apple-suffers-2-defeats-in-one-day-amid-patent-war-with-masimo-2000686437",
+      "publishedAt": "2025-11-15T23:10:33Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Amazon CEO Now Says AI Is Not Responsible for Recent Layoffs",
+      "description": "CEO Andy Jassy told investors on Thursday that the cuts were based on ‘culture.’",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/amazon-ceo-now-says-ai-is-not-responsible-for-recent-layoffs-2000679893",
+      "publishedAt": "2025-10-31T00:15:14Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Breakthrough South Korean technology could be a game-changer in the future of transportation: 'We can … make a significant impact'",
+      "description": "It's a complex mix of elements, compounds, and technology.",
+      "source": "Yahoo Entertainment",
+      "url": "https://tech.yahoo.com/transportation/articles/breakthrough-south-korean-technology-could-090000501.html",
+      "publishedAt": "2025-11-09T09:00:00Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "Sorry Sony Fans, the PS6 May Be Even More PC Than Console, Too",
+      "description": "Get ready for the generation of consoles with the guts of a PC.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/sony-ps6-may-be-even-more-pc-than-console-2000683648",
+      "publishedAt": "2025-11-10T16:18:22Z",
+      "topic_query": "technology"
+    },
+    {
+      "title": "WIRED Roundup: Fandom in Politics, Zuckerberg’s Illegal School, and Nepal’s Discord Revolution",
+      "description": "In this episode of “Uncanny Valley,” we run through the top stories of the week and examine how some of the victories in the US November elections show the power of online fandom.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-wired-roundup-fandom-politics-zuckerberg-illegal-school-nepal-discord-revolution/",
+      "publishedAt": "2025-11-17T22:11:19Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The feud between Ben Shapiro and Nick Fuentes is now mainstream GOP politics",
+      "description": "Typically, the long-running MAGA influencer feud between white supremacist streamer Nick Fuentes and Jewish conservative podcaster Ben Shapiro - who despise each other for obvious reasons - would have been contained within the internet. Last week, it ratchete…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/814932/shapiro-fuentes-carlson-heritage-foundation",
+      "publishedAt": "2025-11-05T23:12:08Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Nancy Pelosi announces retirement after decades in US Congress",
+      "description": "Pelosi made history as the first female Speaker and left an indelible mark on US politics.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ce3xw3dw0zxo",
+      "publishedAt": "2025-11-06T14:14:51Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Emails highlight Jeffrey Epstein and Steve Bannon relationship",
+      "description": "New documents show the pair discussing travel arrangements and UK politics in messages from 2018.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ckgy81jlxqgo",
+      "publishedAt": "2025-11-14T22:39:09Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "A Woman’s Magic Transcends Politics and Borders in This Timely, Fantastical Short Story",
+      "description": "November's Lightspeed Magazine short story is 'In the Zone' by Lisa M. Bradley.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/a-womans-magic-powers-transcend-politics-and-borders-in-this-timely-fantastical-short-story-2000680162",
+      "publishedAt": "2025-11-06T23:00:07Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The History of the War That Shaped ‘The Phantom Menace’",
+      "description": "Although the 'Star Wars' prequels went on to feature a much more infamous conflict, a crucial battle emerged before 'The Phantom Menace' that would shape galactic politics for a generation.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/star-wars-stark-hyperspace-war-explained-2000689211",
+      "publishedAt": "2025-11-21T21:30:14Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Unlike the government, the quiz never stopped. Can you ace this week's test?",
+      "description": "This week's quiz is mercifully light on politics, unless you count President James Garfield, a Kennedy family member and a new House rep … OK, so it's not light on politics. But there are geese?",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/14/g-s1-97660/unlike-the-government-the-quiz-never-stopped-can-you-ace-this-weeks-test",
+      "publishedAt": "2025-11-14T10:01:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "What has 11 questions and makes you feel smart? Our news quiz!",
+      "description": "From monsters to politics and (maybe) everything in between, it's the weekly news quiz.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/10/31/g-s1-95763/trump-wikipedia-musk-shein-amazon-frankenstein-news-quiz",
+      "publishedAt": "2025-10-31T09:01:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The shutdown continues, but politics persists. That gives this quiz a lot of fodder",
+      "description": "Here are a bunch of questions about politics and one about bears.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/07/g-s1-96809/mamdani-election-pelosi-cheney-bears-news-quiz",
+      "publishedAt": "2025-11-07T10:01:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Why we’re going to keep talking about the Trump phone",
+      "description": "For the past couple of weeks, I’ve been asking — repeatedly — where the promised Trump phone is, whether it exists, and what happened to all the money people have already paid for deposits. And I’m going to keep doing that every week for the foreseeable futur…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/820887/why-we-keep-writing-about-trump-phone-t1",
+      "publishedAt": "2025-11-14T16:34:19Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "‘Jmail’ is like any other inbox, except this one has Jeffrey Epstein’s emails",
+      "description": "The more than 20,000 pages of Jeffrey Epstein emails released earlier this month by the House Oversight Committee have been enough to prompt more investigations into the convicted child sex offender and the people around him, like former Harvard president and…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/826901/jeffrey-epstein-files-emails-gmail-jmail",
+      "publishedAt": "2025-11-22T00:58:31Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Trump re-nominates billionaire Jared Isaacman to lead NASA",
+      "description": "President Donald Trump has once again picked tech billionaire Jared Isaacman to be the next NASA Administrator, five months after pulling the initial nomination he made last year. Isaacman, an Elon Musk ally and commercial astronaut who has travelled into orb…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/814035/donald-trump-jared-isaacman-nasa-nomination",
+      "publishedAt": "2025-11-05T10:47:34Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Senators propose banning teens from using AI chatbots",
+      "description": "A new piece of legislation could require AI companies to verify the ages of everyone who uses their chatbots. Sens. Josh Hawley (R-MO) and Richard Blumenthal (D-CT) introduced the GUARD Act on Tuesday, which would also ban everyone under 18 from accessing AI …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/808589/senators-ai-chatbot-bill-age-verification-teen-ban",
+      "publishedAt": "2025-10-28T22:42:04Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Trump’s DHS is recruiting ICE officers with a Halo meme",
+      "description": "After using the original Pokémon theme song in a montage of ICE raids, the Department of Homeland Security (DHS) is using another popular video game franchise to promote itself on social media: Halo. This morning, the DHS posted an image featuring Halo charac…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/807514/trump-white-house-dhs-ice-halo-image-meme-gamestop-console-wars",
+      "publishedAt": "2025-10-27T22:21:24Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "X’s messy About This Account rollout has caused utter chaos",
+      "description": "Yesterday X started rolling out a new About This Account feature, which included what country the account was created from and what country the account is “based” in (which is different from “connected via”). Head of product at X, Nikita Bier, was quick to sa…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/827279/xs-messy-about-this-account-rollout-has-caused-utter-chaos",
+      "publishedAt": "2025-11-23T18:55:41Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Big Tech tax breaks could’ve funded benefits for millions, Senator Warren finds",
+      "description": "President Donald Trump’s “Big Beautiful Bill” is handing out billions in tax breaks, and a new analysis from Senator Elizabeth Warren’s (D-MA) office is demonstrating just how substantial those sums are. Under the law, Google’s parent company, Alphabet, will …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/816267/senator-elizabeth-warren-tax-break-microsoft-amazon",
+      "publishedAt": "2025-11-07T13:52:26Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Zohran Mamdani won because he knew when to be online — and when not to",
+      "description": "Zohran Mamdani owes his win as New York City mayor substantially to his internet presence. Mamdani - as numerous writers have outlined - is good on social video. He picked a message, stuck to it, and adapted that platform to snappy soundbites across multiple …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/814065/zohran-mamdani-nyc-mayor-race-victory-online",
+      "publishedAt": "2025-11-05T13:21:16Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Why the DOJ's cases against Trump for election interference never came to a jury",
+      "description": "Injustice authors Carol Leonnig and Aaron Davis say following Jan. 6, the cases against the former president were stymied by the FBI's desire to preserve its independence from politics.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/04/nx-s1-5597873/why-the-dojs-cases-against-trump-for-election-interference-never-came-to-a-jury",
+      "publishedAt": "2025-11-04T16:33:10Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The latest Epstein emails reveal the powerful people who sought his counsel",
+      "description": "The latest emails from Jeffrey Epstein's estate show communications with a vast web of influential figures in politics, academia, business and more, even after he registered as a sex offender.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/20/nx-s1-5613427/epstein-files-chomsky-bannon-summers-democrats",
+      "publishedAt": "2025-11-20T10:00:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "'Teen Vogue' is moving under Vogue.com — and staffers are being laid off",
+      "description": "Teen Vogue covered fashion and celebrity, but also took in-depth looks at politics and social justice issues. The union representing workers at Condé Nast said six staffers are losing their jobs.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/04/nx-s1-5598290/teen-vogue-layoffs",
+      "publishedAt": "2025-11-04T19:56:36Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "A tale of two cities: London’s lesson for New York’s first Muslim mayor",
+      "description": "London mayor Sadiq Khan gives advice to the mayor-elect of New York City Zohran Mamdani",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct719k",
+      "publishedAt": "2025-11-06T10:00:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Google’s Nano Banana Pro generates excellent conspiracy fuel",
+      "description": "It was really easy getting Google's Gemini app to make an image of a second shooter at Dealey Plaza, the White House ablaze, and Mickey Mouse flying a plane into the Twin Towers. We asked and it complied. There were few filters or guardrails, another sign tha…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/826003/googles-nano-banana-pro-generates-excellent-conspiracy-fuel",
+      "publishedAt": "2025-11-21T10:50:31Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The FCC wants to roll back steps meant to stop a repeat of a massive telecom hack",
+      "description": "After one of the biggest telecom hacks in US history, the Federal Communications Commission (FCC) moved to enforce strict standards on carriers' cybersecurity measures. On Thursday, the agency is set to vote to roll back those requirements, arguing they were …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/824508/fcc-telecom-salt-typhoon-hack",
+      "publishedAt": "2025-11-19T22:34:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The Mafia Style in American Politics",
+      "description": "Trump is saying, essentially, If you don’t want to get hurt, you’ll do what I say.",
+      "source": "The Atlantic",
+      "url": "https://www.theatlantic.com/ideas/2025/11/mafia-style-american-politics/684863/",
+      "publishedAt": "2025-11-08T12:41:28Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The politics of purely client-side apps",
+      "description": "There's a surprisingly nuanced discussion in development about the political economy of clients and servers in the Atmosphere",
+      "source": "Leaflet.pub",
+      "url": "https://pfrazee.leaflet.pub/3m5hwua4sh22v",
+      "publishedAt": "2025-11-16T13:45:35Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Who is Rob Jetten, tipped to become youngest Dutch prime minister?",
+      "description": "Rob Jetten's electoral success has come as a surprise, but politically, all the stars were aligned for him to achieve it.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cr7m0n890npo",
+      "publishedAt": "2025-10-30T03:50:18Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Will the (latest) asylum system reforms work?",
+      "description": "The Home Secretary announces an overhaul of the asylum system, but will it work?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/p0mh7c8q",
+      "publishedAt": "2025-11-17T23:52:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Wikipedia co-founder joins editing conflict over the Gaza genocide page",
+      "description": "Wikipedia co-founder Jimmy Wales has jumped into a conflict over the online encyclopedia’s page on “Gaza genocide.” Just days after a Wikipedia editor froze changes to the article, Wales posted a statement on a page dedicated to discussing edits, saying the a…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/813245/wikipedia-co-founder-jimmy-wales-gaza-genocide",
+      "publishedAt": "2025-11-04T17:55:10Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "ICE is building a social media panopticon",
+      "description": "As Immigration and Customs Enforcement carries out raids across the country, the agency is working rapidly to expand an online surveillance system that could potentially track millions of users on the web. Federal records uncovered by The Lever reveal that IC…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/806425/ice-social-media-surveillance-free-speech-assault",
+      "publishedAt": "2025-10-24T19:58:07Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "President Trump’s ballroom design might not be AI — but it’s still a mess",
+      "description": "When President Donald Trump revealed the physical model of the sprawling ballroom that will replace the now-demolished East Wing of the White House, something just seemed off. The model, small enough to fit on a table, is supposed to be a representation of th…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/809914/trump-white-house-ballroom-3d-model-ai",
+      "publishedAt": "2025-10-30T15:37:41Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "ExxonMobil accuses California of violating its free speech",
+      "description": "ExxonMobil is suing California over state laws that compel large companies to share a more comprehensive picture of their greenhouse gas emissions, as well as disclose financial risks that climate change might pose to their investors. The oil and gas company …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/807357/exxon-lawsuit-california-greenhouse-gas-climate-reporting-laws",
+      "publishedAt": "2025-10-27T22:42:33Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The Sons of Trump’s Commerce Secretary Are Making Money in the Data Center Biz",
+      "description": "AI is good for politics and good for business too.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/the-sons-of-trumps-commerce-secretary-are-making-money-in-the-data-center-biz-2000689741",
+      "publishedAt": "2025-11-22T15:30:49Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The ‘De Facto Flag of Gen Z’: What the One Piece Flag Is Doing in Mexico During Protests",
+      "description": "It's being used around the globe by protesters. Why were Mexican “Generation Z” protesters flying an anime flag featuring a straw-hatted skull and cross-bones on Saturday?",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/gen-z-one-piece-flag-protests-2000686632",
+      "publishedAt": "2025-11-16T19:24:34Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "WATCH: Obama: 'Country and our politics are in a pretty dark place right now'",
+      "description": "Jersey's race for governor at a rally in Newark on Saturday, saying the \"country and our politics are in a pretty dark place right now.\"",
+      "source": "ABC News",
+      "url": "https://abcnews.go.com/Politics/video/obama-country-politics-pretty-dark-place-now-127114674",
+      "publishedAt": "2025-11-02T19:50:36Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Jim Avila, former longtime ABC News senior correspondent, dies at 69",
+      "description": "Jim Avila served as an ABC News senior correspondent and a 20/20 correspondent based in Los Angeles, specializing in politics, justice, law and consumer investigations.",
+      "source": "ABC News",
+      "url": "https://abcnews.go.com/US/jim-avila-former-longtime-abc-news-senior-correspondent/story?id=127481726",
+      "publishedAt": "2025-11-13T16:44:57Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Joe Rogan Subreddit Bans ‘Political’ Posts, Sends Fans Into Fits of Confusion",
+      "description": "\"Will you ban Joe Rogan from talking about politics then?\" one commenter asked",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/joe-rogan-subreddit-bans-political-posts-sends-fans-into-fits-of-confusion-2000689087",
+      "publishedAt": "2025-11-20T22:10:24Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Body Language Experts Say Marjorie Taylor Greene’s CNN Apology For 'Toxic Politics' Reveals More Than She Intended",
+      "description": "“It’s what we’re not seeing that is the concern,\" one expert said.",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/marjorie-taylor-greene-body-language-cnn-apology_n_691b4befe4b0b43a45c14a02",
+      "publishedAt": "2025-11-18T00:55:24Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "The Ideal That Underlies the Declaration of Independence",
+      "description": "Restoring stability to American politics will require reviving an age-old concept: common ground.",
+      "source": "The Atlantic",
+      "url": "https://www.theatlantic.com/ideas/2025/11/greatest-sentence-ever-isaacson-excerpt/684491/",
+      "publishedAt": "2025-11-09T12:00:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Americanswers on 5 Live! Why is Donald Trump threatening to sue the BBC for $1 billion?",
+      "description": "And how will the U.S. government shutdown end?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/p0mfxsk5",
+      "publishedAt": "2025-11-10T20:07:00Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "JFK's grandson Jack Schlossberg to run for Congress",
+      "description": "The Kennedy heir, who will be challenging for a New York seat, is best known for his outspoken political commentary online.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c201yyd9zndo",
+      "publishedAt": "2025-11-12T06:10:56Z",
+      "topic_query": "politics"
+    },
+    {
+      "title": "Withings’ urine scanning health tracker is now available for $350",
+      "description": "Withings first announced its U-Scan, a non-invasive device you install in your toilet to track various health metrics, at CES 2023 two years ago. Unlike Kohler’s Dekoda, which uses a camera to analyze your poop, the U-Scan detects and samples your urine, test…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/808381/withings-u-scan-toilet-urine-test-health-nutrio-calci",
+      "publishedAt": "2025-10-28T20:39:09Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Fitbit’s overhauled app and AI health coach arrive today",
+      "description": "Fitbit's new Gemini-powered health coach is debuting in preview today, as part of an entirely new app experience that was announced back in August. Premium subscribers in the US on Android will have access to it first as it starts rolling out today, with plan…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/806243/fitbit-ai-health-coach-app-update-preview",
+      "publishedAt": "2025-10-27T16:22:17Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Americans brace for healthcare insurance costs to spike as subsidies set to end",
+      "description": "The monthly cost of health insurance could rise by 114% on average, according to health research nonprofit KFF.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cnvee260n8eo",
+      "publishedAt": "2025-11-01T16:47:30Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "No, ChatGPT hasn’t added a ban on giving legal and health advice",
+      "description": "OpenAI says ChatGPT’s behavior “remains unchanged” after reports across social media falsely claimed that new s updates to its usage policy prevent the chatbot from offering legal and medical advice. Karan Singhal, OpenAI’s head of health AI, writes on X that…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/812848/chatgpt-legal-medical-advice-rumor",
+      "publishedAt": "2025-11-03T22:20:38Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "The 6 Worst Health Scandals of the Past 25 Years",
+      "description": "From tainted baby powder to sketchy blood testing devices, medical scandals are alive and well this century.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/the-6-worst-health-scandals-of-the-past-25-years-2000681417",
+      "publishedAt": "2025-11-05T12:00:11Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Welp, Smart Earrings Are a Thing Now",
+      "description": "Lumia is ready to release its health-tracking smart earrings to the masses.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/lumia-smart-earring-2-health-tracking-price-release-date-2000687118",
+      "publishedAt": "2025-11-18T15:00:51Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Nationwide Listeria Outbreak Linked to Pasta Turns Deadlier: Here’s What to Avoid",
+      "description": "More cases and deaths in new states have been detected over the past month, health officials report.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/nationwide-listeria-outbreak-linked-to-pasta-turns-deadlier-heres-what-to-avoid-2000681318",
+      "publishedAt": "2025-11-04T16:55:22Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "RFK Jr. Is Now Blaming Vaccines on Peanut Allergies, Despite the Evidence",
+      "description": "At a recent event this week, the health secretary speculated that aluminum in vaccines is causing children's peanut allergies.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/rfk-jr-is-now-blaming-vaccines-on-peanut-allergies-despite-the-evidence-2000689593",
+      "publishedAt": "2025-11-21T21:35:51Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Despairing homeowners plagued by damp urge government to fix 'botched' insulation",
+      "description": "Insulation installation schemes damaged many homes and left a legacy of health problems for residents.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ce8g3018krro",
+      "publishedAt": "2025-10-30T05:56:44Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Farewell regular flat white. 'Functional' coffees are hitting the high street",
+      "description": "Mushroom and ashwagandha coffees are spreading from health stores to UK high streets.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cp85815r7m0o",
+      "publishedAt": "2025-11-23T00:02:42Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Funding NHS facilities with private finance a breach of manifesto, Labour MPs say",
+      "description": "The government is considering using taxpayer money and private finance to build new health centres.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cp8y8g7djxlo",
+      "publishedAt": "2025-11-21T06:01:22Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Skinny Is the New Fat: Plenty of People Have ‘Normal’ BMI but Hidden Obesity, Study Finds",
+      "description": "New research continues to show that many people meet the criteria for obesity and associated health problems, even if their BMI looks fine.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/skinny-is-the-new-fat-plenty-of-people-have-normal-bmi-but-hidden-obesity-study-finds-2000677510",
+      "publishedAt": "2025-10-27T20:00:18Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Care workers charged following BBC Panorama probe",
+      "description": "Two care workers are charged with the ill-treatment of four people at a mental health unit in 2022.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c14p2jkrvy7o",
+      "publishedAt": "2025-11-09T15:33:21Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Inquiry to review rising levels of youth inactivity",
+      "description": "Former Labour Health Secretary Alan Milburn will lead the investigation, with conclusions set to be published next summer.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c0l7elxrr7ko",
+      "publishedAt": "2025-11-09T05:11:31Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "OpenAI Data Shows Hundreds of Thousands of Users Display Signs of Mental Health Challenges",
+      "description": "The company's position seems to be that's not that bad.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/openai-data-shows-hundreds-of-thousands-of-users-display-signs-of-mental-health-challenges-2000677589",
+      "publishedAt": "2025-10-27T22:00:23Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Meta repents again to Republicans in hearing over moderation, while Google stands its ground",
+      "description": "At a Senate hearing Wednesday on government censorship of tech platforms, a Meta executive expressed regret to Republican lawmakers for failing to speak out more against the Biden administration's requests that it remove health and election misinformation, in…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/809613/senate-commerce-jawboning-tech-speech-hearing",
+      "publishedAt": "2025-10-29T22:06:23Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "The Apple Watch Series 11 has plunged to a record low price",
+      "description": "The latest Apple Watch SE impressed us with all of its upgrades this year, but the Apple Watch Series 11 is still the better option if you’re an iPhone owner who requires more advanced health notifications. Thankfully it, like the SE,  is now down to a new re…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/823052/apple-watch-series-11-onn-4k-pro-deal-sale",
+      "publishedAt": "2025-11-18T16:52:56Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Hospital failings continued after Alice Figueiredo death, leaked documents show",
+      "description": "Four months after a young woman died in a mental health unit, another patient tried to harm herself in similar circumstances, leaked documents show.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c5ypq0y7997o",
+      "publishedAt": "2025-11-10T00:39:38Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Growing up as young man 'not easy' says PM in letter to son",
+      "description": "The PM urges men to talk openly about mental health in a letter to his son to mark International Men's Day.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ckgkgnk7nyeo",
+      "publishedAt": "2025-11-19T21:51:29Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Don't obsess over 8 hours sleep: Health tips from the BBC's twin doctors",
+      "description": "Dr Xand and Dr Chris van Tulleken  share four small but powerful tips they've learnt over the course of 30 episodes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c98nd0d61d0o",
+      "publishedAt": "2025-10-25T23:03:39Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "First-Ever Human Case of H5N5 Bird Flu Found in Washington",
+      "description": "The victim, an older adult who owns backyard chickens, remains hospitalized.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/first-ever-human-case-of-h5n5-bird-flu-found-in-washington-2000686941",
+      "publishedAt": "2025-11-17T16:40:22Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Beyond Ultra-Processed Foods: Can Farmers Fix Our Health and the Planet?",
+      "description": "James Rebanks on how to build a secure, sustainable and healthy food system.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/m002mbys",
+      "publishedAt": "2025-11-20T06:00:00Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Samsung’s Galaxy Buds 4 Pro Only Have One Shot at Challenging AirPods Pro 3",
+      "description": "Samsung's Galaxy Buds 4 Pro might arrive soon, but whether they can actually challenge AirPods Pro 3 depends on one key feature.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/samsungs-galaxy-buds-4-pro-only-have-one-shot-at-challenging-airpods-pro-3-2000677942",
+      "publishedAt": "2025-10-28T17:09:13Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Polar Loop Review: Better Than a Whoop 5.0?",
+      "description": "The new subscription-free fitness band is a solid competitor to Whoop, but with a big caveat.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/polar-loop-review-better-than-a-whoop-5-0-2000684399",
+      "publishedAt": "2025-11-15T13:00:13Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "NHS gets go-ahead to make thousands of redundancies",
+      "description": "The compromise deal would allow the NHS to overspend this year.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c3w9y9dpv5qo",
+      "publishedAt": "2025-11-12T05:27:06Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Telehealth Founder Convicted of Running Adderall Pill Mill",
+      "description": "\"This case represents one of the most egregious abuses of telehealth we’ve seen.\"",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/telehealth-founder-convicted-of-running-adderall-pill-mill-2000688666",
+      "publishedAt": "2025-11-20T10:00:54Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Canada Will Soon Lose Its Hard-Won Measles-Free Status. America Is Next",
+      "description": "After a year of ongoing outbreaks, Canada is expected to lose its measles-free status. Experts say the U.S. is on track for the same fate.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/canada-will-soon-lose-its-hard-won-measles-free-status-america-is-next-2000678788",
+      "publishedAt": "2025-10-30T01:00:18Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "This Is How Long Your Walks Should Be to Keep You Healthiest, Study Finds",
+      "description": "New research may have narrowed down the optimal length for your daily walks.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/this-is-how-long-your-walks-should-be-to-keep-you-healthiest-study-finds-2000677946",
+      "publishedAt": "2025-10-28T16:30:40Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "The MAHA Movement Has a New Misunderstood Hero: Elizabeth Holmes",
+      "description": "This tracks.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/the-maha-movement-has-a-new-misunderstood-hero-elizabeth-holmes-2000684876",
+      "publishedAt": "2025-11-12T20:35:05Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Should You Cold Plunge Before or After a Workout? (2025)",
+      "description": "If you’re going to suffer, make sure it’s worth the effort. The longevity experts explain how to get the best from your ice bath.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/cold-plunge-before-or-after-workout/",
+      "publishedAt": "2025-11-08T11:30:00Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "A Surprise Flu Variant Threw Off the Vaccine. Get Ready for a Brutal Winter",
+      "description": "Scientists are warning that this winter's flu vaccine will be less effective against an emerging variant of H3N2 flu named subclade K.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/a-surprise-flu-variant-threw-off-the-vaccine-get-ready-for-a-brutal-winter-2000686095",
+      "publishedAt": "2025-11-14T21:10:23Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "RFK Jr.’s FDA is in Meltdown Mode",
+      "description": "Reports suggest that, internally, the Food and Drug Administration is facing a crisis of confidence.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/rfk-jr-s-fda-is-in-meltdown-mode-2000682180",
+      "publishedAt": "2025-11-06T00:16:04Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "CDC Website Now Boosts Debunked Link Between Vaccines and Autism",
+      "description": "\"This represents a new and devastating turn by the CDC.\"",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/cdc-website-now-boosts-debunked-link-between-vaccines-and-autism-2000688898",
+      "publishedAt": "2025-11-20T17:10:48Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Gear News of the Week: Withings Launches Its Pee Scanner, and Samsung Shows Off a Trifold Phone",
+      "description": "Plus: Supercute kei cars from Honda and BYD, Insta360 has a cheaper 360 camera, and Nothing's latest phone won't be coming to the US, while the OnePlus 15 gets a launch date.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/gear-news-of-the-week-withings-launches-its-pee-scanner-and-samsung-shows-off-a-trifold-phone/",
+      "publishedAt": "2025-11-01T10:00:00Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Why is Bill Gates tone policing on climate change?",
+      "description": "Bill Gates wants us all to be more upbeat about climate change. He argues that we've made great progress on the problem, aided in large part by technological advances. So it's time to focus more on improving people's lives, particularly by fighting hunger and…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/808647/bill-gates-climate-change-ai-emissions-memo",
+      "publishedAt": "2025-10-29T12:05:45Z",
+      "topic_query": "health"
+    },
+    {
+      "title": "Climate Change Made Hurricane Melissa 4 Times More Likely, Study Suggests",
+      "description": "Unusually warm ocean temperatures fueled one of the worst hurricanes on record. New research finds climate change increased the storm’s likelihood.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/climate-change-made-hurricane-melissa-four-times-more-likely-study-suggests/",
+      "publishedAt": "2025-11-01T12:00:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Congrats, Humanity: We’re on Track for Record CO2 Emissions—Again",
+      "description": "Preliminary data on this year’s carbon emissions reinforces the fact that we need to act as fast as possible to avoid the worst impacts of climate change.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/congrats-humanity-were-on-track-for-record-co2-emissions-again-2000685164",
+      "publishedAt": "2025-11-13T00:01:13Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "UN climate talks fail to secure new fossil fuel promises",
+      "description": "Nearly 200 countries attended COP30, which aimed to commit the world to take more action on climate change.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c75vn7yel73o",
+      "publishedAt": "2025-11-22T20:57:21Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "How one mountain town hopes AI can help it fight wildfires",
+      "description": "A popular ski resort town in Colorado is adopting a new AI Smart City Solution from Hewlett Packard Enterprise (HPE) to help it better detect wildfires, as well as update a range of other city services. Vail is expanding its firefighting toolbox as hotter, mo…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/809348/ai-fire-detection-vail-hpe-smart-city-platform",
+      "publishedAt": "2025-10-29T20:48:30Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "An Invasive Disease-Carrying Mosquito Has Spread to the Rocky Mountains",
+      "description": "The Aedes aegypti mosquito that can carry dengue, yellow fever, and Zika was thought to be too reliant on a hot and wet climate to survive in the Mountain West. But now, a population is thriving in Western Colorado.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-disease-carrying-mosquito-has-landed-in-the-rocky-mountains-where-it-historically-couldnt-survive/",
+      "publishedAt": "2025-11-15T12:00:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "What's The Point Of COP?",
+      "description": "The UN’s annual climate conference kicks off in Brazil.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/sounds/play/p0mf5kvn",
+      "publishedAt": "2025-11-06T18:41:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "The Odd Symmetry Between Earth’s Northern and Southern Hemispheres Is Breaking Down",
+      "description": "The shift could lead to different weather patterns and alter the planet's climate.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/the-odd-symmetry-between-earths-northern-and-southern-hemispheres-is-breaking-down-2000677592",
+      "publishedAt": "2025-10-27T20:30:35Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Fossil fuel emissions rise again - but renewables boom offers hope for climate",
+      "description": "Carbon emissions from burning fossil fuels are forecast to reach a new high in 2025 but could soon peak.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c620q30w0q0o",
+      "publishedAt": "2025-11-13T03:16:15Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Bill Gates is pushing back against the 'doomsday outlook' on climate change",
+      "description": "Billionaire Bill Gates emphasized climate change's impact on poor countries and called for a focus on poverty and disease rather than emission goals.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bill-gates-pushes-back-against-doomsday-outlook-on-climate-change-2025-10",
+      "publishedAt": "2025-10-28T14:49:39Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Senate approves legislation to end shutdown. And, where climate change efforts stand",
+      "description": "The House returns to vote on a bipartisan bill that could end the government shutdown. And, at the COP30, data show the world is still far from meeting its climate goals.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/11/g-s1-97364/up-first-newsletter-house-returns-government-shutdown-cop30",
+      "publishedAt": "2025-11-11T12:24:02Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Humanity Has Missed 1.5C Climate Target, Says UN Head",
+      "description": "Humanity has failed to limit global heating to 1.5C and must change course immediately, the secretary general of the UN has warned. From a report: In his only interview before next month's Cop30 climate summit, Antonio Guterres acknowledged it is now \"inevita…",
+      "source": "Slashdot.org",
+      "url": "https://news.slashdot.org/story/25/10/28/1951245/humanity-has-missed-15c-climate-target-says-un-head",
+      "publishedAt": "2025-10-28T20:10:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "EU agrees weakened climate target in final-hour deal for COP30",
+      "description": "<body><p>STORY: After intense negotiations, EU climate ministers have agreed on a 2040 climate change target ahead of the COP30 summit in Brazil.</p><p>The...",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/videos/eu-agrees-weakened-climate-target-174322067.html",
+      "publishedAt": "2025-11-05T17:43:22Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "14 U.S. States Most Likely To Survive A Global Climate Crisis",
+      "description": "As climate change gets worse, these states are the most likely to survive it.",
+      "source": "Bolde.com",
+      "url": "https://www.bolde.com/14-u-s-states-most-likely-to-survive-a-global-climate-crisis/",
+      "publishedAt": "2025-10-24T10:15:45Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Chance of snow in UK this week after Storm Claudia clears",
+      "description": "As the rains clear, northerly winds will turn our weather much colder next week with the chance of snow in some parts.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/weather/articles/cy8ve54we24o",
+      "publishedAt": "2025-11-15T09:05:25Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "The new silicon valley (literally)",
+      "description": "Arizona's economy was once dominated by the \"five C's\": cotton, cattle, citrus, copper, and climate. But a new C has emerged that could grow to overshadow the rest: chips. New semiconductor manufacturing facilities are springing up across the greater Phoenix …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/features/825207/semiconductor-chip-manufacturing-new-silicon-valley",
+      "publishedAt": "2025-11-21T00:55:03Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Elon Musk revives billionaire beef with Bill Gates, says he better exit his ‘crazy short’ against Tesla soon or else add to his $1.5 billion in losses",
+      "description": "“I cannot take your philanthropy on climate change seriously when you have a massive short position against Tesla,” Musk said at the time Gates made his bet.",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/news/elon-musk-revives-billionaire-beef-110500826.html",
+      "publishedAt": "2025-11-18T11:05:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Alaska Native villages have few options and little US help as climate change devours their land",
+      "description": "Storms that battered Alaska's western coast this fall have brought renewed attention to low-lying Indigenous villages left increasingly vulnerable by climate...",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/alaska-native-villages-few-options-141014497.html",
+      "publishedAt": "2025-11-22T14:10:14Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Iran's Capital Is Moving. The Reason Is an Ecological Catastrophe",
+      "description": "An anonymous reader quotes a report from Scientific American: Amid a deepening ecological crisis and acute water shortage, Tehran can no longer remain the capital of Iran, the country's president has said. The situation in Tehran is the result of \"a perfect s…",
+      "source": "Slashdot.org",
+      "url": "https://news.slashdot.org/story/25/11/22/0052243/irans-capital-is-moving-the-reason-is-an-ecological-catastrophe",
+      "publishedAt": "2025-11-22T03:30:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Elon Musk’s Grokipedia contains copied Wikipedia pages",
+      "description": "xAI’s Grokipedia, its Wikipedia-like online encyclopedia, is now live. The similarities go deeper than expected. Grokipedia’s design is pretty basic right now; like Wikipedia, the homepage is mostly just a big search bar, and entries resemble very basic Wikip…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/807686/elon-musk-grokipedia-launch-wikipedia-xai-copied",
+      "publishedAt": "2025-10-28T00:46:59Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Countries are gathering for climate negotiations. Here's where the U.S. stands",
+      "description": "Under President Trump, the U.S. has taken steps to roll back climate policies. Here are six significant changes.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/10/nx-s1-5601876/trump-cop30-climate-brazil-belem",
+      "publishedAt": "2025-11-10T10:00:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "3 massive changes you'll see as the climate careens toward tipping points",
+      "description": "Scientists are increasingly concerned that the planet is headed for massive, irreversible changes due to global warming. In some cases, those changes have already begun.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/19/nx-s1-5593087/climate-tipping-points-cop30-brazil-coral-glaciers-carbon",
+      "publishedAt": "2025-11-19T10:05:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "William announces Earthshot Prize 2025 winners in Rio",
+      "description": "Winners include a project for making the Atlantic Forest financially viable and a global ocean treaty initiative",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cy0y50457y9o",
+      "publishedAt": "2025-11-06T01:35:05Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Climate change intensified India's heatwaves in 2024 - Lancet study",
+      "description": "Climate change caused one-third of India’s 2024 heatwave days, worsening health and economic losses.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c5yp8r4ryvmo",
+      "publishedAt": "2025-10-30T11:03:40Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Health officials warn painful disease will become a major threat this decade: 'A large amount of human suffering'",
+      "description": "\"This is not just hypothetical future change.\"",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/health-officials-warn-painful-disease-002000994.html",
+      "publishedAt": "2025-11-17T00:20:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Perhaps we have what we need",
+      "description": "If the answer is over there, then we’re off the hook. If it comes from the future, comes from away, comes from someone else, then our job is to simply wait for it to arrive. But it could be that your organization already has all the resources it needs to chan…",
+      "source": "Seths.blog",
+      "url": "https://seths.blog/2025/11/perhaps-we-have-what-we-need/",
+      "publishedAt": "2025-11-08T10:03:00Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "COP30: World leaders take aim at Trump for climate inaction",
+      "description": "World leaders address COP30 climate summit in Belém and take aim at Trump record on climate change.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cn4j8dgnj1wo",
+      "publishedAt": "2025-11-06T18:49:14Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Was climate change to blame for the strength of Hurricane Melissa?",
+      "description": "A new study find that Hurricane Melissa's rapid intensification was six times more likely because of climate change.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/weather/articles/c205zwz4yj9o",
+      "publishedAt": "2025-11-06T14:56:10Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "William follows in mother Diana's footsteps with statue photo",
+      "description": "The Prince of Wales posed beneath the Christ the Redeemer statue 34 years after his mother did.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cge5zlgpydxo",
+      "publishedAt": "2025-11-05T15:37:27Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Powering AI Could Soon Use as Much Water as 10 Million Americans",
+      "description": "The researchers’ recommendations could reduce AI’s carbon emissions by up to 73%.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/training-ai-could-soon-use-as-much-water-as-10-million-americans-2000683679",
+      "publishedAt": "2025-11-10T16:35:45Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "After Ravaging Jamaica, Hurricane Melissa Isn’t Done Yet. Here’s What’s Next",
+      "description": "Hurricane Melissa weakened slightly as it crawled over Jamaica, but not enough to save Cuba from devastating impacts.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/after-ravaging-jamaica-hurricane-melissa-isnt-done-yet-heres-whats-next-2000678732",
+      "publishedAt": "2025-10-29T15:45:08Z",
+      "topic_query": "climate change"
+    },
+    {
+      "title": "Is AI Leading to Layoffs or Does the Economy Just Suck?",
+      "description": "Does the AI-ification of the economy mean less jobs, or does a faulty economy mean more AI?",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/is-ai-leading-to-layoffs-or-does-the-economy-just-suck-2000679535",
+      "publishedAt": "2025-10-30T19:40:43Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "The DoorDash Problem: How AI browsers are a huge threat to Amazon",
+      "description": "Let’s talk about AI and what I’ve been calling the “DoorDash problem.” This is about to define the next battle in AI, and it might completely transform not only how you order a sandwich — but also how the entire internet economy works in general. So what, exa…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/823909/the-doordash-problem-ai-agents-web-amazon-perplexity-lawsuit",
+      "publishedAt": "2025-11-20T15:32:31Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Microsoft Claims It Will Double Its Data Center Footprint in Two Years",
+      "description": "Microsoft's CEO, Satya Nadella, told investors that the company plans to double its data center footprint over the next two years.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/microsoft-doublea-data-centers-2000679081",
+      "publishedAt": "2025-10-30T01:00:18Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "$1 Trillion in Tech Stocks Sold Off as Market Grows Skeptical of AI",
+      "description": "What do bubbles do?",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/1-trillion-in-tech-stocks-sold-off-as-market-grows-skeptical-of-ai-2000683226",
+      "publishedAt": "2025-11-07T21:10:53Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Earnings season: Analysis of quarterly results from top market movers",
+      "description": "Each quarter, Business Insider tracks earnings reports, forecasts, and market reactions across major companies and sectors.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/earnings-season-quarterly-reports-stocks-markets",
+      "publishedAt": "2025-11-12T17:53:08Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Visa is diving deeper into the creator economy with new AI-powered financial tools",
+      "description": "Credit card giant Visa is deepening its relationship with creators by launching a new set of tools in partnership with the startup Karat Financial.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/visa-launches-ai-powered-creator-financial-tools-startup-karat-2025-11",
+      "publishedAt": "2025-11-11T10:30:02Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Business owners announce mass exodus from major city as voters approve sweeping new ban: 'Might as well just leave'",
+      "description": "\"It will be very hard, yeah, especially with the bad economy we experience now.\"",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/business-owners-announce-mass-exodus-115000003.html",
+      "publishedAt": "2025-11-12T11:50:00Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Meta's CTO explains why you should treat your relationships like investments",
+      "description": "Andrew Bosworth, the CTO of Meta, said you should manage your \"emotional economy\" like you manage your portfolio.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/meta-cto-andrew-bosworth-advice-treat-relationships-like-investments-2025-10",
+      "publishedAt": "2025-10-31T10:14:02Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "ServiceNow CEO says AI is reorienting the global economy",
+      "description": "ServiceNow CEO Bill McDermott weighs in on AI disruption, enterprise adoption, and the future of jobs.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/servicenow-ceo-bill-mc-dermott-ai-reorienting-global-economy-2025-10",
+      "publishedAt": "2025-10-29T20:19:37Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "The Latest: Trump putting a positive spin on the economy after voters rebuked his performance",
+      "description": "President Donald Trump is heading to Miami on Wednesday — the anniversary of his reelection to a second term — to speak to a forum of business leaders and...",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/latest-trump-putting-positive-spin-133236091.html",
+      "publishedAt": "2025-11-05T13:32:36Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Markets guru Liz Ann Sonders says the AI boom isn't dot-com bubble 2.0 — but disappointment could roil the economy",
+      "description": "Charles Schwab's Liz Ann Sonders told BI the \"ultimate risk\" is that AI companies disappoint, sending shockwaves through markets and the economy.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/liz-ann-sonders-schwab-ai-boom-dot-com-bubble-economy-2025-11",
+      "publishedAt": "2025-11-02T10:58:01Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "I moved to New York City on a whim after almost a decade in Florida. Here are the 11 biggest surprises, so far.",
+      "description": "After living in Florida for nearly a decade, I moved to New York on a whim, hoping to secure my career as a recent graduate in an uncertain economy.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/moving-to-new-york-from-florida-things-that-surprised-me",
+      "publishedAt": "2025-11-11T16:15:23Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Another Major Tech Company Just Announced Thousands of Layoffs",
+      "description": "Synopsys, a large company that supplies services to the semiconductor industry, will be laying off 2,000 workers, according to an SEC filing.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/another-major-tech-company-just-announced-thousands-of-layoffs-2000685222",
+      "publishedAt": "2025-11-13T00:13:14Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "The penny is no more. Good riddance.",
+      "description": "The White House DOGE was right: the penny has been a drain on the economy and should have been phased out long ago.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/last-us-penny-minted-good-riddance-2025-11",
+      "publishedAt": "2025-11-12T23:12:53Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "See inside American's new Airbus A321XLR, a long-range jet loaded with premium seats soon flying to the US and beyond",
+      "description": "American's new premium-heavy Airbus fleet will serve its special transcontinental routes before eventually expanding to international cities.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/see-inside-americans-new-a321xlr-complete-lie-flat-business-europe-2025-10",
+      "publishedAt": "2025-10-26T08:49:01Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Apollo Global Management’s Business Model Transformation",
+      "description": "What does it mean to be a scalable, modern investment firm?",
+      "source": "Harvard Business Review",
+      "url": "https://hbr.org/podcast/2025/11/apollo-global-managements-business-model-transformation",
+      "publishedAt": "2025-11-11T13:10:00Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Man becomes first to circumnavigate world on plane in economy class - in 67 hours",
+      "description": "A London tube driver has flown around the world in economy in just 67 hours for £1,300. Dale Charman, 44, set off from Heathrow and travelled via Kuala...",
+      "source": "Yahoo Entertainment",
+      "url": "https://uk.style.yahoo.com/man-becomes-first-circumnavigate-world-173433841.html",
+      "publishedAt": "2025-11-17T17:34:33Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "The 7 parts of the US economy that are already in a recession",
+      "description": "From homebuilding to trucking, major parts of the US economy are in deep trouble. The weakness could drag the whole country into a recession.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/recession-signs-industries-downturn-layoffs-unemployment-real-estate-restaurants-2025-11",
+      "publishedAt": "2025-11-23T09:36:01Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Why Reels' $50 billion business is great for Meta, but not creators",
+      "description": "Reels is on track to generate $50 billion a year. Even better for Meta: It gets all of its content for free, or close to it. Why do creators do it?",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/meta-reels-creator-economy-revenue-advertising-youtube-50-billion-2025-11",
+      "publishedAt": "2025-11-14T10:01:01Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Corporate America is trying to tell us something about the economy, top analyst says: A 3-year recession for ‘much of the private economy’ ended in April",
+      "description": "Morgan Stanley’s Mike Wilson was a lonely voice on Wall Street calling a “rolling recession” when others saw a boom. Now he sees a “rolling recovery.”",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/news/corporate-america-trying-tell-us-145030103.html",
+      "publishedAt": "2025-11-05T14:50:30Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "The whole economy is a casino. Businesses like Kalshi, Polymarket, and FanDuel are cashing in.",
+      "description": "America is willing to gamble on anything, from sports to the stock market to elections. Kalshi, Polymarket, and FanDuel are happy to take those bets.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/kalshi-polymarket-fanduel-draftkings-sports-betting-gambling-2025-11",
+      "publishedAt": "2025-11-06T09:07:01Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "White House eyes return to growth of 3%, 4% by early 2026 after shutdown knock",
+      "description": "By Andrea Shalal and Doina Chiacu WASHINGTON (Reuters) -The U.S. economy should return to growth of 3% to 4% by the first quarter of 2026, White House...",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/news/white-house-eyes-return-growth-183237050.html",
+      "publishedAt": "2025-11-11T18:32:37Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "I attended a class for TV and movie pros looking to work in the creator economy. Here were my 5 key takeaways.",
+      "description": "I shared my top takeaways of an industry 'master class' to help Hollywood vets pivot to the creator economy as traditional film and TV decline.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/hollywood-tv-movie-learn-about-creators-at-industry-master-class-2025-11",
+      "publishedAt": "2025-11-17T17:03:41Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "People are having fewer kids. Their choice is transforming the world's economy",
+      "description": "Family size around the world is dropping. That choice by couples is triggering a population shift that's sending shock waves through economies.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/10/27/nx-s1-5576355/population-babies-capitalism",
+      "publishedAt": "2025-10-27T09:00:00Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "New Trump Administration Energy Rule Would Enable Data Centers with ‘Large Loads’",
+      "description": "The \"urgent\" regulatory amendment from the Energy Department would benefit AI companies.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/ai-large-loads-2000676957",
+      "publishedAt": "2025-10-25T14:00:39Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Impact of US government shutdown far worse than expected, White House adviser says",
+      "description": "WASHINGTON (Reuters) -The economic impact of the U.S. government shutdown is far worse than expected, but the U.S. economy is likely to rebound quickly once ...",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/news/impact-us-government-shutdown-far-135946347.html",
+      "publishedAt": "2025-11-07T14:06:33Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "World's First Green Fuel Levy To Add Almost $32 To Air Fares",
+      "description": "Air passengers departing Singapore will pay a green fuel levy of as much as S$41.60 ($31.95) from next year as the city-state locks in a key step in its effort to cut the aviation industry's emissions. From a report: Travelers flying in economy and premium ec…",
+      "source": "Slashdot.org",
+      "url": "https://news.slashdot.org/story/25/11/10/1927209/worlds-first-green-fuel-levy-to-add-almost-32-to-air-fares",
+      "publishedAt": "2025-11-10T20:10:00Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "PR giant HAVAS Red relocates Pittsburgh office after decades downtown",
+      "description": "HAVAS Red is relocating its Pittsburgh office from downtown to East Liberty after decades in the central business district.",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/pr-giant-havas-red-relocates-162501335.html",
+      "publishedAt": "2025-11-04T16:25:01Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Could smaller families 'rewild' the planet — and make humans happier?",
+      "description": "Many economists and business leaders are raising alarms about falling birthrates. But advocates for lower human populations say a less crowded world will be happier and more sustainable.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/01/nx-s1-5551126/population-climate-families-children",
+      "publishedAt": "2025-11-01T09:00:00Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Palantir CEO Alex Karp Thinks the Haters Are ‘Confounded’ By His Success",
+      "description": "Palantir had some impressive quarterly earnings. Karp celebrated by publishing a manifesto.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/palantir-ceo-alex-karp-thinks-the-haters-are-confounded-by-his-success-2000680561",
+      "publishedAt": "2025-11-04T02:46:25Z",
+      "topic_query": "economy business"
+    },
+    {
+      "title": "Bugonia is a galaxy brained masterpiece",
+      "description": "We live in an age where it has become infinitely easier for people to lead lives that are wholly divorced from any semblance of reality. Conspiracy theories run rampant, science denial is en vogue, and there is a vast media ecosystem filled with charlatans en…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/808993/bugonia-review",
+      "publishedAt": "2025-10-30T12:06:44Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Science Keeps Dismantling Trump’s Tylenol-Autism Scare",
+      "description": "A new review shows a \"lack of robust evidence\" linking the use of Tylenol during pregnancy to either autism or ADHD.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/science-keeps-dismantling-trumps-tylenol-autism-scare-2000683647",
+      "publishedAt": "2025-11-10T17:15:57Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "How deep-sea mining could threaten a vital ocean food source",
+      "description": "The race to mine battery minerals from the ocean floor would create a new stream of waste that could rob sea life of a critical food source, according to new research published today in the journal Nature Communications. That could have far-reaching effects a…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/814694/deep-sea-mining-waste-battery-metals-research-trump",
+      "publishedAt": "2025-11-06T01:22:59Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Rediscovered Fossil Redraws the Map of Woolly Mammoth Territory",
+      "description": "New research shows that woolly mammoths roamed farther east than scientists previously thought.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/rediscovered-fossil-redraws-the-map-of-woolly-mammoth-territory-2000682181",
+      "publishedAt": "2025-11-08T11:00:09Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Science Explains Why It’s So Typical for First-Year Students to Pack on Pounds",
+      "description": "The \"freshman 15\" have become infamous enough to catch researchers' attention.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/science-explains-why-first-year-students-pack-on-pounds-so-quickly-2000681913",
+      "publishedAt": "2025-11-05T15:20:13Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Sea Urchins Are Basically Brains Covered in Spikes, Study Finds",
+      "description": "The pointy shell of sea urchins hides a remarkably complex neural network that resembles the brains of vertebrates, new research suggests.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/sea-urchins-are-basically-brains-covered-in-spikes-study-finds-2000684983",
+      "publishedAt": "2025-11-12T20:50:46Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Should Hitler's DNA have been studied – or just left alone?",
+      "description": "Ground-breaking research has made some fascinating discoveries on the dictator, from his ancestry to possible neurological disorders.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c5ylw4pz83do",
+      "publishedAt": "2025-11-15T01:06:21Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "8 Times Scientists and Inventors Tragically Died for Their Experiments",
+      "description": "Innovation can be deadly.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/8-times-scientists-and-inventors-tragically-died-for-their-experiments-2000684271",
+      "publishedAt": "2025-11-12T12:10:04Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "AMD, Department of Energy announce $1 billion AI supercomputer partnership",
+      "description": "AMD has sealed a $1 billion deal with the US Department of Energy to develop two supercomputers, Lux and Discovery, in collaboration with Oracle and Hewlett Packard Enterprise (HPE). Both supercomputers will live at Oak Ridge National Laboratory (ORNL) in Oak…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/807483/amd-department-of-energy-announce-1-billion-ai-supercomputer-partnership",
+      "publishedAt": "2025-10-27T22:16:48Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Aliens Might Not Do Physics Like We Do—and That’s a Problem",
+      "description": "Daniel Whiteson and Andy Warner’s upcoming book is a philosophical exploration of the humanity behind our desire to find aliens.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/aliens-might-not-do-physics-like-we-do-and-thats-a-problem-2000679701",
+      "publishedAt": "2025-11-02T11:00:56Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Astronomers Just Found a Sneaky Asteroid Near the Sun—and It Highlights a Dangerous Blind Spot",
+      "description": "Astronomers can usually spot \"planet killer\" asteroids long before they approach Earth. But what if they can't?",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/astronomers-just-found-a-sneaky-asteroid-near-the-sun-and-it-highlights-a-dangerous-blind-spot-2000675481",
+      "publishedAt": "2025-10-25T12:00:44Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Best Adaptogen Drinks and Functional Drinks of 2025: Get Clear",
+      "description": "I tasted dozens of mushroom teas, kava drinks, and party drinks to find the best. Brez and Juni are the two I recommend for most people looking for focus.",
+      "source": "Wired",
+      "url": "https://www.wired.com/gallery/best-adaptogen-drinks/",
+      "publishedAt": "2025-11-06T10:34:00Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Google updates its weather forecasts with a new AI model",
+      "description": "Google debuted a new and improved AI weather model today that will be incorporated into popular products like Search, Gemini, and Pixel phones.  The company’s AI-enhanced forecasts have proven themselves to be quite accurate so far. AI weather models have als…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/822489/weather-forecast-ai-model-google-weathernext",
+      "publishedAt": "2025-11-17T22:00:56Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "An Alzheimer's researcher walks 2 miles a day to keep his brain healthy as he ages. Here's the science.",
+      "description": "A Harvard neurologist shares how many steps you should aim for each day for a healthy brain to prevent memory loss and cognitive decline.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/brain-researcher-shares-daily-habit-to-prevent-alzheimers-2025-11",
+      "publishedAt": "2025-11-22T10:50:01Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "What Would it Take to Convince a Neuroscientist That an AI is Conscious?",
+      "description": "Before we can test for AI consciousness, we need to understand how consciousness actually emerges, experts say.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/what-would-it-take-to-convince-a-neuroscientist-that-an-ai-is-conscious-2000683232",
+      "publishedAt": "2025-11-11T12:00:58Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Type 1 diabetes is worse in the young - here's why",
+      "description": "They show cells that control blood sugar are more vulnerable in early childhood.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cd679yvee91o",
+      "publishedAt": "2025-11-13T02:48:00Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Eye-opening study reveals the home appliance that spews more benzene than secondhand smoke: 'You're at an elevated risk [of cancer]'",
+      "description": "The research showed indoor concentrations well above recommended health benchmarks.",
+      "source": "Yahoo Entertainment",
+      "url": "https://www.yahoo.com/news/articles/study-reveals-home-appliance-spews-110000657.html",
+      "publishedAt": "2025-11-02T10:00:00Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Penn State trustees approve $42.7 million worth of projects across University Park",
+      "description": "The board approved three distinct projects that touched on a residence hall, a building in Innovation Park and space in the Millennium Science Complex.",
+      "source": "Centre Daily Times",
+      "url": "https://www.centredaily.com/news/local/education/penn-state/article312816060.html",
+      "publishedAt": "2025-11-09T10:15:00Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "The Sierra Club opposes Florida’s black bear hunt. Here’s why | Column",
+      "description": "The Sierra Club believes that the management of Florida’s wildlife should be based on scientific research and data. Hunting should be authorized only when it...",
+      "source": "Tampa Bay Times",
+      "url": "http://www.tampabay.com/viewpoints/2025/11/13/sierra-club-opposes-floridas-black-bear-hunt-heres-why-column/",
+      "publishedAt": "2025-11-13T15:10:54Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "The CDC revives debunked 'link' between childhood vaccines and autism",
+      "description": "A Centers for Disease Control and Prevention webpage that previously stated \"Vaccines do not cause autism\" has been changed to cast doubt on the scientific research that supports the finding.",
+      "source": "NPR",
+      "url": "https://www.npr.org/sections/shots-health-news/2025/11/20/nx-s1-5615040/cdc-rfk-childhood-vaccines-autism",
+      "publishedAt": "2025-11-20T17:25:05Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "We Finally Know the Birthplace of the Mars-Sized Rock That Spawned Our Moon",
+      "description": "Earth and the planetary object that gave rise to the Moon were likely born in the same region of the solar system.",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/a-mars-sized-rock-slammed-into-earth-billions-of-years-ago-we-finally-know-where-it-came-from-2000688075",
+      "publishedAt": "2025-11-20T19:00:04Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "Nike is trying to sell you ‘mind-body’ shoes",
+      "description": "Nike’s new “neuroscience-based footwear” is designed to activate an athlete’s brain before and after a big game. The two shoes, a mule (the $95 Mind 001) and a lace-up sneaker (the $145 Mind 002), feature a distinctive array of 22 orange foam nodes embedded i…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/806259/nike-mind-neuroscience-footwear-foam-nodes",
+      "publishedAt": "2025-10-24T16:29:35Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "UK Signs Scaled-Back Scientific Collaboration With China",
+      "description": "The UK and China today signed a new bilateral agreement on scientific collaboration [non-paywalled source], narrowing the scope of their partnership to exclude sensitive technologies. Lord Patrick Vallance, Britain's science and technology minister, met his C…",
+      "source": "Slashdot.org",
+      "url": "https://science.slashdot.org/story/25/11/11/1355205/uk-signs-scaled-back-scientific-collaboration-with-china",
+      "publishedAt": "2025-11-11T14:01:00Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "All Lupus Cases May Be Linked To a Common Virus, Study Finds",
+      "description": "One of the most common viruses in the world could be the cause of lupus, an autoimmune disease with wide-ranging symptoms, according to a new study. From a report: Until now, lupus was somewhat mysterious: No single root cause of the disease had been found, a…",
+      "source": "Slashdot.org",
+      "url": "https://science.slashdot.org/story/25/11/14/0836231/all-lupus-cases-may-be-linked-to-a-common-virus-study-finds",
+      "publishedAt": "2025-11-14T14:40:00Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "A CEO accidentally gave a new project the same name as a famous OnlyFans model — and quickly changed it",
+      "description": "Inference rolled out an initiative called \"Project AELLA.\" The OnlyFans model Aella responded: \"Lmfao.\"",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/aella-name-inference-ceo-ai-startup-onlyfans-mixup-2025-11",
+      "publishedAt": "2025-11-12T18:47:05Z",
+      "topic_query": "science research"
+    },
+    {
+      "title": "How AI is fueling an existential crisis in education",
+      "description": "Here on Decoder, we’ve talked a lot about generative AI, which is a very big idea that is causing quite a few problems. One thing we keep hearing about over and over again is that generative AI is causing a lot of problems in schools. A lot of people out ther…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/815434/ai-education-schools-research-cheating-chatgpt-jobs-grades",
+      "publishedAt": "2025-11-06T15:28:10Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Parents Fell in Love With Alpha School’s Promise. Then They Wanted Out",
+      "description": "In Brownsville, Texas, some families found a buzzy new school’s methods—surveillance of kids, software in lieu of teachers—to be an education in and of itself.",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-teacher-inside-alpha-school/",
+      "publishedAt": "2025-10-27T10:00:00Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Lucy Powell elected Labour's deputy leader",
+      "description": "She defeated Education Secretary Bridget Phillipson in a race triggered by Angela Rayner's resignation.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c620g2gj0x5o",
+      "publishedAt": "2025-10-25T09:06:57Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Trump Picked an Interesting Day to Dismantle the Department of Education",
+      "description": "Jeffrey who?",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/trump-picked-an-interesting-day-to-dismantle-the-department-of-education-2000687584",
+      "publishedAt": "2025-11-18T18:50:08Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "This viral AI pen didn’t help me cheat",
+      "description": "A college student recently told me about the latest tech designed to help students cheat - and it wasn't ChatGPT. It was an actual, physical gadget marketed in YouTube ads as the workaround to physical, hardcopy tests, which are back in vogue now as AI tears …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/822151/ai-smart-pen-for-cheating-tests",
+      "publishedAt": "2025-11-19T15:12:20Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Staff wellbeing 'crisis' forcing teachers out of schools, charity says",
+      "description": "A poll of teachers around the UK suggests they have a poorer wellbeing than the general population.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/ce3x643pzveo",
+      "publishedAt": "2025-11-18T00:28:06Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Tech companies don’t care that students use their AI agents to cheat",
+      "description": "AI companies know that children are the future - of their business model. The industry doesn't hide their attempts to hook the youth on their products through well-timed promotional offers, discounts, and referral programs. \"Here to help you through finals,\" …",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/812906/ai-agents-cheating-school-students",
+      "publishedAt": "2025-11-04T13:20:33Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "How Gemini for Education accelerates learning for over 1 million Italian university students",
+      "description": "Five people in a bright classroom setting: four college-age students, two female and two male, are gathered around a silver laptop on a desk, collaborating on a project. An older female professor with grey hair is standing behind them, smiling and leaning",
+      "source": "Blog.google",
+      "url": "https://blog.google/outreach-initiatives/education/gemini-education-italian-university-students/",
+      "publishedAt": "2025-11-12T07:00:00Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Student-loan borrowers could lose access to public service debt relief under a new Trump rule. Here's what's changing.",
+      "description": "Trump's Department of Education finalized a rule that would narrow eligibility for the Public Service Loan Forgiveness program.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/what-are-the-pslf-loan-forgiveness-changes-trump-debt-relief-2025-11",
+      "publishedAt": "2025-11-02T08:01:01Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "My son is thriving in a public K-8 arts academy. If it didn't expand beyond elementary, I would have switched to a private middle school.",
+      "description": "\"If I didn't have the option of keeping my son in a K-8, I probably wouldn't go into public education for a middle school,\" Gabriela Marte said.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/son-thriving-in-k8-school-private-public-education-florida-2025-10",
+      "publishedAt": "2025-10-28T09:13:02Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Holocaust survivor and educator Manfred Goldberg dies aged 95",
+      "description": "The German Jewish boy who saw his school closed by the Nazis dedicated his life to educating young people.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c7v8jjny8nmo",
+      "publishedAt": "2025-11-06T21:18:55Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Trump administration shares new moves to dismantle more of the Education Department",
+      "description": "Some of the responsibilities the administration aims to move were explicitly assigned to the U.S. Education Department by Congress, raising questions about the legality of these changes.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/18/nx-s1-5607221/education-department-trump",
+      "publishedAt": "2025-11-18T18:25:50Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Federal special education staff may get their jobs back. But for how long?",
+      "description": "A new deal to end the government shutdown may briefly restore staff to U.S. Education Department offices that had been gutted by layoffs.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2025/11/13/nx-s1-5608038/shutdown-special-education-department-layoffs",
+      "publishedAt": "2025-11-13T20:19:58Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Trump's major student-loan repayment overhaul continues during the government shutdown",
+      "description": "Trump's Department of Education is kicking off the second week of negotiations on its student-loan repayment changes and new borrowing caps.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/trump-student-loan-debt-repayment-overhaul-continues-government-shutdown-2025-11",
+      "publishedAt": "2025-11-03T10:31:02Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Trump officially limits a major student-loan forgiveness program, blocking relief for some public servants",
+      "description": "The Department of Education said Public Service Loan Forgiveness will not \"subsidize illegal activity\" in its final rule limiting the program.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/trump-officially-limits-pslf-student-loan-forgiveness-blocks-debt-relief-2025-10",
+      "publishedAt": "2025-10-30T14:33:16Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "I can't wrap my head around why tablets and Chromebooks continue to become more popular",
+      "description": "Despite the Android-powered laptops on the horizon, Chromebooks and tablets reportedly saw steady growth in Q3 2025. Some of this has to do with the education segment, but that's not the whole story.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/tablets/more-and-more-people-are-buying-tablets-and-chromebooks-and-we-dont-really-know-why",
+      "publishedAt": "2025-11-17T18:14:52Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "N.J. school district employee arrested in drug ring bust, prosecutors say",
+      "description": "He was driving a board of education truck at the time of his arrest, officials said.",
+      "source": "nj.com",
+      "url": "https://www.nj.com/morris/2025/11/nj-borough-employee-arrested-in-drug-ring-bust-prosecutors-say.html",
+      "publishedAt": "2025-11-15T00:27:39Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Mortgages and AI to be added to the curriculum in English schools",
+      "description": "Ministers are making the changes for children in England after a review of what is taught in schools.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cddr3v6j9mmo",
+      "publishedAt": "2025-11-04T22:30:07Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Japan aquarium lets visitors smell animal butts for education",
+      "description": "Ever wondered what a hippo's behind smells like? The Atoa Aquarium in Kobe, Japan, offers an unconventional educational exhibit where visitors can learn what various animal butts smell like. The aquarium displays framed portraits with holes that release artif…",
+      "source": "Boing Boing",
+      "url": "https://boingboing.net/?p=1096884",
+      "publishedAt": "2025-11-05T14:30:00Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Lee County teacher sues district after reassignment over Charlie Kirk comment",
+      "description": "Morgan Wright, 51, who has taught physical education at Cape Coral’s Diplomat Elementary School, seeks preliminary and permanent injunctions.",
+      "source": "News-Press",
+      "url": "https://www.news-press.com/story/news/local/2025/11/05/lee-county-teacher-sues-over-discipline-after-charlie-kirk-comment/87102369007/",
+      "publishedAt": "2025-11-05T21:26:43Z",
+      "topic_query": "education"
+    },
+    {
+      "title": "Football Manager has finally added women's teams after 20 years. I put the game to the test",
+      "description": "The BBC's Tom Gerken plays the new version of the sports management video game after it faced delays and cancellations.",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/clyz8de5p57o",
+      "publishedAt": "2025-11-02T01:52:56Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "ESPN Bet is shutting down, and now ESPN is partnering with DraftKings",
+      "description": "ESPN Bet is winding down in favor of a new integration with DraftKings. In an announcement on Thursday, ESPN revealed that it will shutter the standalone betting app in December, while also cutting ties with Penn Entertainment, the company it worked with to d…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/815472/espn-bet-shutdown-draftkings-partnership",
+      "publishedAt": "2025-11-06T15:12:45Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Sports pirates just got some bad news",
+      "description": "Amazon's latest FireTV Stick only allows apps from its app store. It's one way it's cracking down on pirated content, including sports streams.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/sports-pirating-becomes-harder-amazon-firetv-sideloading-app-restrictions-2025-11",
+      "publishedAt": "2025-11-13T18:42:53Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Oct. 31, #403",
+      "description": "Here's today's Connections: Sports Edition answer and hints for groups. These clues will help you solve The New York Times' popular puzzle game, Connections: Sports Edition, every day.",
+      "source": "CNET",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-oct-31-403/",
+      "publishedAt": "2025-10-30T23:56:38Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Oct. 25, #397",
+      "description": "Here's today's Connections: Sports Edition answer and hints for groups. These clues will help you solve The New York Times' popular puzzle game, Connections: Sports Edition, every day.",
+      "source": "CNET",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-oct-25-397/",
+      "publishedAt": "2025-10-24T21:42:50Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Nov. 1, #404",
+      "description": "Here's today's Connections: Sports Edition answer and hints for groups. These clues will help you solve The New York Times' popular puzzle game, Connections: Sports Edition, every day.",
+      "source": "CNET",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-nov-1-404/",
+      "publishedAt": "2025-10-31T20:00:03Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Oct. 29, #401",
+      "description": "Here's today's Connections: Sports Edition answer and hints for groups. These clues will help you solve The New York Times' popular puzzle game, Connections: Sports Edition, every day.",
+      "source": "CNET",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-oct-29-401/",
+      "publishedAt": "2025-10-28T21:22:00Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Nov. 22, #425",
+      "description": "Here's today's Connections: Sports Edition answer and hints for groups. These clues will help you solve The New York Times' popular puzzle game, Connections: Sports Edition, every day.",
+      "source": "CNET",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-nov-22-425/",
+      "publishedAt": "2025-11-22T00:02:12Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "YouTube now rewards your likes with fun animations",
+      "description": "YouTube has introduced a new like button on select videos that rewards your engagement with a brief animation. The feature was first announced in mid-October as part of a slate of updates that included UI changes to make the platform easier to navigate, There…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/810319/youtube-like-button-animation-genre-user-interface-update",
+      "publishedAt": "2025-10-30T18:26:53Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "YouTube and Disney may be at war, but fans caught in the crossfire during sports season",
+      "description": "YouTube TV subscribers miss key sports and election coverage due to Disney and Google's ongoing dispute.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/streaming-tv/youtube-tv/youtube-and-disney-may-be-at-war-but-fans-caught-in-the-crossfire",
+      "publishedAt": "2025-11-05T20:43:39Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Sports Cars That are Surprisingly Reliable",
+      "description": "We’ve all heard the stereotype: sports cars are garage queens that spend more time being repaired than driven. And sure, there’s some truth to it with...",
+      "source": "Guessingheadlights.com",
+      "url": "https://guessingheadlights.com/sports-cars-that-are-surprisingly-reliable/",
+      "publishedAt": "2025-11-15T22:00:42Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "The OnePlus 15's display combines the best smart eye care features and an insanely smooth refresh rate to achieve the best display quality to date. Samsung and Apple should take notes",
+      "description": "The OnePlus 15 sports a new 165Hz OLED display with TÜV Rheinland Intelligent Eye Care certification, making it the best smartphone display to date.",
+      "source": "Android Central",
+      "url": "https://www.androidcentral.com/phones/oneplus/oneplus-15-display-review",
+      "publishedAt": "2025-11-13T14:30:00Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "YouTube TV, ESPN, and Disney: the latest on the blackout",
+      "description": "On October 31st, ESPN, ABC, Nat Geo, and over 20 other Disney-owned channels went dark on YouTube TV. As the two sides disagree about terms for a new content distribution contract, Google has accused Disney of trying to raise prices for its customers in an ef…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/817403/youtube-tv-disney-espn-blackout-updates",
+      "publishedAt": "2025-11-09T19:31:59Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Cleveland Guardians’ pitchers indicted for rigging online bets",
+      "description": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz were indicted in Brooklyn on charges that they conspired to illegally rig bets on pitches thrown during games. The two were charged with wire fraud conspiracy, conspiracy to influence sporting contest…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/817425/cleveland-guardians-pitchers-indicted-for-rigging-online-bets",
+      "publishedAt": "2025-11-09T23:22:44Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "How a sports nutritionist who's 'passionate about bread' sneaks protein and fiber into his diet",
+      "description": "A sports nutritionist who runs marathons shared how he balances a diet of carbohydrates, protein, and fiber.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/how-sports-nutritionist-adds-protein-fiber-high-carb-diet-2025-11",
+      "publishedAt": "2025-11-07T17:15:29Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "An investigation into rigged poker games and illegal sports gambling has the NBA on the ropes",
+      "description": "The cases illustrate the delicate relationship sports leagues have with the sportsbooks that pay them millions in sponsorship deals.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/nba-scandal-illegal-sports-gambling-rigged-poker-games-2025-10",
+      "publishedAt": "2025-10-24T16:29:21Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Everything a sports dietitian — and busy mom of 2 — eats to build muscle and fuel for workouts",
+      "description": "A sports dietitian shared what she eats in a day, from homemade chicken patties to soup with cottage cheese.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/sports-dietitian-mom-diet-build-muscle-strength-training-2025-11",
+      "publishedAt": "2025-11-11T19:27:15Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "Baseball broke containment during the World Series",
+      "description": "With the swing of a bat, another October came and went for those of us who love baseball. As languid and habitual as the rest of the season can feel, October baseball at its best is pure chaos: Night after night, there's a promise of something new, that you m…",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/814483/world-series-dodgers-blue-jays-fandom-social-media",
+      "publishedAt": "2025-11-05T20:26:53Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "The Sports-Betting Disaster",
+      "description": "Danny Funt writes about how the rise of “prop” bets helped create the conditions for the N.B.A.’s latest gambling scandal.",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/news/the-lede/the-sports-betting-disaster",
+      "publishedAt": "2025-10-28T10:00:00Z",
+      "topic_query": "sports"
+    },
+    {
+      "title": "YouTube TV sports fans are staring down the barrel of another weekend blackout",
+      "description": "The consensus among most experts was that the Disney-YouTube TV fight wouldn't last long. Now, execs are warning there isn't an end in sight.",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/business-insider-today-newsletter-november-14-2025-11",
+      "publishedAt": "2025-11-14T14:24:08Z",
+      "topic_query": "sports"
+    }
+  ]
+}

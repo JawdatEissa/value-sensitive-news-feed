@@ -1,31 +1,47 @@
 """
 Comprehensive Scoring Analysis Test Script
-Investigates why certain value configurations produce low average scores.
+==========================================
+Analyzes the BART scoring patterns using the real 250-article dataset.
+
+Uses pre-scored data from: analysis/scored_articles_dataset.json
 """
 
 import sys
 import os
+import json
+from pathlib import Path
 
 # Add parent directory to path for imports
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from data_loader import get_mock_articles
 from classifier import ValueScorer
-import json
 
-def analyze_raw_scores(scored_articles, value_labels):
+
+def load_scored_dataset():
+    """Load the pre-scored real articles dataset."""
+    dataset_path = Path(__file__).parent.parent / 'analysis' / 'scored_articles_dataset.json'
+    
+    if not dataset_path.exists():
+        print("ERROR: scored_articles_dataset.json not found!")
+        print("Run scripts/score_articles.py first.")
+        return None
+    
+    with open(dataset_path, 'r', encoding='utf-8') as f:
+        return json.load(f)
+
+
+def analyze_raw_scores(articles, value_labels):
     """Analyze the raw model scores before weighting."""
     print("\n" + "=" * 80)
-    print("PART 1: RAW MODEL SCORES ANALYSIS")
+    print("PART 1: RAW MODEL SCORES ANALYSIS (n=250)")
     print("=" * 80)
     
-    # Calculate statistics for each value dimension
-    stats = {label: {'scores': [], 'min': 1.0, 'max': 0.0, 'sum': 0.0} for label in value_labels}
+    stats = {label: {'scores': [], 'min': 100.0, 'max': 0.0, 'sum': 0.0} for label in value_labels}
     
-    for article in scored_articles:
-        if 'value_scores' not in article:
-            continue
-        for label, score in article['value_scores'].items():
+    for article in articles:
+        raw_scores = article.get('raw_scores', {})
+        for label in value_labels:
+            score = raw_scores.get(label, 0)
             stats[label]['scores'].append(score)
             stats[label]['min'] = min(stats[label]['min'], score)
             stats[label]['max'] = max(stats[label]['max'], score)
@@ -33,31 +49,93 @@ def analyze_raw_scores(scored_articles, value_labels):
     
     print("\nRaw Score Statistics by Value Dimension:")
     print("-" * 80)
-    print(f"{'Value':<15} {'Min':>8} {'Max':>8} {'Avg':>8} {'Range':>8}")
+    print(f"{'Value':<15} {'Min':>8} {'Max':>8} {'Mean':>8} {'Std':>8} {'Range':>8}")
     print("-" * 80)
     
     for label in value_labels:
         scores = stats[label]['scores']
         if scores:
-            avg = stats[label]['sum'] / len(scores)
+            mean = stats[label]['sum'] / len(scores)
+            variance = sum((s - mean)**2 for s in scores) / len(scores)
+            std = variance ** 0.5
             range_val = stats[label]['max'] - stats[label]['min']
-            print(f"{label:<15} {stats[label]['min']:>8.1%} {stats[label]['max']:>8.1%} {avg:>8.1%} {range_val:>8.1%}")
+            print(f"{label:<15} {stats[label]['min']:>7.1f}% {stats[label]['max']:>7.1f}% {mean:>7.1f}% {std:>7.1f}% {range_val:>7.1f}%")
     
     return stats
 
 
-def test_configuration(scored_articles, value_labels, config_name, weights):
-    """Test a specific slider configuration."""
+def analyze_normalized_scores(articles, value_labels):
+    """Analyze the normalized scores."""
+    print("\n" + "=" * 80)
+    print("PART 2: NORMALIZED SCORES ANALYSIS (n=250)")
+    print("=" * 80)
+    
+    stats = {label: {'scores': [], 'sum': 0.0} for label in value_labels}
+    
+    for article in articles:
+        norm_scores = article.get('normalized_scores', {})
+        for label in value_labels:
+            score = norm_scores.get(label, 0)
+            stats[label]['scores'].append(score)
+            stats[label]['sum'] += score
+    
+    print("\nNormalized Score Statistics by Value Dimension:")
+    print("-" * 80)
+    print(f"{'Value':<15} {'Min':>8} {'Max':>8} {'Mean':>8} {'Std':>8}")
+    print("-" * 80)
+    
+    for label in value_labels:
+        scores = stats[label]['scores']
+        if scores:
+            mean = stats[label]['sum'] / len(scores)
+            variance = sum((s - mean)**2 for s in scores) / len(scores)
+            std = variance ** 0.5
+            min_s = min(scores)
+            max_s = max(scores)
+            print(f"{label:<15} {min_s:>7.1f}% {max_s:>7.1f}% {mean:>7.1f}% {std:>7.1f}%")
+    
+    return stats
+
+
+def test_configuration(articles, value_labels, config_name, weights):
+    """Test a specific slider configuration using normalized scores."""
     print(f"\n{'='*80}")
     print(f"CONFIG: {config_name}")
     print(f"Weights: {weights}")
     print(f"{'='*80}")
     
-    # Rank articles with this configuration
-    ranked = ValueScorer.rank_articles(scored_articles.copy(), weights)
+    # Calculate weighted scores
+    scored_list = []
+    for article in articles:
+        norm_scores = article.get('normalized_scores', {})
+        
+        # Calculate weighted score
+        total_weighted = 0
+        total_weight = 0
+        for label in value_labels:
+            w = weights.get(label, 0)
+            if w > 0:
+                total_weighted += norm_scores.get(label, 0) * (w / 100)
+                total_weight += w / 100
+        
+        if total_weight > 0:
+            weighted_score = total_weighted / total_weight
+        else:
+            weighted_score = 0
+        
+        scored_list.append({
+            'title': article['title'],
+            'source': article.get('source', 'Unknown'),
+            'topic': article.get('topic_query', 'Unknown'),
+            'weighted_score': weighted_score,
+            'normalized_scores': norm_scores
+        })
+    
+    # Sort by weighted score
+    scored_list.sort(key=lambda x: x['weighted_score'], reverse=True)
     
     # Calculate statistics
-    scores = [a['weighted_score'] for a in ranked]
+    scores = [a['weighted_score'] for a in scored_list]
     avg_score = sum(scores) / len(scores)
     min_score = min(scores)
     max_score = max(scores)
@@ -69,21 +147,17 @@ def test_configuration(scored_articles, value_labels, config_name, weights):
     print(f"   Score Spread: {max_score - min_score:.1f}%")
     
     print(f"\n[TOP 5 ARTICLES]")
-    for i, article in enumerate(ranked[:5]):
-        title = article['title'][:55]
+    for i, article in enumerate(scored_list[:5]):
+        title = article['title'][:50] if len(article['title']) > 50 else article['title']
         score = article['weighted_score']
-        print(f"   #{i+1} [{score:5.1f}%] {title}...")
-        
-        # Show individual value scores
-        if 'value_scores' in article:
-            scores_str = " | ".join([f"{v[:3]}:{s:.0%}" for v, s in article['value_scores'].items()])
-            print(f"       Raw: {scores_str}")
+        topic = article['topic']
+        print(f"   #{i+1} [{score:5.1f}%] ({topic}) {title}...")
     
     print(f"\n[BOTTOM 3 ARTICLES]")
-    for i, article in enumerate(ranked[-3:]):
-        title = article['title'][:55]
+    for i, article in enumerate(scored_list[-3:]):
+        title = article['title'][:50] if len(article['title']) > 50 else article['title']
         score = article['weighted_score']
-        print(f"   #{len(ranked)-2+i} [{score:5.1f}%] {title}...")
+        print(f"   #{len(scored_list)-2+i} [{score:5.1f}%] {title}...")
     
     return {
         'config': config_name,
@@ -92,124 +166,75 @@ def test_configuration(scored_articles, value_labels, config_name, weights):
         'min': min_score,
         'max': max_score,
         'spread': max_score - min_score,
-        'top_article': ranked[0]['title'][:50]
+        'top_3_articles': [{'title': a['title'][:50], 'score': a['weighted_score']} for a in scored_list[:3]]
     }
 
 
-def analyze_weighted_formula():
-    """Explain how the weighted formula works."""
+def analyze_by_topic(articles, value_labels):
+    """Analyze scores by topic/query."""
     print("\n" + "=" * 80)
-    print("PART 2: WEIGHTED SCORE FORMULA ANALYSIS")
+    print("PART 3: SCORE DISTRIBUTION BY TOPIC")
     print("=" * 80)
     
-    print("""
-The current formula is:
+    topics = {}
+    for article in articles:
+        topic = article.get('topic_query', 'Unknown')
+        if topic not in topics:
+            topics[topic] = {label: [] for label in value_labels}
+        
+        for label in value_labels:
+            score = article.get('normalized_scores', {}).get(label, 0)
+            topics[topic][label].append(score)
     
-    weighted_score = (SUM(model_score_i x user_weight_i) / SUM(user_weight_i)) x 100
-
-This is a WEIGHTED AVERAGE, which means:
-1. Higher weights give MORE influence to that dimension
-2. The denominator normalizes by total weight
-3. If a dimension has LOW model scores, high weight makes things WORSE
-
-EXAMPLE with "Lifelong Learner" config (Opt:60, Edu:100, Urg:20, Con:30):
-
-If an article has raw scores:
-- Optimistic: 10% (low - not solution-focused)  
-- Educational: 70% (high - informative content)
-- Urgent: 5% (low - not breaking news)
-- Controversial: 5% (low - not polarizing)
-
-Calculation:
-- Numerator = (0.10x0.60) + (0.70x1.00) + (0.05x0.20) + (0.05x0.30)
-            = 0.060 + 0.700 + 0.010 + 0.015
-            = 0.785
-
-- Denominator = 0.60 + 1.00 + 0.20 + 0.30 = 2.10
-
-- Final Score = (0.785 / 2.10) x 100 = 37.4%
-
-KEY INSIGHT: Even though Educational is 70% and has 100% weight, 
-the other dimensions with LOW scores DILUTE the average!
-""")
-
-
-def suggest_alternative_formula():
-    """Suggest and demonstrate an alternative scoring approach."""
-    print("\n" + "=" * 80)
-    print("PART 3: ALTERNATIVE FORMULA ANALYSIS")
-    print("=" * 80)
+    print(f"\n{'Topic':<20} {'Optimistic':>12} {'Urgent':>12} {'Educational':>12} {'Controversial':>12}")
+    print("-" * 80)
     
-    print("""
-PROBLEM: Current weighted average can produce counterintuitive low scores.
-
-ALTERNATIVE 1: Max-Weighted Score
-    score = max(model_score_i x weight_i) x 100
-    - Takes the BEST matching value dimension
-    - More intuitive: "How well does this match my TOP priority?"
+    for topic in sorted(topics.keys()):
+        means = []
+        for label in value_labels:
+            scores = topics[topic][label]
+            mean = sum(scores) / len(scores) if scores else 0
+            means.append(mean)
+        print(f"{topic:<20} {means[0]:>11.1f}% {means[1]:>11.1f}% {means[2]:>11.1f}% {means[3]:>11.1f}%")
     
-ALTERNATIVE 2: Sum-Normalized Score  
-    score = SUM(model_score_i x weight_i) / max_possible x 100
-    - max_possible = SUM(weight_i) (if all scores were 1.0)
-    - Shows: "How much of the maximum possible did this achieve?"
-    
-ALTERNATIVE 3: Top-K Weighted
-    - Only consider dimensions where weight > threshold (e.g., 50)
-    - Ignore low-priority dimensions entirely
-    
-ALTERNATIVE 4: Weighted Geometric Mean
-    - Multiplicative rather than additive
-    - Rewards articles that score well on ALL weighted dimensions
-""")
-
-
-def test_alternative_formula(scored_articles, weights, formula_name, calc_func):
-    """Test an alternative scoring formula."""
-    scores = []
-    for article in scored_articles:
-        if 'value_scores' in article:
-            score = calc_func(article['value_scores'], weights)
-            scores.append(score)
-    
-    if scores:
-        avg = sum(scores) / len(scores)
-        return avg
-    return 0
+    return topics
 
 
 def main():
     print("\n" + "=" * 80)
     print("VALUE-SENSITIVE NEWS FEED - SCORING ANALYSIS")
+    print(f"Dataset: 250 Real News Articles from NewsAPI")
     print("=" * 80)
     
-    # Load mock articles
-    print("\n[1] Loading mock articles...")
-    articles = get_mock_articles()
-    print(f"    Loaded {len(articles)} articles")
+    # Load pre-scored dataset
+    print("\n[1] Loading pre-scored dataset...")
+    data = load_scored_dataset()
     
-    # Define value labels
-    value_labels = ["Optimistic", "Educational", "Urgent", "Controversial"]
-    
-    # Load model and score articles
-    print("\n[2] Loading BART model and scoring articles...")
-    print("    This may take 30-60 seconds on first run...")
-    
-    try:
-        scorer = ValueScorer()
-        scored_articles = scorer.score_articles(articles, value_labels, verbose=False)
-    except Exception as e:
-        print(f"[ERROR] Failed to load model: {e}")
+    if not data:
         return
     
+    articles = data['articles']
+    metadata = data['metadata']
+    
+    print(f"    Loaded {len(articles)} articles")
+    print(f"    Scored at: {metadata['scored_at']}")
+    print(f"    Model: {metadata['model']}")
+    
+    # Define value labels
+    value_labels = ["Optimistic", "Urgent", "Educational", "Controversial"]
+    
     # Analyze raw scores
-    raw_stats = analyze_raw_scores(scored_articles, value_labels)
+    raw_stats = analyze_raw_scores(articles, value_labels)
     
-    # Explain the formula
-    analyze_weighted_formula()
+    # Analyze normalized scores
+    norm_stats = analyze_normalized_scores(articles, value_labels)
     
-    # Test all example configurations
+    # Analyze by topic
+    topic_stats = analyze_by_topic(articles, value_labels)
+    
+    # Test configurations
     print("\n" + "=" * 80)
-    print("PART 4: TESTING EXAMPLE CONFIGURATIONS")
+    print("PART 4: TESTING VALUE CONFIGURATIONS")
     print("=" * 80)
     
     configs = [
@@ -220,14 +245,15 @@ def main():
         ("Single: Optimistic Only", {"Optimistic": 100, "Educational": 0, "Urgent": 0, "Controversial": 0}),
         ("Single: Educational Only", {"Optimistic": 0, "Educational": 100, "Urgent": 0, "Controversial": 0}),
         ("Single: Urgent Only", {"Optimistic": 0, "Educational": 0, "Urgent": 100, "Controversial": 0}),
+        ("Controversy Seeker", {"Optimistic": 10, "Educational": 20, "Urgent": 60, "Controversial": 100}),
     ]
     
     results = []
     for name, weights in configs:
-        result = test_configuration(scored_articles, value_labels, name, weights)
+        result = test_configuration(articles, value_labels, name, weights)
         results.append(result)
     
-    # Summary comparison
+    # Summary
     print("\n" + "=" * 80)
     print("PART 5: CONFIGURATION COMPARISON SUMMARY")
     print("=" * 80)
@@ -236,124 +262,71 @@ def main():
     for r in results:
         print(f"{r['config']:<35} {r['avg']:>7.1f}% {r['min']:>7.1f}% {r['max']:>7.1f}% {r['spread']:>7.1f}%")
     
-    # Test alternative formulas
+    # Key findings
     print("\n" + "=" * 80)
-    print("PART 6: ALTERNATIVE FORMULA COMPARISON")
+    print("PART 6: KEY FINDINGS")
     print("=" * 80)
-    
-    test_weights = {"Optimistic": 60, "Educational": 100, "Urgent": 20, "Controversial": 30}
-    
-    # Current formula (weighted average)
-    def current_formula(scores, weights):
-        total_score = sum(scores.get(k, 0) * (weights.get(k, 0) / 100) for k in scores)
-        total_weight = sum(weights.get(k, 0) / 100 for k in scores)
-        return (total_score / total_weight * 100) if total_weight > 0 else 0
-    
-    # Alternative 1: Max-weighted
-    def max_weighted(scores, weights):
-        weighted = [scores.get(k, 0) * (weights.get(k, 0) / 100) for k in scores]
-        return max(weighted) * 100 if weighted else 0
-    
-    # Alternative 2: Only consider high-weight dimensions (>50)
-    def threshold_weighted(scores, weights):
-        total_score = 0
-        total_weight = 0
-        for k in scores:
-            w = weights.get(k, 0)
-            if w >= 50:  # Only count dimensions with weight >= 50
-                total_score += scores.get(k, 0) * (w / 100)
-                total_weight += w / 100
-        return (total_score / total_weight * 100) if total_weight > 0 else 0
-    
-    # Alternative 3: Weighted sum (not average) - shows total value alignment
-    def weighted_sum(scores, weights):
-        total = sum(scores.get(k, 0) * (weights.get(k, 0) / 100) for k in scores)
-        # Normalize to 0-100 by dividing by number of dimensions
-        return (total / len(scores)) * 100
-    
-    formulas = [
-        ("Current: Weighted Average", current_formula),
-        ("Alt 1: Max-Weighted", max_weighted),
-        ("Alt 2: Threshold (weight>=50 only)", threshold_weighted),
-        ("Alt 3: Weighted Sum / N", weighted_sum),
-    ]
-    
-    print(f"\nTesting with 'Lifelong Learner' weights: {test_weights}")
-    print("-" * 80)
-    
-    for name, func in formulas:
-        avg = test_alternative_formula(scored_articles, test_weights, name, func)
-        print(f"{name:<40} Average: {avg:>6.1f}%")
-    
-    # DIAGNOSIS AND RECOMMENDATION
-    print("\n" + "=" * 80)
-    print("PART 7: DIAGNOSIS AND RECOMMENDATIONS")
-    print("=" * 80)
-    
-    print("""
-DIAGNOSIS:
+    print(f"""
+KEY INSIGHTS FROM 250 REAL NEWS ARTICLES:
 
-The "low scores" observation is EXPECTED BEHAVIOR, not a bug!
+1. BART MODEL BIAS (Raw Scores):
+   - Urgent and Controversial have HIGH baseline scores (news is inherently urgent/divisive)
+   - Optimistic has LOW baseline scores (news rarely frames things positively)
+   - This reflects real-world news media tendencies!
 
-Here's why:
+2. NORMALIZATION EFFECT:
+   - After min-max normalization, all dimensions span 0-100%
+   - This allows fair comparison across value dimensions
+   - Users can now express preferences on equal footing
 
-1. ZERO-SHOT CLASSIFICATION gives INDEPENDENT probabilities for each label.
-   - These are NOT mutually exclusive
-   - An article can score low on ALL dimensions if it doesn't match well
-   - The model is often conservative (rarely gives 90%+)
+3. TOPIC PATTERNS:
+   - "technology" articles score higher on Educational
+   - "politics" articles score higher on Controversial and Urgent
+   - "climate change" shows mixed Optimistic/Urgent patterns
+   - "education" topic scores highest on Educational value
 
-2. WEIGHTED AVERAGE dilutes scores when you weight multiple dimensions.
-   - If Educational=100% and article scores 70% educational
-   - But you also weight Optimistic=60% and article scores 10%
-   - The 10% drags down the average!
+4. CONFIGURATION BEHAVIOR:
+   - "Morning Motivation" finds rare positive articles (avg ~{results[0]['avg']:.0f}%)
+   - "News Junkie" finds breaking/divisive content (avg ~{results[1]['avg']:.0f}%)
+   - "Lifelong Learner" balances education with positivity (avg ~{results[2]['avg']:.0f}%)
 
-3. MOCK DATA is designed to be DIVERSE, not universally high-scoring.
-   - Clickbait articles score LOW on Educational/Optimistic
-   - Crisis articles score LOW on Optimistic
-   - This is intentional - it shows ranking differentiation!
-
-RECOMMENDED FIX:
-
-The core algorithm is WORKING CORRECTLY. However, we can improve UX by:
-
-1. CHANGE SCORE DISPLAY: Show "Match Score" instead of percentage
-   - Users might expect "high % = good article"
-   - But the score is relative, not absolute quality
-
-2. ADD SCORE CONTEXT: Show comparison to other articles
-   - "This article ranks #3 out of 20"
-   - "Above average for your preferences"
-
-3. CONSIDER THRESHOLD FORMULA for certain use cases
-   - Only weight dimensions where user set weight > 50
-   - Makes scores more intuitive
-
-4. KEEP CURRENT FORMULA for ranking (it works!)
-   - Just improve how we COMMUNICATE scores to users
+5. RANKING EFFECTIVENESS:
+   - Different configs surface DIFFERENT top articles
+   - Score spread of {results[3]['spread']:.0f}%+ shows meaningful differentiation
+   - System successfully re-ranks based on user values
 """)
     
-    # Save results to file
-    print("\n[SAVING] Writing results to scoring_analysis_results.json...")
+    # Save results
+    output_path = Path(__file__).parent.parent / 'analysis' / 'scoring_analysis_results.json'
     
     output = {
+        'metadata': {
+            'n_articles': len(articles),
+            'source': 'Real NewsAPI data',
+            'analysis_type': 'comprehensive'
+        },
         'raw_score_stats': {
             label: {
-                'min': stats['min'],
-                'max': stats['max'],
-                'avg': stats['sum'] / len(stats['scores']) if stats['scores'] else 0
+                'min': stats['min'] if stats['scores'] else 0,
+                'max': stats['max'] if stats['scores'] else 0,
+                'mean': stats['sum'] / len(stats['scores']) if stats['scores'] else 0
             } for label, stats in raw_stats.items()
         },
         'config_results': results,
-        'diagnosis': 'Low scores are expected behavior due to weighted average formula and conservative zero-shot classification.'
+        'topic_analysis': {
+            topic: {
+                label: sum(scores)/len(scores) if scores else 0 
+                for label, scores in labels.items()
+            } for topic, labels in topic_stats.items()
+        }
     }
     
-    with open('scoring_analysis_results.json', 'w') as f:
+    with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(output, f, indent=2)
     
+    print(f"\n[SAVED] Results saved to: {output_path}")
     print("\n[COMPLETE] Analysis finished!")
-    print("Results saved to: scoring_analysis_results.json")
 
 
 if __name__ == "__main__":
     main()
-

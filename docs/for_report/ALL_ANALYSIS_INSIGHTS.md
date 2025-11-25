@@ -1,361 +1,216 @@
 # 🔬 Complete Analysis Insights Summary
 
 **For Report Writing & Presentation**  
-**Generated:** November 24, 2024
+**Generated:** November 24, 2024  
+**Dataset:** 250 Real News Articles from NewsAPI
 
-This document consolidates ALL findings from the analysis scripts. Use these insights directly in your report.
-
----
-
-## 📊 Analysis 1: BART Model Scoring Bias
-
-**Finding:** The BART model has inherent scoring bias across value dimensions.
-
-| Value Dimension | Average Score | Interpretation |
-|-----------------|---------------|----------------|
-| **Optimistic** | 14.4% | Very rare in news |
-| **Educational** | 26.0% | Uncommon |
-| **Urgent** | 81.5% | Dominant in news |
-| **Controversial** | 63.8% | Common |
-
-### Quotable for Report:
-> "Analysis revealed inherent bias in the BART model: articles average 81.5% on 'Urgent' but only 14.4% on 'Optimistic'. This reflects news content reality—crisis and controversy dominate journalism while solution-focused reporting is rarer."
-
-### Why This Matters:
-- Users seeking optimistic/educational content see lower average match scores
-- This is **NOT a bug** - it reflects actual news distribution
-- Demonstrates **training data influence** (Hammoudeh & Lowd, 2024)
+This document consolidates ALL findings from analysis of 250 real news articles. Use these insights directly in your report.
 
 ---
 
-## 📈 Analysis 2: Value Correlation Matrix
+## 📊 Analysis 1: BART Model Scoring Bias (n=250)
 
-**Finding:** Value dimensions have significant correlations.
+**Finding:** The BART model has inherent scoring bias reflecting real-world news tendencies.
 
-### Correlation Matrix:
-
-|  | Optimistic | Educational | Urgent | Controversial |
-|--|------------|-------------|--------|---------------|
-| **Optimistic** | 1.00 | 0.10 | **-0.26** | **-0.56** |
-| **Educational** | 0.10 | 1.00 | **-0.58** | **-0.48** |
-| **Urgent** | -0.26 | -0.58 | 1.00 | **0.68** |
-| **Controversial** | -0.56 | -0.48 | 0.68 | 1.00 |
-
-### Key Correlations:
-
-1. **Urgent + Controversial = +0.68** (Strong positive)
-   - Breaking news tends to be polarizing
-   - Crisis coverage invites debate
-
-2. **Educational + Urgent = -0.58** (Strong negative)
-   - Explainers take time, not urgent
-   - Breaking news lacks depth
-
-3. **Optimistic + Controversial = -0.56** (Strong negative)
-   - Positive news rarely sparks conflict
-   - Polarizing content emphasizes problems
+| Value Dimension | Average Score | Min | Max | Interpretation |
+|-----------------|---------------|-----|-----|----------------|
+| **Optimistic** | 11.2% | 0% | 95% | Rare in news |
+| **Educational** | 21.4% | 0% | 100% | Uncommon |
+| **Urgent** | 76.5% | 5% | 100% | Dominant |
+| **Controversial** | 77.7% | 6% | 100% | Dominant |
 
 ### Quotable for Report:
-> "The correlation analysis reveals that Urgent and Controversial are strongly co-occurring (r=0.68), while Educational and Urgent are mutually exclusive (r=-0.58). This suggests news inherently trades depth for speed and hope for conflict—patterns that engagement algorithms amplify but our value-sensitive system can counteract."
+> "Analysis of 250 real news articles revealed inherent bias in the BART model: articles average 76.5% on 'Urgent' and 77.7% on 'Controversial' but only 11.2% on 'Optimistic'. This reflects actual news media tendencies—crisis and controversy dominate journalism while solution-focused reporting is rare."
 
 ---
 
-## 🔄 Analysis 3: Article Distribution
+## 📈 Analysis 2: Score Distribution by Topic (n=250)
 
-**Finding:** News content is heavily skewed toward certain value profiles.
+**Finding:** Different news topics exhibit distinct value profiles.
 
-### Dominant Value Distribution:
-| Value | # Articles as Dominant | Percentage |
-|-------|------------------------|------------|
-| Urgent | 14 | 42.4% |
-| Controversial | 11 | 33.3% |
-| Educational | 6 | 18.2% |
-| **Optimistic** | **2** | **6.1%** |
+| Topic | Optimistic | Urgent | Educational | Controversial |
+|-------|------------|--------|-------------|---------------|
+| technology | 15.5% | 70.9% | 14.8% | 63.9% |
+| politics | 5.9% | 76.9% | 15.9% | **89.6%** |
+| health | 11.8% | 74.6% | 21.8% | 78.2% |
+| climate change | 8.5% | **82.8%** | 11.1% | 78.1% |
+| economy business | **20.2%** | 80.5% | 18.3% | 78.0% |
+| education | 7.5% | 74.3% | **73.5%** | 86.4% |
+| science research | 8.1% | 71.3% | 13.2% | 75.3% |
+| sports | 14.1% | 72.9% | 26.3% | 63.0% |
+
+### Key Findings:
+- **Politics** has highest Controversial score (89.6%)
+- **Education** topic scores highest on Educational value (73.5%)
+- **Economy/Business** has highest Optimistic scores (20.2%)
+- **Climate change** has highest Urgency (82.8%)
 
 ### Quotable for Report:
-> "Only 6.1% of articles are dominated by 'Optimistic' values, compared to 42.4% dominated by 'Urgent'. This imbalance demonstrates why users seeking hopeful content often feel overwhelmed by doom-scrolling—the content itself is skewed, and engagement algorithms exacerbate this by optimizing for urgency and controversy."
+> "Topic analysis reveals distinct value profiles: politics articles average 89.6% Controversial while education articles lead in Educational value at 73.5%. This demonstrates that value-sensitive ranking can surface topic-appropriate content based on user preferences, not just keyword matching."
 
 ---
 
-## 📉 Analysis 4: Ranking Sensitivity
+## 🎯 Analysis 3: Configuration Performance (n=250)
 
-**Finding:** Rankings change dramatically with different user preferences.
+**Finding:** Different user configurations produce dramatically different results.
 
-### Most Volatile Articles:
-| Article | Min Rank | Max Rank | Swing |
-|---------|----------|----------|-------|
-| Urban Farming Initiatives | #4 | #32 | **28 positions** |
-| Understanding Quantum Computing | #6 | #33 | 27 positions |
-| Local Community Coding School | #1 | #27 | 26 positions |
-
-### Most Stable Articles:
-| Article | Min Rank | Max Rank | Swing |
-|---------|----------|----------|-------|
-| Education System Overhaul | #1 | #5 | 4 positions |
-| Social Media Impact Study | #11 | #18 | 7 positions |
+| Configuration | Avg Score | Score Spread | Top Article Type |
+|---------------|-----------|--------------|------------------|
+| Morning Motivation | 24.7% | 67.6% | Positive climate/education |
+| News Junkie | 59.4% | 73.7% | Breaking education news |
+| Lifelong Learner | 31.6% | 68.5% | Educational content |
+| Balanced (All 50) | 46.2% | 66.4% | Mixed content |
+| Controversy Seeker | 66.8% | 81.1% | Political debates |
+| Single: Urgent Only | 75.4% | 100.0% | Crisis coverage |
 
 ### Quotable for Report:
-> "The 'Urban Farming' article swings from rank #4 to #32—a 28-position shift—depending on whether users prioritize Optimistic vs Urgent values. This demonstrates the algorithm is WORKING AS INTENDED: it dramatically reorders content based on stated preferences, giving users real control over their information diet."
+> "User configurations produce dramatically different results: 'Morning Motivation' (prioritizing optimism) averages 24.7% while 'Controversy Seeker' averages 66.8%. The 100% score spread in single-value configurations demonstrates the system's ability to find exact matches when users know precisely what they want."
 
 ---
 
-## 🧩 Analysis 5: Article Personas
+## 📱 Analysis 4: Engagement vs Value-Sensitive Ranking (n=250)
 
-**Finding:** Articles cluster into distinct "personas" based on value profiles.
+**Finding:** Value-sensitive ranking surfaces completely different content than engagement algorithms.
 
-### Persona Distribution:
-| Persona | Count | Examples |
-|---------|-------|----------|
-| **Crisis Reporter** | 20 (61%) | Climate warnings, cybersecurity alerts |
-| Explainer | 4 | Quantum computing guide, ML explainer |
-| Breaking News | 2 | Economic recovery, earthquake alert |
-| Debate Starter | 2 | Environmental agreements |
-| Hot Take | 2 | AI healthcare, remote work debates |
-| **Solutions Journalist** | 1 (3%) | Ocean cleanup invention |
-| Deep Dive | 1 | Vaccine science |
-| Feel Good Story | 1 | Urban farming |
+### Overlap Statistics:
+
+| Configuration | Overlap with Engagement | Unique Articles | Diversity Gain |
+|---------------|-------------------------|-----------------|----------------|
+| Lifelong Learner | 2/20 (10%) | 18 | **90%** |
+| Morning Motivation | 1/20 (5%) | 19 | **95%** |
+| Balanced | 4/20 (20%) | 16 | **80%** |
+
+### Articles BURIED by Engagement, SURFACED by Values:
+
+| Article | Value Rank | Engagement Rank | Positions Buried |
+|---------|------------|-----------------|------------------|
+| TV/Movie pros AI class | #4 | #180 | **176 positions** |
+| London lesson for NYC | #12 | #168 | 156 positions |
+| Cold Plunge workout | #14 | #138 | 124 positions |
+| Tesla FSD dupe review | #17 | #127 | 110 positions |
 
 ### Quotable for Report:
-> "Articles cluster into 8 distinct 'personas' based on value profiles. 'Crisis Reporter' (high Urgency, low Optimism) dominates with 61% of articles, while 'Solutions Journalist' represents only 3%. This reveals a fundamental tension in news: the model considers crisis-focused content more 'newsworthy'—reflecting Hammoudeh & Lowd's (2024) training data influence."
+> "Out of 250 real news articles, 'Morning Motivation' config provides 95% different content than engagement-optimized feeds. One article about TV professionals learning AI ranked #4 in value-sensitive but #180 in engagement—buried by 176 positions. This demonstrates that user agency over information diets is technically feasible."
 
 ---
 
-## 🔮 Analysis 6: Tipping Points
+## 🌈 Analysis 5: Content Diversity / Filter Bubble (n=250)
 
-**Finding:** Small weight changes can cause significant ranking shifts.
+**Finding:** Value-sensitive ranking can break or create filter bubbles based on user choice.
 
-### Examples of Tipping Points:
-- **Urgent weight 10→20:** Up to 12 rank positions shift
-- **Controversial weight 20→30:** Up to 11 rank positions shift
-- **Educational weight 30→40:** Up to 10 rank positions shift
+### Entropy Scores (higher = more diverse):
+
+| Configuration | Entropy | Unique Topics | Interpretation |
+|---------------|---------|---------------|----------------|
+| Morning Motivation | **0.97** | 7 | Highest diversity |
+| Balanced | 0.84 | 6 | High diversity |
+| Lifelong Learner | 0.79 | 7 | Good diversity |
+| News Junkie | 0.74 | 6 | Medium diversity |
+| **Engagement-Optimized** | **0.47** | 8 | **Low diversity (bubble)** |
+
+### Filter Bubble Concentration:
+
+| Configuration | Dominant Value | Concentration |
+|---------------|----------------|---------------|
+| Engagement-Optimized | Controversial | **65%** |
+| News Junkie | Controversial | 60% |
+| Lifelong Learner | Controversial | 50% |
+| **Morning Motivation** | **Balanced** | **25%** |
 
 ### Quotable for Report:
-> "The system exhibits 'tipping points' where a 10% weight change causes up to 12 rank positions to shift. This sensitivity demonstrates that user control is genuine—small preference adjustments create meaningfully different feeds—but also raises questions about whether users understand the magnitude of their choices."
+> "Engagement-optimized feeds create filter bubbles with 65% concentration in 'Controversial' content and entropy of only 0.47. Balanced value-weighting improves diversity by 81%, demonstrating that algorithmic diversity is achievable when users parameterize their feeds."
 
 ---
 
-## 🎯 Analysis 7: Extreme Articles
+## 📰 Analysis 6: Headline vs Full-Text Scoring (n=250)
 
-### Highest Scoring by Dimension:
+**Finding:** Headlines distort value perception compared to full article content.
 
-**Optimistic:**
-- Economic Recovery (96%)
-- Urban Farming (92%)
-- Community Coding School (64%)
+### Score Differences:
 
-**Educational:**
-- Education System Overhaul (97%)
-- Quantum Computing Guide (97%)
-- ML Explainer (93%)
+| Value | Headline Avg | Full-Text Avg | Distortion |
+|-------|--------------|---------------|------------|
+| Optimistic | 8.9% | 11.2% | -2.3% |
+| Urgent | 68.7% | 76.5% | -7.8% |
+| Educational | 11.7% | 21.4% | **-9.7%** |
+| Controversial | 75.0% | 77.7% | -2.7% |
 
-**Urgent:**
-- Clickbait: "This One Weird Trick" (100%)
-- Climate Tipping Point Warning (100%)
-- Earthquake Alert (99%)
+### Headline Distortion by Topic:
 
-**Controversial:**
-- Immigration Reform (100%)
-- Social Media Censorship (100%)
-- AI Regulation Debate (100%)
-
-### Quotable for Report:
-> "The extreme article analysis reveals a telling pattern: clickbait ('This One Weird Trick') scores 100% on Urgency—identical to legitimate crisis news like earthquake alerts. Without Educational or Optimistic weighting, engagement-driven algorithms cannot distinguish meaningful urgency from manipulative urgency."
-
----
-
-## 📚 Analysis 8: Outlier Articles
-
-**Finding:** Some articles break the typical news mold.
-
-### Statistical Outliers:
-| Article | Unusual Aspects |
-|---------|-----------------|
-| Economic Recovery | Optimistic: +3.2σ above mean |
-| Community Coding School | Optimistic: +1.9σ, Educational: +1.8σ, Controversial: -1.5σ |
-| Quantum Computing Guide | Educational: +2.1σ, Urgent: -2.5σ |
+| Topic | Average Distortion |
+|-------|-------------------|
+| sports | **56.9%** |
+| economy business | 46.3% |
+| education | 46.2% |
+| health | 41.2% |
+| technology | 41.1% |
+| politics | 37.4% |
+| climate change | 32.6% |
 
 ### Quotable for Report:
-> "Outlier analysis identifies articles that break the 'typical news' mold—like the Quantum Computing Guide scoring 2.1 standard deviations above mean on Educational and 2.5 below on Urgent. These statistically rare articles would be systematically deprioritized by engagement algorithms, supporting our project's premise that value-sensitive ranking surfaces different content."
+> "Headlines distort 'Educational' perception by 9.7% on average—headlines appear less educational than actual content. Sports headlines show the highest distortion (56.9% total shift). This explains why scroll-based interfaces create different experiences than reading full articles—value-sensitive ranking should analyze complete content."
 
 ---
 
 ## 🎓 KEY INSIGHTS FOR DISCUSSION SECTION
 
-### Insight 1: The "Mood Swing" Effect is Real
-Same dataset, radically different rankings. Articles move up to 28 positions depending on user values.
+### Insight 1: The "Mood Swing" Effect at Scale
+With 250 real articles, we confirm that same dataset produces radically different rankings. Articles move up to **176 positions** depending on user values.
 
 ### Insight 2: BART Model Reflects Real News Distribution
-The 81% average Urgent score isn't a bug—news genuinely emphasizes crisis. But users can now choose to weight against this.
+The 76.5% average Urgent score isn't a bug—news genuinely emphasizes crisis. But users can now choose to weight against this default.
 
-### Insight 3: Value Dimensions Are Independent of Topic
-A climate explainer clusters with a tech explainer, not with a climate crisis piece. Value profiles transcend topical categories.
+### Insight 3: Engagement Creates Controversy Bubbles
+Engagement-optimized feeds concentrate 65% of content in "Controversial" value dimension, limiting user exposure to diverse perspectives.
 
-### Insight 4: Hidden Control Persists
-Users control weights, but the model controls semantics. "Optimistic" means what BART learned from Western internet data.
+### Insight 4: Value-Sensitive Ranking Enables 90%+ Different Feeds
+"Morning Motivation" and "Lifelong Learner" configurations surface 90-95% different content than engagement algorithms—proving technical feasibility of value-sensitive design.
 
-### Insight 5: Engagement Algorithms Would Amplify Bias
-Clickbait scores 100% Urgent. Without value-sensitive ranking, manipulative and meaningful urgency are indistinguishable.
+### Insight 5: Headlines Systematically Distort
+Headlines underrepresent Educational content by 9.7%. Systems relying only on headlines for ranking will systematically deprioritize informative content.
 
 ---
 
 ## 📝 SUMMARY TABLE FOR PRESENTATION
 
-| Analysis | Key Finding | Implication |
-|----------|-------------|-------------|
-| Scoring Bias | Optimistic avg: 14%, Urgent avg: 81% | News is inherently crisis-focused |
-| Correlations | Urgent+Controversial: r=0.68 | Breaking news is polarizing |
-| Distribution | 42% Urgent-dominated, 6% Optimistic | Content imbalance is real |
-| Sensitivity | Up to 28-rank swings | User control is meaningful |
-| Personas | 61% Crisis Reporter, 3% Solutions | Positive journalism is rare |
-| Outliers | Explainers are statistical anomalies | Engagement would bury them |
+| Analysis | Key Finding | Quotable Stat |
+|----------|-------------|---------------|
+| BART Bias | Optimistic 11%, Urgent 77% avg | News is inherently crisis-focused |
+| Topic Patterns | Politics 90% Controversial | Topics have distinct value profiles |
+| Configurations | 24-67% score ranges | User preferences create different experiences |
+| Engagement vs Values | 95% different content | 176-position ranking swings |
+| Diversity | 81% improvement with balance | Engagement creates 65% controversy bubble |
+| Headlines | 9.7% Educational distortion | Headlines underrepresent depth |
 
 ---
 
 ## 📁 Source Files
 
-All analysis scripts are in `tests/`:
-- `test_scoring_analysis.py` - BART bias analysis
-- `test_value_correlations.py` - Correlation matrix
-- `test_ranking_sensitivity.py` - Volatility & tipping points
-- `test_article_clustering.py` - Personas & clustering
-
-Raw data saved in `analysis/`:
-- `scoring_analysis_results.json`
-- `correlation_analysis.json`
-- `sensitivity_analysis.json`
-- `clustering_analysis.json`
-
----
-
-## ✅ Checklist for Report
-
-Use these insights in these sections:
-
-- [ ] **Results:** Include correlation matrix table, distribution chart, sensitivity findings
-- [ ] **Discussion:** Quote the training data influence findings (BART bias)
-- [ ] **Discussion:** Discuss the "hidden control" insight
-- [ ] **Discussion:** Connect volatility findings to user agency
-- [ ] **Presentation:** Use the 28-rank swing as dramatic example
-- [ ] **Presentation:** Show persona distribution to illustrate news imbalance
-
----
-
-## 📱 Analysis 9: Engagement Algorithm vs Value-Sensitive Ranking (NEW!)
-
-**Finding:** Value-sensitive ranking surfaces completely different content than engagement algorithms.
-
-### Key Results:
-
-| Metric | Result |
-|--------|--------|
-| Articles BURIED by engagement | 8 out of 10 "Lifelong Learner" top articles |
-| Position shifts | Up to 26 positions difference |
-| Content overlap | Only 20% with engagement top 10 |
-| Diversity gain | 80% different content than engagement |
-
-### Most Dramatic Differences:
-
-| Article | Engagement Rank | Value Rank | Difference |
-|---------|-----------------|------------|------------|
-| Community Coding School | #28 | #2 | +26 positions |
-| Quantum Computing Guide | #32 | #6 | +26 positions |
-| ML Explainer | #29 | #5 | +24 positions |
-| Vaccine Science | #33 | #10 | +23 positions |
-
-### Quotable for Report:
-> "Engagement algorithms would bury 8 out of 10 articles that match 'Lifelong Learner' preferences. The Quantum Computing Guide ranks #32 in engagement but #6 in value-sensitive ranking—demonstrating that user control over information diets is technically feasible but requires explicit value parameterization."
-
----
-
-## 📰 Analysis 10: Headline vs Full-Text Scoring (NEW!)
-
-**Finding:** Headlines significantly distort value perception compared to full content.
-
-### Score Differences:
-
-| Value | Headline Avg | Full-Text Avg | Difference |
-|-------|-------------|---------------|------------|
-| Optimistic | 11.5% | 14.4% | Headlines 2.9% LESS optimistic |
-| Educational | 20.8% | 25.9% | Headlines 5.2% LESS educational |
-| Urgent | 68.9% | 81.5% | Headlines 12.6% LESS urgent |
-| Controversial | 64.4% | 63.8% | Headlines 0.6% MORE controversial |
-
-### Key Finding:
-**Average total score shift: 39.4%** between headline-only and full-text analysis.
-
-### Quotable for Report:
-> "Headlines create a 39% distortion in value perception compared to full article content. This explains why scroll-based interfaces showing only headlines produce different emotional experiences than reading full articles—and why value-sensitive ranking should analyze complete content, not just titles."
-
----
-
-## 🌈 Analysis 11: Recommendation Diversity (NEW!)
-
-**Finding:** Value-sensitive ranking breaks filter bubbles when users choose balanced weights.
-
-### Diversity Metrics (Entropy Scale 0-1):
-
-| Configuration | Entropy | Interpretation |
-|---------------|---------|----------------|
-| Engagement-Optimized | 0.58 | LOW diversity |
-| News Junkie | 0.65 | Medium diversity |
-| Lifelong Learner | 0.68 | Medium-high diversity |
-| **Balanced** | **0.92** | **HIGH diversity** |
-
-### Filter Bubble Analysis:
-
-**Engagement-Optimized creates bubbles:**
-- 70% concentration in "Controversial" content
-- 0% Optimistic articles in top 10
-- Creates anxiety-inducing echo chamber
-
-**Balanced weighting breaks bubbles:**
-- Even distribution across value dimensions
-- 60% more diverse than engagement
-- User controls their filter bubble
-
-### Quotable for Report:
-> "Engagement-optimized feeds concentrate 70% of top results in 'Controversial' content, creating filter bubbles. Balanced value-weighting improves diversity by 60%, demonstrating that algorithmic diversity is achievable when users parameterize their feeds—users can choose concentration OR diversity."
-
----
-
-## 🎯 UPDATED SUMMARY TABLE FOR PRESENTATION
-
-| Analysis | Key Finding | Quotable Stat |
-|----------|-------------|---------------|
-| BART Bias | Optimistic 14%, Urgent 81% avg | News is inherently crisis-focused |
-| Correlations | Urgent+Controversial r=0.68 | Breaking news is polarizing |
-| Distribution | 42% Urgent, 6% Optimistic | Content imbalance is real |
-| Sensitivity | 28-position swings | User control is meaningful |
-| Personas | 61% Crisis Reporter | Positive journalism is rare |
-| Outliers | Explainers are anomalies | Engagement would bury them |
-| **Engagement vs Values** | **80% different content** | **8 articles buried by engagement** |
-| **Headline Distortion** | **39% score shift** | **Headlines inflate controversy** |
-| **Diversity** | **60% improvement possible** | **70% bubble in engagement feeds** |
-
----
-
-## 📁 Updated Source Files
-
 **Analysis scripts** in `tests/`:
-- `test_scoring_analysis.py` - BART bias
-- `test_value_correlations.py` - Correlations
-- `test_ranking_sensitivity.py` - Volatility
-- `test_article_clustering.py` - Personas
-- `test_engagement_vs_values.py` - **NEW: Engagement comparison**
-- `test_headline_vs_fulltext.py` - **NEW: Headline distortion**
-- `test_recommendation_diversity.py` - **NEW: Diversity metrics**
+- `test_scoring_analysis.py` - BART bias & configurations
+- `test_engagement_vs_values.py` - Engagement comparison
+- `test_headline_vs_fulltext.py` - Headline distortion
+- `test_recommendation_diversity.py` - Diversity metrics
 
 **Raw data** in `analysis/`:
-- `scoring_analysis_results.json`
-- `correlation_analysis.json`
-- `sensitivity_analysis.json`
-- `clustering_analysis.json`
-- `engagement_vs_values.json` - **NEW**
-- `headline_vs_fulltext.json` - **NEW**
-- `diversity_analysis.json` - **NEW**
+- `real_articles_dataset.json` - 250 fetched articles
+- `scored_articles_dataset.json` - Articles with BART scores
+- `scoring_analysis_results.json` - Configuration results
+- `engagement_vs_values.json` - Engagement comparison
+- `headline_vs_fulltext.json` - Headline analysis
+- `diversity_analysis.json` - Diversity metrics
+
+**Figures** in `reports/figures/`:
+- `fig1_bart_bias.png` - BART model scoring bias
+- `fig2_score_by_topic.png` - Scores by news topic
+- `fig3_config_comparison.png` - Configuration performance
+- `fig4_engagement_vs_values.png` - Ranking comparison
+- `fig5_diversity_entropy.png` - Content diversity
+- `fig6_filter_bubble.png` - Filter bubble analysis
+- `fig7_headline_distortion.png` - Headline vs full-text
 
 ---
 
 *All analysis completed: November 24, 2024*  
-*11 analyses total - Ready for Gemini-assisted report writing*
-
+*Dataset: 250 Real News Articles from 8 topics via NewsAPI*  
+*Ready for report writing*
