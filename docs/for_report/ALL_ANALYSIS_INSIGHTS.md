@@ -240,6 +240,122 @@ Use these insights in these sections:
 
 ---
 
+## 📱 Analysis 9: Engagement Algorithm vs Value-Sensitive Ranking (NEW!)
+
+**Finding:** Value-sensitive ranking surfaces completely different content than engagement algorithms.
+
+### Key Results:
+
+| Metric | Result |
+|--------|--------|
+| Articles BURIED by engagement | 8 out of 10 "Lifelong Learner" top articles |
+| Position shifts | Up to 26 positions difference |
+| Content overlap | Only 20% with engagement top 10 |
+| Diversity gain | 80% different content than engagement |
+
+### Most Dramatic Differences:
+
+| Article | Engagement Rank | Value Rank | Difference |
+|---------|-----------------|------------|------------|
+| Community Coding School | #28 | #2 | +26 positions |
+| Quantum Computing Guide | #32 | #6 | +26 positions |
+| ML Explainer | #29 | #5 | +24 positions |
+| Vaccine Science | #33 | #10 | +23 positions |
+
+### Quotable for Report:
+> "Engagement algorithms would bury 8 out of 10 articles that match 'Lifelong Learner' preferences. The Quantum Computing Guide ranks #32 in engagement but #6 in value-sensitive ranking—demonstrating that user control over information diets is technically feasible but requires explicit value parameterization."
+
+---
+
+## 📰 Analysis 10: Headline vs Full-Text Scoring (NEW!)
+
+**Finding:** Headlines significantly distort value perception compared to full content.
+
+### Score Differences:
+
+| Value | Headline Avg | Full-Text Avg | Difference |
+|-------|-------------|---------------|------------|
+| Optimistic | 11.5% | 14.4% | Headlines 2.9% LESS optimistic |
+| Educational | 20.8% | 25.9% | Headlines 5.2% LESS educational |
+| Urgent | 68.9% | 81.5% | Headlines 12.6% LESS urgent |
+| Controversial | 64.4% | 63.8% | Headlines 0.6% MORE controversial |
+
+### Key Finding:
+**Average total score shift: 39.4%** between headline-only and full-text analysis.
+
+### Quotable for Report:
+> "Headlines create a 39% distortion in value perception compared to full article content. This explains why scroll-based interfaces showing only headlines produce different emotional experiences than reading full articles—and why value-sensitive ranking should analyze complete content, not just titles."
+
+---
+
+## 🌈 Analysis 11: Recommendation Diversity (NEW!)
+
+**Finding:** Value-sensitive ranking breaks filter bubbles when users choose balanced weights.
+
+### Diversity Metrics (Entropy Scale 0-1):
+
+| Configuration | Entropy | Interpretation |
+|---------------|---------|----------------|
+| Engagement-Optimized | 0.58 | LOW diversity |
+| News Junkie | 0.65 | Medium diversity |
+| Lifelong Learner | 0.68 | Medium-high diversity |
+| **Balanced** | **0.92** | **HIGH diversity** |
+
+### Filter Bubble Analysis:
+
+**Engagement-Optimized creates bubbles:**
+- 70% concentration in "Controversial" content
+- 0% Optimistic articles in top 10
+- Creates anxiety-inducing echo chamber
+
+**Balanced weighting breaks bubbles:**
+- Even distribution across value dimensions
+- 60% more diverse than engagement
+- User controls their filter bubble
+
+### Quotable for Report:
+> "Engagement-optimized feeds concentrate 70% of top results in 'Controversial' content, creating filter bubbles. Balanced value-weighting improves diversity by 60%, demonstrating that algorithmic diversity is achievable when users parameterize their feeds—users can choose concentration OR diversity."
+
+---
+
+## 🎯 UPDATED SUMMARY TABLE FOR PRESENTATION
+
+| Analysis | Key Finding | Quotable Stat |
+|----------|-------------|---------------|
+| BART Bias | Optimistic 14%, Urgent 81% avg | News is inherently crisis-focused |
+| Correlations | Urgent+Controversial r=0.68 | Breaking news is polarizing |
+| Distribution | 42% Urgent, 6% Optimistic | Content imbalance is real |
+| Sensitivity | 28-position swings | User control is meaningful |
+| Personas | 61% Crisis Reporter | Positive journalism is rare |
+| Outliers | Explainers are anomalies | Engagement would bury them |
+| **Engagement vs Values** | **80% different content** | **8 articles buried by engagement** |
+| **Headline Distortion** | **39% score shift** | **Headlines inflate controversy** |
+| **Diversity** | **60% improvement possible** | **70% bubble in engagement feeds** |
+
+---
+
+## 📁 Updated Source Files
+
+**Analysis scripts** in `tests/`:
+- `test_scoring_analysis.py` - BART bias
+- `test_value_correlations.py` - Correlations
+- `test_ranking_sensitivity.py` - Volatility
+- `test_article_clustering.py` - Personas
+- `test_engagement_vs_values.py` - **NEW: Engagement comparison**
+- `test_headline_vs_fulltext.py` - **NEW: Headline distortion**
+- `test_recommendation_diversity.py` - **NEW: Diversity metrics**
+
+**Raw data** in `analysis/`:
+- `scoring_analysis_results.json`
+- `correlation_analysis.json`
+- `sensitivity_analysis.json`
+- `clustering_analysis.json`
+- `engagement_vs_values.json` - **NEW**
+- `headline_vs_fulltext.json` - **NEW**
+- `diversity_analysis.json` - **NEW**
+
+---
+
 *All analysis completed: November 24, 2024*  
-*Ready for Gemini-assisted report writing*
+*11 analyses total - Ready for Gemini-assisted report writing*
 

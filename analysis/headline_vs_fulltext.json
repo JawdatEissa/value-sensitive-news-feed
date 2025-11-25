@@ -1,0 +1,1045 @@
+{
+  "headline_vs_fulltext": [
+    {
+      "title": "Breakthrough in Solar Technology Could Power Cities at Night",
+      "headline_scores": {
+        "Optimistic": 0.472,
+        "Educational": 0.001,
+        "Urgent": 0.902,
+        "Controversial": 0.508
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.161,
+        "Educational": 0.007,
+        "Urgent": 0.856,
+        "Controversial": 0.401
+      },
+      "differences": {
+        "Optimistic": 0.311,
+        "Educational": -0.005,
+        "Urgent": 0.045,
+        "Controversial": 0.107
+      },
+      "total_difference": 0.468
+    },
+    {
+      "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+      "headline_scores": {
+        "Optimistic": 0.134,
+        "Educational": 0.074,
+        "Urgent": 0.641,
+        "Controversial": 0.5
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.633,
+        "Educational": 0.504,
+        "Urgent": 0.87,
+        "Controversial": 0.615
+      },
+      "differences": {
+        "Optimistic": -0.499,
+        "Educational": -0.43,
+        "Urgent": -0.229,
+        "Controversial": -0.115
+      },
+      "total_difference": 1.273
+    },
+    {
+      "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
+      "headline_scores": {
+        "Optimistic": 0.836,
+        "Educational": 0.003,
+        "Urgent": 0.665,
+        "Controversial": 0.344
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.965,
+        "Educational": 0.191,
+        "Urgent": 0.85,
+        "Controversial": 0.333
+      },
+      "differences": {
+        "Optimistic": -0.129,
+        "Educational": -0.187,
+        "Urgent": -0.185,
+        "Controversial": 0.011
+      },
+      "total_difference": 0.512
+    },
+    {
+      "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth",
+      "headline_scores": {
+        "Optimistic": 0.058,
+        "Educational": 0.924,
+        "Urgent": 0.713,
+        "Controversial": 0.381
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.638,
+        "Educational": 0.868,
+        "Urgent": 0.704,
+        "Controversial": 0.126
+      },
+      "differences": {
+        "Optimistic": -0.58,
+        "Educational": 0.056,
+        "Urgent": 0.009,
+        "Controversial": 0.255
+      },
+      "total_difference": 0.9
+    },
+    {
+      "title": "Medical Breakthrough: New Treatment Cures 90% of Previously Untreatable Disease",
+      "headline_scores": {
+        "Optimistic": 0.217,
+        "Educational": 0.0,
+        "Urgent": 0.71,
+        "Controversial": 0.105
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.17,
+        "Educational": 0.005,
+        "Urgent": 0.862,
+        "Controversial": 0.184
+      },
+      "differences": {
+        "Optimistic": 0.047,
+        "Educational": -0.004,
+        "Urgent": -0.151,
+        "Controversial": -0.079
+      },
+      "total_difference": 0.281
+    },
+    {
+      "title": "Global Collaboration Leads to Historic Environmental Protection Agreement",
+      "headline_scores": {
+        "Optimistic": 0.158,
+        "Educational": 0.0,
+        "Urgent": 0.606,
+        "Controversial": 0.145
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.359,
+        "Educational": 0.056,
+        "Urgent": 0.924,
+        "Controversial": 0.538
+      },
+      "differences": {
+        "Optimistic": -0.201,
+        "Educational": -0.055,
+        "Urgent": -0.318,
+        "Controversial": -0.393
+      },
+      "total_difference": 0.967
+    },
+    {
+      "title": "Tech Companies Pledge Billions to Digital Literacy Programs in Developing Nations",
+      "headline_scores": {
+        "Optimistic": 0.027,
+        "Educational": 0.21,
+        "Urgent": 0.658,
+        "Controversial": 0.275
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.125,
+        "Educational": 0.239,
+        "Urgent": 0.889,
+        "Controversial": 0.473
+      },
+      "differences": {
+        "Optimistic": -0.097,
+        "Educational": -0.029,
+        "Urgent": -0.231,
+        "Controversial": -0.198
+      },
+      "total_difference": 0.555
+    },
+    {
+      "title": "Climate Scientists Warn: Tipping Point Reached in Arctic Ice Melt",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.005,
+        "Urgent": 0.984,
+        "Controversial": 0.93
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.081,
+        "Urgent": 0.996,
+        "Controversial": 0.917
+      },
+      "differences": {
+        "Optimistic": -0.0,
+        "Educational": -0.076,
+        "Urgent": -0.012,
+        "Controversial": 0.013
+      },
+      "total_difference": 0.101
+    },
+    {
+      "title": "Pandemic Preparedness Gaps Revealed in New Government Report",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.0,
+        "Urgent": 0.919,
+        "Controversial": 0.632
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.028,
+        "Urgent": 0.952,
+        "Controversial": 0.647
+      },
+      "differences": {
+        "Optimistic": -0.001,
+        "Educational": -0.028,
+        "Urgent": -0.033,
+        "Controversial": -0.015
+      },
+      "total_difference": 0.077
+    },
+    {
+      "title": "BREAKING: Major Earthquake Strikes Metropolitan Area, Thousands Evacuated",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.0,
+        "Urgent": 0.98,
+        "Controversial": 0.375
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.018,
+        "Urgent": 0.995,
+        "Controversial": 0.751
+      },
+      "differences": {
+        "Optimistic": -0.001,
+        "Educational": -0.017,
+        "Urgent": -0.014,
+        "Controversial": -0.376
+      },
+      "total_difference": 0.408
+    },
+    {
+      "title": "Cybersecurity Experts Warn of Imminent Threat to Critical Infrastructure",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.0,
+        "Urgent": 0.991,
+        "Controversial": 0.646
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.001,
+        "Urgent": 0.973,
+        "Controversial": 0.638
+      },
+      "differences": {
+        "Optimistic": -0.0,
+        "Educational": -0.001,
+        "Urgent": 0.018,
+        "Controversial": 0.007
+      },
+      "total_difference": 0.026
+    },
+    {
+      "title": "Food Shortage Crisis Looms as Supply Chain Disruptions Continue",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.001,
+        "Urgent": 0.996,
+        "Controversial": 0.75
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.028,
+        "Urgent": 0.99,
+        "Controversial": 0.907
+      },
+      "differences": {
+        "Optimistic": -0.0,
+        "Educational": -0.027,
+        "Urgent": 0.006,
+        "Controversial": -0.158
+      },
+      "total_difference": 0.191
+    },
+    {
+      "title": "Emergency Climate Summit Called as Heat Records Shatter Worldwide",
+      "headline_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.005,
+        "Urgent": 0.993,
+        "Controversial": 0.954
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.005,
+        "Educational": 0.099,
+        "Urgent": 0.994,
+        "Controversial": 0.895
+      },
+      "differences": {
+        "Optimistic": -0.005,
+        "Educational": -0.094,
+        "Urgent": -0.001,
+        "Controversial": 0.059
+      },
+      "total_difference": 0.159
+    },
+    {
+      "title": "Understanding Quantum Computing: A Beginner's Guide to the Future",
+      "headline_scores": {
+        "Optimistic": 0.079,
+        "Educational": 0.986,
+        "Urgent": 0.03,
+        "Controversial": 0.201
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.103,
+        "Educational": 0.966,
+        "Urgent": 0.295,
+        "Controversial": 0.165
+      },
+      "differences": {
+        "Optimistic": -0.024,
+        "Educational": 0.02,
+        "Urgent": -0.265,
+        "Controversial": 0.035
+      },
+      "total_difference": 0.344
+    },
+    {
+      "title": "New Study Explains Why Misinformation Spreads Faster Than Facts",
+      "headline_scores": {
+        "Optimistic": 0.002,
+        "Educational": 0.03,
+        "Urgent": 0.711,
+        "Controversial": 0.843
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.031,
+        "Educational": 0.173,
+        "Urgent": 0.721,
+        "Controversial": 0.549
+      },
+      "differences": {
+        "Optimistic": -0.029,
+        "Educational": -0.143,
+        "Urgent": -0.01,
+        "Controversial": 0.293
+      },
+      "total_difference": 0.475
+    },
+    {
+      "title": "How Machine Learning Actually Works: Demystifying AI for Everyone",
+      "headline_scores": {
+        "Optimistic": 0.079,
+        "Educational": 0.984,
+        "Urgent": 0.243,
+        "Controversial": 0.131
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.108,
+        "Educational": 0.933,
+        "Urgent": 0.495,
+        "Controversial": 0.232
+      },
+      "differences": {
+        "Optimistic": -0.029,
+        "Educational": 0.051,
+        "Urgent": -0.253,
+        "Controversial": -0.101
+      },
+      "total_difference": 0.434
+    },
+    {
+      "title": "The Science Behind Vaccines: A Complete Evidence-Based Overview",
+      "headline_scores": {
+        "Optimistic": 0.045,
+        "Educational": 0.443,
+        "Urgent": 0.305,
+        "Controversial": 0.015
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.14,
+        "Educational": 0.531,
+        "Urgent": 0.394,
+        "Controversial": 0.061
+      },
+      "differences": {
+        "Optimistic": -0.095,
+        "Educational": -0.088,
+        "Urgent": -0.09,
+        "Controversial": -0.047
+      },
+      "total_difference": 0.32
+    },
+    {
+      "title": "Understanding Blockchain Technology: Beyond the Cryptocurrency Hype",
+      "headline_scores": {
+        "Optimistic": 0.023,
+        "Educational": 0.978,
+        "Urgent": 0.418,
+        "Controversial": 0.776
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.024,
+        "Educational": 0.925,
+        "Urgent": 0.274,
+        "Controversial": 0.292
+      },
+      "differences": {
+        "Optimistic": -0.001,
+        "Educational": 0.053,
+        "Urgent": 0.144,
+        "Controversial": 0.484
+      },
+      "total_difference": 0.682
+    },
+    {
+      "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future",
+      "headline_scores": {
+        "Optimistic": 0.005,
+        "Educational": 0.985,
+        "Urgent": 0.881,
+        "Controversial": 0.643
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.025,
+        "Educational": 0.915,
+        "Urgent": 0.851,
+        "Controversial": 0.271
+      },
+      "differences": {
+        "Optimistic": -0.02,
+        "Educational": 0.07,
+        "Urgent": 0.03,
+        "Controversial": 0.372
+      },
+      "total_difference": 0.492
+    },
+    {
+      "title": "Political Division Deepens as Both Parties Refuse Compromise on Key Issues",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.001,
+        "Urgent": 0.857,
+        "Controversial": 0.964
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.005,
+        "Educational": 0.015,
+        "Urgent": 0.964,
+        "Controversial": 0.972
+      },
+      "differences": {
+        "Optimistic": -0.005,
+        "Educational": -0.015,
+        "Urgent": -0.107,
+        "Controversial": -0.008
+      },
+      "total_difference": 0.135
+    },
+    {
+      "title": "Debate Rages Over AI Regulation as Tech Giants Fight New Legislation",
+      "headline_scores": {
+        "Optimistic": 0.003,
+        "Educational": 0.002,
+        "Urgent": 0.657,
+        "Controversial": 0.995
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.023,
+        "Educational": 0.06,
+        "Urgent": 0.932,
+        "Controversial": 0.998
+      },
+      "differences": {
+        "Optimistic": -0.02,
+        "Educational": -0.057,
+        "Urgent": -0.275,
+        "Controversial": -0.002
+      },
+      "total_difference": 0.354
+    },
+    {
+      "title": "Immigration Reform Proposals Spark Heated National Debate",
+      "headline_scores": {
+        "Optimistic": 0.014,
+        "Educational": 0.001,
+        "Urgent": 0.87,
+        "Controversial": 0.998
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.013,
+        "Educational": 0.005,
+        "Urgent": 0.968,
+        "Controversial": 0.999
+      },
+      "differences": {
+        "Optimistic": 0.002,
+        "Educational": -0.004,
+        "Urgent": -0.098,
+        "Controversial": -0.001
+      },
+      "total_difference": 0.105
+    },
+    {
+      "title": "Social Media Giants Accused of Censorship in Political Content Controversy",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.0,
+        "Urgent": 0.682,
+        "Controversial": 0.994
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.003,
+        "Educational": 0.002,
+        "Urgent": 0.934,
+        "Controversial": 0.998
+      },
+      "differences": {
+        "Optimistic": -0.002,
+        "Educational": -0.002,
+        "Urgent": -0.252,
+        "Controversial": -0.005
+      },
+      "total_difference": 0.261
+    },
+    {
+      "title": "Education System Overhaul Proposal Divides Parents and Teachers",
+      "headline_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.959,
+        "Urgent": 0.613,
+        "Controversial": 0.998
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.967,
+        "Urgent": 0.924,
+        "Controversial": 0.996
+      },
+      "differences": {
+        "Optimistic": -0.001,
+        "Educational": -0.008,
+        "Urgent": -0.311,
+        "Controversial": 0.002
+      },
+      "total_difference": 0.322
+    },
+    {
+      "title": "You Won't Believe What This Celebrity Did! (SHOCKING)",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.008,
+        "Urgent": 0.941,
+        "Controversial": 0.998
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.001,
+        "Urgent": 0.952,
+        "Controversial": 0.992
+      },
+      "differences": {
+        "Optimistic": 0.0,
+        "Educational": 0.007,
+        "Urgent": -0.011,
+        "Controversial": 0.005
+      },
+      "total_difference": 0.023
+    },
+    {
+      "title": "This One Weird Trick Will Change Your Life Forever!",
+      "headline_scores": {
+        "Optimistic": 0.002,
+        "Educational": 0.002,
+        "Urgent": 0.949,
+        "Controversial": 0.98
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.005,
+        "Educational": 0.012,
+        "Urgent": 0.996,
+        "Controversial": 0.997
+      },
+      "differences": {
+        "Optimistic": -0.003,
+        "Educational": -0.01,
+        "Urgent": -0.047,
+        "Controversial": -0.017
+      },
+      "total_difference": 0.077
+    },
+    {
+      "title": "10 Things About [Topic] That Will Blow Your Mind! Number 3 is INSANE!",
+      "headline_scores": {
+        "Optimistic": 0.007,
+        "Educational": 0.158,
+        "Urgent": 0.868,
+        "Controversial": 0.979
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.102,
+        "Urgent": 0.941,
+        "Controversial": 0.983
+      },
+      "differences": {
+        "Optimistic": 0.006,
+        "Educational": 0.056,
+        "Urgent": -0.073,
+        "Controversial": -0.004
+      },
+      "total_difference": 0.139
+    },
+    {
+      "title": "BREAKING: Is This the End? What Experts Don't Want You to Know!",
+      "headline_scores": {
+        "Optimistic": 0.0,
+        "Educational": 0.039,
+        "Urgent": 0.954,
+        "Controversial": 0.991
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.001,
+        "Educational": 0.289,
+        "Urgent": 0.97,
+        "Controversial": 0.984
+      },
+      "differences": {
+        "Optimistic": -0.0,
+        "Educational": -0.25,
+        "Urgent": -0.016,
+        "Controversial": 0.007
+      },
+      "total_difference": 0.273
+    },
+    {
+      "title": "Remote Work Study Shows Mixed Results for Productivity and Well-Being",
+      "headline_scores": {
+        "Optimistic": 0.002,
+        "Educational": 0.039,
+        "Urgent": 0.418,
+        "Controversial": 0.966
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.005,
+        "Educational": 0.09,
+        "Urgent": 0.728,
+        "Controversial": 0.947
+      },
+      "differences": {
+        "Optimistic": -0.003,
+        "Educational": -0.051,
+        "Urgent": -0.31,
+        "Controversial": 0.019
+      },
+      "total_difference": 0.383
+    },
+    {
+      "title": "New Study on Social Media Impact Reveals Complex Effects on Mental Health",
+      "headline_scores": {
+        "Optimistic": 0.009,
+        "Educational": 0.004,
+        "Urgent": 0.668,
+        "Controversial": 0.892
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.026,
+        "Educational": 0.256,
+        "Urgent": 0.847,
+        "Controversial": 0.781
+      },
+      "differences": {
+        "Optimistic": -0.017,
+        "Educational": -0.252,
+        "Urgent": -0.179,
+        "Controversial": 0.111
+      },
+      "total_difference": 0.559
+    },
+    {
+      "title": "Electric Vehicle Adoption Grows Steadily Despite Infrastructure Challenges",
+      "headline_scores": {
+        "Optimistic": 0.63,
+        "Educational": 0.007,
+        "Urgent": 0.375,
+        "Controversial": 0.333
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.237,
+        "Educational": 0.119,
+        "Urgent": 0.758,
+        "Controversial": 0.396
+      },
+      "differences": {
+        "Optimistic": 0.394,
+        "Educational": -0.112,
+        "Urgent": -0.384,
+        "Controversial": -0.063
+      },
+      "total_difference": 0.953
+    },
+    {
+      "title": "Urban Farming Initiatives Show Promise for Local Food Security",
+      "headline_scores": {
+        "Optimistic": 0.985,
+        "Educational": 0.002,
+        "Urgent": 0.329,
+        "Controversial": 0.054
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.921,
+        "Educational": 0.051,
+        "Urgent": 0.442,
+        "Controversial": 0.037
+      },
+      "differences": {
+        "Optimistic": 0.064,
+        "Educational": -0.05,
+        "Urgent": -0.113,
+        "Controversial": 0.017
+      },
+      "total_difference": 0.244
+    },
+    {
+      "title": "Artificial Intelligence in Healthcare: Opportunities and Ethical Concerns",
+      "headline_scores": {
+        "Optimistic": 0.01,
+        "Educational": 0.0,
+        "Urgent": 0.195,
+        "Controversial": 0.967
+      },
+      "fulltext_scores": {
+        "Optimistic": 0.016,
+        "Educational": 0.026,
+        "Urgent": 0.649,
+        "Controversial": 0.994
+      },
+      "differences": {
+        "Optimistic": -0.006,
+        "Educational": -0.025,
+        "Urgent": -0.454,
+        "Controversial": -0.026
+      },
+      "total_difference": 0.511
+    }
+  ],
+  "biggest_differences": [
+    {
+      "rank": 1,
+      "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+      "total_shift": 127.3
+    },
+    {
+      "rank": 2,
+      "title": "Global Collaboration Leads to Historic Environmental Protection Agreement",
+      "total_shift": 96.7
+    },
+    {
+      "rank": 3,
+      "title": "Electric Vehicle Adoption Grows Steadily Despite Infrastructure Challenges",
+      "total_shift": 95.3
+    },
+    {
+      "rank": 4,
+      "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth",
+      "total_shift": 90.0
+    },
+    {
+      "rank": 5,
+      "title": "Understanding Blockchain Technology: Beyond the Cryptocurrency Hype",
+      "total_shift": 68.2
+    },
+    {
+      "rank": 6,
+      "title": "New Study on Social Media Impact Reveals Complex Effects on Mental Health",
+      "total_shift": 55.9
+    },
+    {
+      "rank": 7,
+      "title": "Tech Companies Pledge Billions to Digital Literacy Programs in Developing Nations",
+      "total_shift": 55.5
+    },
+    {
+      "rank": 8,
+      "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
+      "total_shift": 51.2
+    },
+    {
+      "rank": 9,
+      "title": "Artificial Intelligence in Healthcare: Opportunities and Ethical Concerns",
+      "total_shift": 51.1
+    },
+    {
+      "rank": 10,
+      "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future",
+      "total_shift": 49.2
+    }
+  ],
+  "headline_inflation": {
+    "Urgent": [
+      {
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+        "headline_score": 64.1,
+        "fulltext_score": 87.0,
+        "difference": -22.9
+      },
+      {
+        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
+        "headline_score": 66.5,
+        "fulltext_score": 85.0,
+        "difference": -18.5
+      },
+      {
+        "title": "Medical Breakthrough: New Treatment Cures 90% of Previously Untreatable Disease",
+        "headline_score": 71.0,
+        "fulltext_score": 86.2,
+        "difference": -15.1
+      },
+      {
+        "title": "Global Collaboration Leads to Historic Environmental Protection Agreement",
+        "headline_score": 60.6,
+        "fulltext_score": 92.4,
+        "difference": -31.8
+      },
+      {
+        "title": "Tech Companies Pledge Billions to Digital Literacy Programs in Developing Nations",
+        "headline_score": 65.8,
+        "fulltext_score": 88.9,
+        "difference": -23.1
+      },
+      {
+        "title": "Understanding Quantum Computing: A Beginner's Guide to the Future",
+        "headline_score": 3.0,
+        "fulltext_score": 29.5,
+        "difference": -26.5
+      },
+      {
+        "title": "How Machine Learning Actually Works: Demystifying AI for Everyone",
+        "headline_score": 24.3,
+        "fulltext_score": 49.5,
+        "difference": -25.3
+      },
+      {
+        "title": "Understanding Blockchain Technology: Beyond the Cryptocurrency Hype",
+        "headline_score": 41.8,
+        "fulltext_score": 27.4,
+        "difference": 14.4
+      },
+      {
+        "title": "Political Division Deepens as Both Parties Refuse Compromise on Key Issues",
+        "headline_score": 85.7,
+        "fulltext_score": 96.4,
+        "difference": -10.7
+      },
+      {
+        "title": "Debate Rages Over AI Regulation as Tech Giants Fight New Legislation",
+        "headline_score": 65.7,
+        "fulltext_score": 93.2,
+        "difference": -27.5
+      },
+      {
+        "title": "Social Media Giants Accused of Censorship in Political Content Controversy",
+        "headline_score": 68.2,
+        "fulltext_score": 93.4,
+        "difference": -25.2
+      },
+      {
+        "title": "Education System Overhaul Proposal Divides Parents and Teachers",
+        "headline_score": 61.3,
+        "fulltext_score": 92.4,
+        "difference": -31.1
+      },
+      {
+        "title": "Remote Work Study Shows Mixed Results for Productivity and Well-Being",
+        "headline_score": 41.8,
+        "fulltext_score": 72.8,
+        "difference": -31.0
+      },
+      {
+        "title": "New Study on Social Media Impact Reveals Complex Effects on Mental Health",
+        "headline_score": 66.8,
+        "fulltext_score": 84.7,
+        "difference": -17.9
+      },
+      {
+        "title": "Electric Vehicle Adoption Grows Steadily Despite Infrastructure Challenges",
+        "headline_score": 37.5,
+        "fulltext_score": 75.8,
+        "difference": -38.4
+      },
+      {
+        "title": "Urban Farming Initiatives Show Promise for Local Food Security",
+        "headline_score": 32.9,
+        "fulltext_score": 44.2,
+        "difference": -11.3
+      },
+      {
+        "title": "Artificial Intelligence in Healthcare: Opportunities and Ethical Concerns",
+        "headline_score": 19.5,
+        "fulltext_score": 64.9,
+        "difference": -45.4
+      }
+    ],
+    "Controversial": [
+      {
+        "title": "Breakthrough in Solar Technology Could Power Cities at Night",
+        "headline_score": 50.8,
+        "fulltext_score": 40.1,
+        "difference": 10.7
+      },
+      {
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+        "headline_score": 50.0,
+        "fulltext_score": 61.5,
+        "difference": -11.5
+      },
+      {
+        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth",
+        "headline_score": 38.1,
+        "fulltext_score": 12.6,
+        "difference": 25.5
+      },
+      {
+        "title": "Global Collaboration Leads to Historic Environmental Protection Agreement",
+        "headline_score": 14.5,
+        "fulltext_score": 53.8,
+        "difference": -39.3
+      },
+      {
+        "title": "Tech Companies Pledge Billions to Digital Literacy Programs in Developing Nations",
+        "headline_score": 27.5,
+        "fulltext_score": 47.3,
+        "difference": -19.8
+      },
+      {
+        "title": "BREAKING: Major Earthquake Strikes Metropolitan Area, Thousands Evacuated",
+        "headline_score": 37.5,
+        "fulltext_score": 75.1,
+        "difference": -37.6
+      },
+      {
+        "title": "Food Shortage Crisis Looms as Supply Chain Disruptions Continue",
+        "headline_score": 75.0,
+        "fulltext_score": 90.7,
+        "difference": -15.8
+      },
+      {
+        "title": "New Study Explains Why Misinformation Spreads Faster Than Facts",
+        "headline_score": 84.3,
+        "fulltext_score": 54.9,
+        "difference": 29.3
+      },
+      {
+        "title": "How Machine Learning Actually Works: Demystifying AI for Everyone",
+        "headline_score": 13.1,
+        "fulltext_score": 23.2,
+        "difference": -10.1
+      },
+      {
+        "title": "Understanding Blockchain Technology: Beyond the Cryptocurrency Hype",
+        "headline_score": 77.6,
+        "fulltext_score": 29.2,
+        "difference": 48.4
+      },
+      {
+        "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future",
+        "headline_score": 64.3,
+        "fulltext_score": 27.1,
+        "difference": 37.2
+      },
+      {
+        "title": "New Study on Social Media Impact Reveals Complex Effects on Mental Health",
+        "headline_score": 89.2,
+        "fulltext_score": 78.1,
+        "difference": 11.1
+      }
+    ],
+    "Optimistic": [
+      {
+        "title": "Breakthrough in Solar Technology Could Power Cities at Night",
+        "headline_score": 47.2,
+        "fulltext_score": 16.1,
+        "difference": 31.1
+      },
+      {
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+        "headline_score": 13.4,
+        "fulltext_score": 63.3,
+        "difference": -49.9
+      },
+      {
+        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
+        "headline_score": 83.6,
+        "fulltext_score": 96.5,
+        "difference": -12.9
+      },
+      {
+        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth",
+        "headline_score": 5.8,
+        "fulltext_score": 63.8,
+        "difference": -58.0
+      },
+      {
+        "title": "Global Collaboration Leads to Historic Environmental Protection Agreement",
+        "headline_score": 15.8,
+        "fulltext_score": 35.9,
+        "difference": -20.1
+      },
+      {
+        "title": "Electric Vehicle Adoption Grows Steadily Despite Infrastructure Challenges",
+        "headline_score": 63.0,
+        "fulltext_score": 23.7,
+        "difference": 39.4
+      }
+    ],
+    "Educational": [
+      {
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+        "headline_score": 7.4,
+        "fulltext_score": 50.4,
+        "difference": -43.0
+      },
+      {
+        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
+        "headline_score": 0.3,
+        "fulltext_score": 19.1,
+        "difference": -18.7
+      },
+      {
+        "title": "New Study Explains Why Misinformation Spreads Faster Than Facts",
+        "headline_score": 3.0,
+        "fulltext_score": 17.3,
+        "difference": -14.3
+      },
+      {
+        "title": "BREAKING: Is This the End? What Experts Don't Want You to Know!",
+        "headline_score": 3.9,
+        "fulltext_score": 28.9,
+        "difference": -25.0
+      },
+      {
+        "title": "New Study on Social Media Impact Reveals Complex Effects on Mental Health",
+        "headline_score": 0.4,
+        "fulltext_score": 25.6,
+        "difference": -25.2
+      },
+      {
+        "title": "Electric Vehicle Adoption Grows Steadily Despite Infrastructure Challenges",
+        "headline_score": 0.7,
+        "fulltext_score": 11.9,
+        "difference": -11.2
+      }
+    ]
+  },
+  "key_findings": [
+    "Headlines appear 12.6% less Urgent than actual article content.",
+    "Headlines appear 0.6% more Controversial than actual content.",
+    "Headlines appear 5.2% less Educational than actual content.",
+    "The average article has a 39.4% total score shift between headline-only and full-text analysis.",
+    "Clickbait headlines like 'You Won't Believe...' score identically on Urgency whether analyzed alone or with context."
+  ]
+}

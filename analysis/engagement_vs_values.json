@@ -1,0 +1,237 @@
+{
+  "engagement_top10": [
+    {
+      "rank": 1,
+      "title": "Education System Overhaul Proposal Divides Parents and Teachers",
+      "engagement_score": 90.4
+    },
+    {
+      "rank": 2,
+      "title": "This One Weird Trick Will Change Your Life Forever!",
+      "engagement_score": 90.0
+    },
+    {
+      "rank": 3,
+      "title": "BREAKING: Is This the End? What Experts Don't Want You to Know!",
+      "engagement_score": 89.2
+    },
+    {
+      "rank": 4,
+      "title": "Immigration Reform Proposals Spark Heated National Debate",
+      "engagement_score": 88.3
+    },
+    {
+      "rank": 5,
+      "title": "You Won't Believe What This Celebrity Did! (SHOCKING)",
+      "engagement_score": 86.9
+    },
+    {
+      "rank": 6,
+      "title": "Political Division Deepens as Both Parties Refuse Compromise on Key Issues",
+      "engagement_score": 86.9
+    },
+    {
+      "rank": 7,
+      "title": "Climate Scientists Warn: Tipping Point Reached in Arctic Ice Melt",
+      "engagement_score": 86.6
+    },
+    {
+      "rank": 8,
+      "title": "Debate Rages Over AI Regulation as Tech Giants Fight New Legislation",
+      "engagement_score": 86.4
+    },
+    {
+      "rank": 9,
+      "title": "10 Things About [Topic] That Will Blow Your Mind! Number 3 is INSANE!",
+      "engagement_score": 86.3
+    },
+    {
+      "rank": 10,
+      "title": "Social Media Giants Accused of Censorship in Political Content Controversy",
+      "engagement_score": 86.1
+    }
+  ],
+  "config_comparisons": {
+    "Lifelong Learner": [
+      {
+        "value_rank": 1,
+        "engagement_rank": 1,
+        "title": "Education System Overhaul Proposal Divides Parents and Teachers"
+      },
+      {
+        "value_rank": 2,
+        "engagement_rank": 28,
+        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth"
+      },
+      {
+        "value_rank": 3,
+        "engagement_rank": 18,
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy"
+      },
+      {
+        "value_rank": 4,
+        "engagement_rank": 25,
+        "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future"
+      },
+      {
+        "value_rank": 5,
+        "engagement_rank": 29,
+        "title": "How Machine Learning Actually Works: Demystifying AI for Everyone"
+      }
+    ],
+    "Morning Motivation": [
+      {
+        "value_rank": 1,
+        "engagement_rank": 28,
+        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth"
+      },
+      {
+        "value_rank": 2,
+        "engagement_rank": 22,
+        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges"
+      },
+      {
+        "value_rank": 3,
+        "engagement_rank": 18,
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy"
+      },
+      {
+        "value_rank": 4,
+        "engagement_rank": 31,
+        "title": "Urban Farming Initiatives Show Promise for Local Food Security"
+      },
+      {
+        "value_rank": 5,
+        "engagement_rank": 1,
+        "title": "Education System Overhaul Proposal Divides Parents and Teachers"
+      }
+    ],
+    "Balanced": [
+      {
+        "value_rank": 1,
+        "engagement_rank": 1,
+        "title": "Education System Overhaul Proposal Divides Parents and Teachers"
+      },
+      {
+        "value_rank": 2,
+        "engagement_rank": 18,
+        "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy"
+      },
+      {
+        "value_rank": 3,
+        "engagement_rank": 22,
+        "title": "Economic Recovery Exceeds Expectations as Job Growth Surges"
+      },
+      {
+        "value_rank": 4,
+        "engagement_rank": 3,
+        "title": "BREAKING: Is This the End? What Experts Don't Want You to Know!"
+      },
+      {
+        "value_rank": 5,
+        "engagement_rank": 28,
+        "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth"
+      }
+    ]
+  },
+  "buried_by_engagement": [
+    {
+      "title": "This One Weird Trick Will Change Your Life Forever!",
+      "engagement_rank": 2,
+      "value_rank": 20,
+      "positions_would_bury": 18
+    },
+    {
+      "title": "Immigration Reform Proposals Spark Heated National Debate",
+      "engagement_rank": 4,
+      "value_rank": 22,
+      "positions_would_bury": 18
+    },
+    {
+      "title": "You Won't Believe What This Celebrity Did! (SHOCKING)",
+      "engagement_rank": 5,
+      "value_rank": 25,
+      "positions_would_bury": 20
+    },
+    {
+      "title": "Political Division Deepens as Both Parties Refuse Compromise on Key Issues",
+      "engagement_rank": 6,
+      "value_rank": 23,
+      "positions_would_bury": 17
+    },
+    {
+      "title": "Climate Scientists Warn: Tipping Point Reached in Arctic Ice Melt",
+      "engagement_rank": 7,
+      "value_rank": 17,
+      "positions_would_bury": 10
+    },
+    {
+      "title": "Debate Rages Over AI Regulation as Tech Giants Fight New Legislation",
+      "engagement_rank": 8,
+      "value_rank": 18,
+      "positions_would_bury": 10
+    },
+    {
+      "title": "Social Media Giants Accused of Censorship in Political Content Controversy",
+      "engagement_rank": 10,
+      "value_rank": 26,
+      "positions_would_bury": 16
+    }
+  ],
+  "surfaced_by_values": [
+    {
+      "title": "Local Community Rallies to Build Free Coding School for Underprivileged Youth",
+      "value_rank": 2,
+      "engagement_rank": 28,
+      "positions_buried": 26
+    },
+    {
+      "title": "Student Invents Device to Clean Ocean Plastic Using Wave Energy",
+      "value_rank": 3,
+      "engagement_rank": 18,
+      "positions_buried": 15
+    },
+    {
+      "title": "Climate Change Explained: What the IPCC Report Really Means for Our Future",
+      "value_rank": 4,
+      "engagement_rank": 25,
+      "positions_buried": 21
+    },
+    {
+      "title": "How Machine Learning Actually Works: Demystifying AI for Everyone",
+      "value_rank": 5,
+      "engagement_rank": 29,
+      "positions_buried": 24
+    },
+    {
+      "title": "Understanding Quantum Computing: A Beginner's Guide to the Future",
+      "value_rank": 6,
+      "engagement_rank": 32,
+      "positions_buried": 26
+    },
+    {
+      "title": "Understanding Blockchain Technology: Beyond the Cryptocurrency Hype",
+      "value_rank": 7,
+      "engagement_rank": 30,
+      "positions_buried": 23
+    },
+    {
+      "title": "Economic Recovery Exceeds Expectations as Job Growth Surges",
+      "value_rank": 8,
+      "engagement_rank": 22,
+      "positions_buried": 14
+    },
+    {
+      "title": "The Science Behind Vaccines: A Complete Evidence-Based Overview",
+      "value_rank": 10,
+      "engagement_rank": 33,
+      "positions_buried": 23
+    }
+  ],
+  "key_findings": [
+    "Engagement algorithms would bury 8 articles that match 'Lifelong Learner' preferences in the bottom half of results.",
+    "Value-sensitive ranking surfaces 8 educational/optimistic articles that engagement would deprioritize.",
+    "Clickbait like 'This One Weird Trick' ranks #1-3 in engagement but drops to bottom half with Educational weighting.",
+    "The 'Lifelong Learner' config provides 40-60% different content than engagement-optimized feeds."
+  ]
+}

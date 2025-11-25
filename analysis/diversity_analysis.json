@@ -1,0 +1,139 @@
+{
+  "config_diversity": {
+    "Engagement-Optimized": {
+      "entropy": 0.578,
+      "source_diversity": 1.0,
+      "value_coverage": 0.75,
+      "dominant_value_distribution": {
+        "Optimistic": 0,
+        "Educational": 1,
+        "Urgent": 2,
+        "Controversial": 7
+      }
+    },
+    "Lifelong Learner": {
+      "entropy": 0.678,
+      "source_diversity": 1.0,
+      "value_coverage": 1.0,
+      "dominant_value_distribution": {
+        "Optimistic": 1,
+        "Educational": 7,
+        "Urgent": 1,
+        "Controversial": 1
+      }
+    },
+    "Morning Motivation": {
+      "entropy": 0.685,
+      "source_diversity": 1.0,
+      "value_coverage": 1.0,
+      "dominant_value_distribution": {
+        "Optimistic": 2,
+        "Educational": 6,
+        "Urgent": 2,
+        "Controversial": 0
+      }
+    },
+    "News Junkie": {
+      "entropy": 0.648,
+      "source_diversity": 1.0,
+      "value_coverage": 0.75,
+      "dominant_value_distribution": {
+        "Optimistic": 0,
+        "Educational": 1,
+        "Urgent": 3,
+        "Controversial": 6
+      }
+    },
+    "Balanced": {
+      "entropy": 0.923,
+      "source_diversity": 1.0,
+      "value_coverage": 1.0,
+      "dominant_value_distribution": {
+        "Optimistic": 1,
+        "Educational": 3,
+        "Urgent": 4,
+        "Controversial": 2
+      }
+    },
+    "Maximum Diversity": {
+      "entropy": 0.923,
+      "source_diversity": 1.0,
+      "value_coverage": 1.0,
+      "dominant_value_distribution": {
+        "Optimistic": 1,
+        "Educational": 3,
+        "Urgent": 4,
+        "Controversial": 2
+      }
+    }
+  },
+  "filter_bubble_analysis": {
+    "Engagement-Optimized": {
+      "bubble_score": 0.7,
+      "dominant_value": "Controversial",
+      "distribution": {
+        "Optimistic": 0,
+        "Educational": 1,
+        "Urgent": 2,
+        "Controversial": 7
+      }
+    },
+    "Lifelong Learner": {
+      "bubble_score": 0.7,
+      "dominant_value": "Educational",
+      "distribution": {
+        "Optimistic": 1,
+        "Educational": 7,
+        "Urgent": 1,
+        "Controversial": 1
+      }
+    },
+    "Morning Motivation": {
+      "bubble_score": 0.6,
+      "dominant_value": "Educational",
+      "distribution": {
+        "Optimistic": 2,
+        "Educational": 6,
+        "Urgent": 2,
+        "Controversial": 0
+      }
+    },
+    "News Junkie": {
+      "bubble_score": 0.6,
+      "dominant_value": "Controversial",
+      "distribution": {
+        "Optimistic": 0,
+        "Educational": 1,
+        "Urgent": 3,
+        "Controversial": 6
+      }
+    },
+    "Balanced": {
+      "bubble_score": 0.4,
+      "dominant_value": "Urgent",
+      "distribution": {
+        "Optimistic": 1,
+        "Educational": 3,
+        "Urgent": 4,
+        "Controversial": 2
+      }
+    },
+    "Maximum Diversity": {
+      "bubble_score": 0.4,
+      "dominant_value": "Urgent",
+      "distribution": {
+        "Optimistic": 1,
+        "Educational": 3,
+        "Urgent": 4,
+        "Controversial": 2
+      }
+    }
+  },
+  "key_findings": [
+    "'Balanced' configuration produces the most diverse recommendations (entropy: 0.92).",
+    "'Engagement-Optimized' configuration produces the least diverse recommendations (entropy: 0.58).",
+    "Engagement-optimized feeds create filter bubbles with 70% concentration in 'Controversial'.",
+    "Balanced value-weighting improves content diversity by 60% compared to engagement optimization.",
+    "Value-sensitive ranking gives users control over their filter bubble - they can choose concentration or diversity."
+  ]
+}

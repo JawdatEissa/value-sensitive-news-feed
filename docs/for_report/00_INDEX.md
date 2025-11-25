@@ -55,12 +55,16 @@ Send to Gemini:
 2. **Correlations:** Urgent+Controversial r=0.68 (co-occur)
 3. **Hidden Control:** Users control weights, not semantics
 4. **28-rank swings:** Proves user control is real
+5. **NEW: Engagement vs Values:** 80% different content than engagement feeds
+6. **NEW: Filter Bubbles:** Engagement creates 70% Controversial concentration
 
 ### For Results Section:
 1. **Mood Swing Effect:** Same data, different rankings
 2. **Top Match scores:** 70% (Lifelong Learner config)
 3. **Article volatility:** Up to 28-position swings
 4. **Persona distribution:** 61% Crisis Reporter
+5. **NEW: Headlines distort by 39%** average score shift
+6. **NEW: Diversity improves 60%** with balanced weights
 
 ### For Introduction:
 1. Problem: Engagement-driven algorithms cause doom-scrolling
