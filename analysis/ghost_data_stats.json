@@ -1,0 +1,2055 @@
+{
+  "summary": {
+    "total_articles": 250,
+    "visible_count": 69,
+    "ghost_count": 181,
+    "ghost_percentage": 72.4,
+    "simulations_run": 1019
+  },
+  "most_visible_articles": [
+    {
+      "title": "Federal special education staff may get their jobs back. But for how long?",
+      "appearances": 904,
+      "percentage": 88.7
+    },
+    {
+      "title": "Lucy Powell elected Labour's deputy leader",
+      "appearances": 845,
+      "percentage": 82.9
+    },
+    {
+      "title": "Parents Fell in Love With Alpha School’s Promise. Then They Wanted Out",
+      "appearances": 843,
+      "percentage": 82.7
+    },
+    {
+      "title": "My son is thriving in a public K-8 arts academy. If it didn't expand beyond elementary, I would have switched to a private middle school.",
+      "appearances": 650,
+      "percentage": 63.8
+    },
+    {
+      "title": "Fossil fuel emissions rise again - but renewables boom offers hope for climate",
+      "appearances": 626,
+      "percentage": 61.4
+    },
+    {
+      "title": "I can't wrap my head around why tablets and Chromebooks continue to become more popular",
+      "appearances": 593,
+      "percentage": 58.2
+    },
+    {
+      "title": "How AI is fueling an existential crisis in education",
+      "appearances": 538,
+      "percentage": 52.8
+    },
+    {
+      "title": "The Latest: Trump putting a positive spin on the economy after voters rebuked his performance",
+      "appearances": 519,
+      "percentage": 50.9
+    },
+    {
+      "title": "Trump re-nominates billionaire Jared Isaacman to lead NASA",
+      "appearances": 476,
+      "percentage": 46.7
+    },
+    {
+      "title": "How a sports nutritionist who's 'passionate about bread' sneaks protein and fiber into his diet",
+      "appearances": 423,
+      "percentage": 41.5
+    }
+  ],
+  "ghost_articles": [
+    {
+      "index": 0,
+      "title": "A New Light-Based Cancer Treatment Kills Tumor Cells and Spares Healthy Ones",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 61.38,
+        "Controversial": 16.18,
+        "Optimistic": 14.3,
+        "Educational": 5.3
+      }
+    },
+    {
+      "index": 1,
+      "title": "Inside the Multimillion-Dollar Plan to Make Mobile Voting Happen",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 74.76,
+        "Controversial": 72.76,
+        "Optimistic": 3.44,
+        "Educational": 1.84
+      }
+    },
+    {
+      "index": 3,
+      "title": "Louvre heist inspires ad campaign for 'whisper' quiet lift",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 79.66,
+        "Urgent": 69.23,
+        "Optimistic": 2.22,
+        "Educational": 0.06
+      }
+    },
+    {
+      "index": 4,
+      "title": "China's investment spree in UK gave it access to military-grade technology, BBC told",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 96.33,
+        "Urgent": 87.81,
+        "Optimistic": 5.87,
+        "Educational": 0.06
+      }
+    },
+    {
+      "index": 6,
+      "title": "Future Google TV devices might come with a solar-powered remote",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 50.13,
+        "Optimistic": 39.72,
+        "Controversial": 27.59,
+        "Educational": 2.74
+      }
+    },
+    {
+      "index": 7,
+      "title": "Apple is planning to use a custom version of Google Gemini for Apple Intelligence",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 74.38,
+        "Controversial": 69.03,
+        "Optimistic": 34.92,
+        "Educational": 9.07
+      }
+    },
+    {
+      "index": 9,
+      "title": "The AI Boom Is Fueling a Need for Speed in Chip Networking",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 94.88,
+        "Controversial": 21.46,
+        "Optimistic": 1.66,
+        "Educational": 0.49
+      }
+    },
+    {
+      "index": 13,
+      "title": "Aura Ink Review (2025): Newspaper-Style Realism",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 38.57,
+        "Urgent": 27.7,
+        "Educational": 0.22,
+        "Optimistic": 0.07
+      }
+    },
+    {
+      "index": 14,
+      "title": "Research: When Are Customers Willing to Try a New Technology?",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 42.24,
+        "Urgent": 9.11,
+        "Optimistic": 0.84,
+        "Educational": 0.42
+      }
+    },
+    {
+      "index": 15,
+      "title": "The Worst Thing About AI Is That People Can’t Shut Up About It",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 98.81,
+        "Urgent": 63.96,
+        "Educational": 0.17,
+        "Optimistic": 0.03
+      }
+    },
+    {
+      "index": 16,
+      "title": "Leaked details on Samsung's XR Smart Glasses: Transition lenses & built-in camera",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 72.94,
+        "Controversial": 48.84,
+        "Optimistic": 23.94,
+        "Educational": 12.64
+      }
+    },
+    {
+      "index": 17,
+      "title": "AI Is Not God",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 97.06,
+        "Urgent": 65.18,
+        "Optimistic": 1.85,
+        "Educational": 0.58
+      }
+    },
+    {
+      "index": 18,
+      "title": "The AI Data Center Boom Is Warping the US Economy",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 96.55,
+        "Urgent": 93.66,
+        "Educational": 0.64,
+        "Optimistic": 0.07
+      }
+    },
+    {
+      "index": 19,
+      "title": "Samsung says the Galaxy S26 will get an AI upgrade with enhanced camera performance",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 81.67,
+        "Controversial": 58.11,
+        "Optimistic": 48.23,
+        "Educational": 21.59
+      }
+    },
+    {
+      "index": 21,
+      "title": "Samsung previews HDR10 Plus Advanced, its answer to Dolby Vision 2",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 56.14,
+        "Optimistic": 50.28,
+        "Controversial": 35.01,
+        "Educational": 11.87
+      }
+    },
+    {
+      "index": 22,
+      "title": "Anthropic will invest $50 billion in building AI data centers in the US",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 80.96,
+        "Controversial": 70.5,
+        "Optimistic": 48.77,
+        "Educational": 3.86
+      }
+    },
+    {
+      "index": 23,
+      "title": "3 CEOs on the frontlines of driverless tech challenged my assumptions on autonomy",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 89.46,
+        "Urgent": 85.38,
+        "Educational": 68.97,
+        "Optimistic": 4.79
+      }
+    },
+    {
+      "index": 24,
+      "title": "I'm a UCLA student. Here's how I get the most out of OpenAI's new Atlas browser.",
+      "topic": "technology",
+      "raw_scores": {
+        "Optimistic": 45.25,
+        "Urgent": 44.8,
+        "Controversial": 9.9,
+        "Educational": 3.3
+      }
+    },
+    {
+      "index": 25,
+      "title": "October Layoffs Were the Worst Since 2003 and Hit Tech Workers Hard",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 96.13,
+        "Controversial": 91.88,
+        "Educational": 7.15,
+        "Optimistic": 0.15
+      }
+    },
+    {
+      "index": 26,
+      "title": "In the First ‘Toy Story 5’ Trailer, the Age of Toys Is Over",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 85.75,
+        "Controversial": 68.94,
+        "Educational": 9.22,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 27,
+      "title": "OnePlus' latest tech promises to enhance the Android gaming experience",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 74.38,
+        "Optimistic": 52.22,
+        "Controversial": 38.61,
+        "Educational": 5.05
+      }
+    },
+    {
+      "index": 28,
+      "title": "How T-Mobile's 5G network is powering the F1 Las Vegas Grand Prix",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 87.4,
+        "Controversial": 46.27,
+        "Educational": 33.61,
+        "Optimistic": 20.48
+      }
+    },
+    {
+      "index": 29,
+      "title": "This startup raised $26 million to protect data in subsea cables from hackers. Read the pitch deck.",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 84.65,
+        "Controversial": 58.78,
+        "Optimistic": 8.58,
+        "Educational": 1.65
+      }
+    },
+    {
+      "index": 30,
+      "title": "Amazon's TV and movie arm was hit during the company's broad layoffs. Here's what we know.",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 87.36,
+        "Controversial": 67.49,
+        "Educational": 3.49,
+        "Optimistic": 3.0
+      }
+    },
+    {
+      "index": 31,
+      "title": "Warren Buffett's Berkshire Hathaway reveals $4.3 billion Alphabet stake in his final weeks as CEO",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 94.92,
+        "Urgent": 83.74,
+        "Educational": 12.06,
+        "Optimistic": 10.68
+      }
+    },
+    {
+      "index": 32,
+      "title": "The Ultimate Pet Tech Roundup: CNET’s Pet Owners Tested Every Device to Find the Best",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 37.5,
+        "Educational": 9.76,
+        "Optimistic": 7.54,
+        "Controversial": 6.51
+      }
+    },
+    {
+      "index": 33,
+      "title": "6 Women Inventors Who Changed Your Life, Even if You Didn’t Know It",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 51.17,
+        "Educational": 46.64,
+        "Controversial": 15.12,
+        "Optimistic": 5.67
+      }
+    },
+    {
+      "index": 35,
+      "title": "Why Does So Much New Technology Feel Inspired by Dystopian Sci-Fi Movies?",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 98.08,
+        "Urgent": 74.66,
+        "Educational": 15.69,
+        "Optimistic": 0.01
+      }
+    },
+    {
+      "index": 37,
+      "title": "Nvidia Bets the Future on a Robot Workforce",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 24.02,
+        "Controversial": 11.77,
+        "Optimistic": 10.84,
+        "Educational": 0.07
+      }
+    },
+    {
+      "index": 38,
+      "title": "Taiwan to further tighten export controls for dual-use technology",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 91.43,
+        "Urgent": 79.88,
+        "Optimistic": 4.82,
+        "Educational": 2.44
+      }
+    },
+    {
+      "index": 40,
+      "title": "NHS to offer same-day prostate cancer diagnosis",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 36.75,
+        "Urgent": 35.93,
+        "Optimistic": 19.53,
+        "Educational": 1.52
+      }
+    },
+    {
+      "index": 41,
+      "title": "Palantir CTO says AI doomerism is driven by a lack of religion",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 92.92,
+        "Urgent": 66.22,
+        "Educational": 2.55,
+        "Optimistic": 0.03
+      }
+    },
+    {
+      "index": 42,
+      "title": "'Code quality' doesn't matter because it won't make you successful, Block's CTO says",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 89.72,
+        "Urgent": 63.98,
+        "Educational": 33.56,
+        "Optimistic": 21.31
+      }
+    },
+    {
+      "index": 43,
+      "title": "My 83-year-old mom had dementia, and I lived 1,200 miles away. My oldest son visited her regularly, and I called her every day.",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 94.22,
+        "Urgent": 85.36,
+        "Educational": 14.71,
+        "Optimistic": 1.68
+      }
+    },
+    {
+      "index": 44,
+      "title": "Tired of doomscrolling? It's time to start using an 'analog bag.'",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 69.25,
+        "Controversial": 55.14,
+        "Educational": 5.01,
+        "Optimistic": 0.39
+      }
+    },
+    {
+      "index": 45,
+      "title": "Lumia 2 earrings arrive, and they track more than your smartwatch ever could",
+      "topic": "technology",
+      "raw_scores": {
+        "Urgent": 60.97,
+        "Optimistic": 46.23,
+        "Controversial": 36.39,
+        "Educational": 30.78
+      }
+    },
+    {
+      "index": 46,
+      "title": "Apple Suffers 2 Defeats in One Day Amid Patent War with Masimo",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 97.98,
+        "Urgent": 90.33,
+        "Educational": 1.06,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 47,
+      "title": "Amazon CEO Now Says AI Is Not Responsible for Recent Layoffs",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 92.91,
+        "Urgent": 80.03,
+        "Optimistic": 18.9,
+        "Educational": 16.78
+      }
+    },
+    {
+      "index": 49,
+      "title": "Sorry Sony Fans, the PS6 May Be Even More PC Than Console, Too",
+      "topic": "technology",
+      "raw_scores": {
+        "Controversial": 97.96,
+        "Urgent": 75.12,
+        "Educational": 38.19,
+        "Optimistic": 0.43
+      }
+    },
+    {
+      "index": 50,
+      "title": "WIRED Roundup: Fandom in Politics, Zuckerberg’s Illegal School, and Nepal’s Discord Revolution",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 79.12,
+        "Urgent": 56.34,
+        "Optimistic": 6.81,
+        "Educational": 1.84
+      }
+    },
+    {
+      "index": 51,
+      "title": "The feud between Ben Shapiro and Nick Fuentes is now mainstream GOP politics",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 98.24,
+        "Urgent": 91.34,
+        "Optimistic": 2.03,
+        "Educational": 1.95
+      }
+    },
+    {
+      "index": 52,
+      "title": "Nancy Pelosi announces retirement after decades in US Congress",
+      "topic": "politics",
+      "raw_scores": {
+        "Urgent": 81.09,
+        "Controversial": 74.25,
+        "Educational": 12.94,
+        "Optimistic": 0.47
+      }
+    },
+    {
+      "index": 53,
+      "title": "Emails highlight Jeffrey Epstein and Steve Bannon relationship",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 97.51,
+        "Urgent": 84.88,
+        "Optimistic": 2.58,
+        "Educational": 2.03
+      }
+    },
+    {
+      "index": 54,
+      "title": "A Woman’s Magic Transcends Politics and Borders in This Timely, Fantastical Short Story",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 56.93,
+        "Urgent": 15.43,
+        "Educational": 0.53,
+        "Optimistic": 0.22
+      }
+    },
+    {
+      "index": 55,
+      "title": "The History of the War That Shaped ‘The Phantom Menace’",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 87.79,
+        "Urgent": 69.24,
+        "Educational": 57.72,
+        "Optimistic": 0.32
+      }
+    },
+    {
+      "index": 56,
+      "title": "Unlike the government, the quiz never stopped. Can you ace this week's test?",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 87.68,
+        "Urgent": 29.2,
+        "Educational": 19.43,
+        "Optimistic": 3.51
+      }
+    },
+    {
+      "index": 57,
+      "title": "What has 11 questions and makes you feel smart? Our news quiz!",
+      "topic": "politics",
+      "raw_scores": {
+        "Educational": 73.93,
+        "Controversial": 64.91,
+        "Urgent": 51.04,
+        "Optimistic": 10.6
+      }
+    },
+    {
+      "index": 58,
+      "title": "The shutdown continues, but politics persists. That gives this quiz a lot of fodder",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 88.54,
+        "Urgent": 57.51,
+        "Educational": 37.69,
+        "Optimistic": 0.48
+      }
+    },
+    {
+      "index": 60,
+      "title": "‘Jmail’ is like any other inbox, except this one has Jeffrey Epstein’s emails",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 99.3,
+        "Urgent": 90.18,
+        "Optimistic": 4.26,
+        "Educational": 1.41
+      }
+    },
+    {
+      "index": 62,
+      "title": "Senators propose banning teens from using AI chatbots",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 98.64,
+        "Urgent": 91.18,
+        "Educational": 16.02,
+        "Optimistic": 6.98
+      }
+    },
+    {
+      "index": 63,
+      "title": "Trump’s DHS is recruiting ICE officers with a Halo meme",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 92.1,
+        "Urgent": 81.06,
+        "Educational": 1.55,
+        "Optimistic": 0.53
+      }
+    },
+    {
+      "index": 65,
+      "title": "Big Tech tax breaks could’ve funded benefits for millions, Senator Warren finds",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 96.7,
+        "Urgent": 85.2,
+        "Optimistic": 4.13,
+        "Educational": 1.59
+      }
+    },
+    {
+      "index": 66,
+      "title": "Zohran Mamdani won because he knew when to be online — and when not to",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 78.54,
+        "Urgent": 65.61,
+        "Educational": 20.88,
+        "Optimistic": 10.5
+      }
+    },
+    {
+      "index": 67,
+      "title": "Why the DOJ's cases against Trump for election interference never came to a jury",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 98.92,
+        "Urgent": 88.4,
+        "Educational": 0.54,
+        "Optimistic": 0.05
+      }
+    },
+    {
+      "index": 69,
+      "title": "'Teen Vogue' is moving under Vogue.com — and staffers are being laid off",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 93.08,
+        "Urgent": 85.47,
+        "Optimistic": 6.57,
+        "Educational": 3.49
+      }
+    },
+    {
+      "index": 72,
+      "title": "The FCC wants to roll back steps meant to stop a repeat of a massive telecom hack",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 99.42,
+        "Urgent": 90.55,
+        "Educational": 7.29,
+        "Optimistic": 1.45
+      }
+    },
+    {
+      "index": 73,
+      "title": "The Mafia Style in American Politics",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 97.49,
+        "Urgent": 76.14,
+        "Educational": 0.15,
+        "Optimistic": 0.07
+      }
+    },
+    {
+      "index": 74,
+      "title": "The politics of purely client-side apps",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 74.0,
+        "Urgent": 24.21,
+        "Educational": 3.91,
+        "Optimistic": 1.3
+      }
+    },
+    {
+      "index": 75,
+      "title": "Who is Rob Jetten, tipped to become youngest Dutch prime minister?",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 88.38,
+        "Urgent": 82.8,
+        "Optimistic": 20.47,
+        "Educational": 10.61
+      }
+    },
+    {
+      "index": 77,
+      "title": "Wikipedia co-founder joins editing conflict over the Gaza genocide page",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 99.63,
+        "Urgent": 85.61,
+        "Educational": 13.57,
+        "Optimistic": 0.42
+      }
+    },
+    {
+      "index": 78,
+      "title": "ICE is building a social media panopticon",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 98.53,
+        "Urgent": 94.02,
+        "Optimistic": 8.87,
+        "Educational": 5.15
+      }
+    },
+    {
+      "index": 79,
+      "title": "President Trump’s ballroom design might not be AI — but it’s still a mess",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 98.61,
+        "Urgent": 84.8,
+        "Educational": 1.71,
+        "Optimistic": 0.14
+      }
+    },
+    {
+      "index": 80,
+      "title": "ExxonMobil accuses California of violating its free speech",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 99.57,
+        "Urgent": 91.32,
+        "Educational": 8.45,
+        "Optimistic": 0.96
+      }
+    },
+    {
+      "index": 81,
+      "title": "The Sons of Trump’s Commerce Secretary Are Making Money in the Data Center Biz",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 83.38,
+        "Urgent": 71.33,
+        "Optimistic": 6.19,
+        "Educational": 0.09
+      }
+    },
+    {
+      "index": 82,
+      "title": "The ‘De Facto Flag of Gen Z’: What the One Piece Flag Is Doing in Mexico During Protests",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 97.43,
+        "Urgent": 86.25,
+        "Educational": 16.23,
+        "Optimistic": 0.06
+      }
+    },
+    {
+      "index": 83,
+      "title": "WATCH: Obama: 'Country and our politics are in a pretty dark place right now'",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 92.26,
+        "Urgent": 87.8,
+        "Educational": 19.36,
+        "Optimistic": 0.03
+      }
+    },
+    {
+      "index": 84,
+      "title": "Jim Avila, former longtime ABC News senior correspondent, dies at 69",
+      "topic": "politics",
+      "raw_scores": {
+        "Urgent": 84.55,
+        "Controversial": 74.62,
+        "Educational": 22.92,
+        "Optimistic": 20.8
+      }
+    },
+    {
+      "index": 85,
+      "title": "Joe Rogan Subreddit Bans ‘Political’ Posts, Sends Fans Into Fits of Confusion",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 99.63,
+        "Urgent": 80.24,
+        "Educational": 0.4,
+        "Optimistic": 0.03
+      }
+    },
+    {
+      "index": 86,
+      "title": "Body Language Experts Say Marjorie Taylor Greene’s CNN Apology For 'Toxic Politics' Reveals More Than She Intended",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 99.33,
+        "Urgent": 71.16,
+        "Educational": 0.21,
+        "Optimistic": 0.01
+      }
+    },
+    {
+      "index": 87,
+      "title": "The Ideal That Underlies the Declaration of Independence",
+      "topic": "politics",
+      "raw_scores": {
+        "Urgent": 77.68,
+        "Controversial": 64.19,
+        "Optimistic": 5.93,
+        "Educational": 3.92
+      }
+    },
+    {
+      "index": 89,
+      "title": "JFK's grandson Jack Schlossberg to run for Congress",
+      "topic": "politics",
+      "raw_scores": {
+        "Controversial": 97.3,
+        "Urgent": 86.08,
+        "Optimistic": 9.36,
+        "Educational": 6.63
+      }
+    },
+    {
+      "index": 90,
+      "title": "Withings’ urine scanning health tracker is now available for $350",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 55.97,
+        "Optimistic": 36.58,
+        "Controversial": 31.04,
+        "Educational": 25.98
+      }
+    },
+    {
+      "index": 92,
+      "title": "Americans brace for healthcare insurance costs to spike as subsidies set to end",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 91.35,
+        "Urgent": 90.37,
+        "Educational": 16.82,
+        "Optimistic": 0.25
+      }
+    },
+    {
+      "index": 94,
+      "title": "The 6 Worst Health Scandals of the Past 25 Years",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 80.91,
+        "Urgent": 75.91,
+        "Educational": 0.22,
+        "Optimistic": 0.01
+      }
+    },
+    {
+      "index": 95,
+      "title": "Welp, Smart Earrings Are a Thing Now",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 73.17,
+        "Controversial": 43.0,
+        "Optimistic": 25.64,
+        "Educational": 0.98
+      }
+    },
+    {
+      "index": 96,
+      "title": "Nationwide Listeria Outbreak Linked to Pasta Turns Deadlier: Here’s What to Avoid",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 97.31,
+        "Controversial": 83.31,
+        "Educational": 16.58,
+        "Optimistic": 0.05
+      }
+    },
+    {
+      "index": 97,
+      "title": "RFK Jr. Is Now Blaming Vaccines on Peanut Allergies, Despite the Evidence",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 99.43,
+        "Urgent": 78.61,
+        "Educational": 2.93,
+        "Optimistic": 0.12
+      }
+    },
+    {
+      "index": 99,
+      "title": "Farewell regular flat white. 'Functional' coffees are hitting the high street",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 50.0,
+        "Urgent": 42.55,
+        "Optimistic": 27.13,
+        "Educational": 2.99
+      }
+    },
+    {
+      "index": 101,
+      "title": "Skinny Is the New Fat: Plenty of People Have ‘Normal’ BMI but Hidden Obesity, Study Finds",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 91.23,
+        "Urgent": 85.43,
+        "Educational": 12.87,
+        "Optimistic": 0.92
+      }
+    },
+    {
+      "index": 102,
+      "title": "Care workers charged following BBC Panorama probe",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 96.73,
+        "Urgent": 79.67,
+        "Optimistic": 4.62,
+        "Educational": 0.84
+      }
+    },
+    {
+      "index": 103,
+      "title": "Inquiry to review rising levels of youth inactivity",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 85.28,
+        "Urgent": 81.47,
+        "Optimistic": 7.58,
+        "Educational": 3.26
+      }
+    },
+    {
+      "index": 104,
+      "title": "OpenAI Data Shows Hundreds of Thousands of Users Display Signs of Mental Health Challenges",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 91.32,
+        "Urgent": 5.02,
+        "Educational": 1.93,
+        "Optimistic": 0.95
+      }
+    },
+    {
+      "index": 105,
+      "title": "Meta repents again to Republicans in hearing over moderation, while Google stands its ground",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 99.27,
+        "Urgent": 90.24,
+        "Educational": 15.96,
+        "Optimistic": 0.31
+      }
+    },
+    {
+      "index": 107,
+      "title": "Hospital failings continued after Alice Figueiredo death, leaked documents show",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 96.77,
+        "Urgent": 95.58,
+        "Educational": 7.78,
+        "Optimistic": 1.77
+      }
+    },
+    {
+      "index": 108,
+      "title": "Growing up as young man 'not easy' says PM in letter to son",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 87.96,
+        "Controversial": 62.99,
+        "Educational": 58.41,
+        "Optimistic": 0.72
+      }
+    },
+    {
+      "index": 109,
+      "title": "Don't obsess over 8 hours sleep: Health tips from the BBC's twin doctors",
+      "topic": "health",
+      "raw_scores": {
+        "Educational": 73.67,
+        "Controversial": 41.46,
+        "Urgent": 29.21,
+        "Optimistic": 9.29
+      }
+    },
+    {
+      "index": 110,
+      "title": "First-Ever Human Case of H5N5 Bird Flu Found in Washington",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 98.18,
+        "Controversial": 89.29,
+        "Educational": 5.0,
+        "Optimistic": 0.94
+      }
+    },
+    {
+      "index": 111,
+      "title": "Beyond Ultra-Processed Foods: Can Farmers Fix Our Health and the Planet?",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 92.42,
+        "Urgent": 85.7,
+        "Educational": 77.37,
+        "Optimistic": 8.57
+      }
+    },
+    {
+      "index": 112,
+      "title": "Samsung’s Galaxy Buds 4 Pro Only Have One Shot at Challenging AirPods Pro 3",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 89.07,
+        "Controversial": 87.15,
+        "Educational": 6.15,
+        "Optimistic": 3.6
+      }
+    },
+    {
+      "index": 114,
+      "title": "NHS gets go-ahead to make thousands of redundancies",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 92.9,
+        "Urgent": 73.39,
+        "Educational": 0.33,
+        "Optimistic": 0.31
+      }
+    },
+    {
+      "index": 117,
+      "title": "This Is How Long Your Walks Should Be to Keep You Healthiest, Study Finds",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 66.49,
+        "Educational": 57.66,
+        "Optimistic": 19.25,
+        "Controversial": 6.37
+      }
+    },
+    {
+      "index": 118,
+      "title": "The MAHA Movement Has a New Misunderstood Hero: Elizabeth Holmes",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 96.91,
+        "Urgent": 80.86,
+        "Educational": 69.84,
+        "Optimistic": 1.88
+      }
+    },
+    {
+      "index": 120,
+      "title": "A Surprise Flu Variant Threw Off the Vaccine. Get Ready for a Brutal Winter",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 97.83,
+        "Controversial": 92.21,
+        "Educational": 17.47,
+        "Optimistic": 0.04
+      }
+    },
+    {
+      "index": 122,
+      "title": "CDC Website Now Boosts Debunked Link Between Vaccines and Autism",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 99.34,
+        "Urgent": 95.32,
+        "Educational": 0.2,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 123,
+      "title": "Gear News of the Week: Withings Launches Its Pee Scanner, and Samsung Shows Off a Trifold Phone",
+      "topic": "health",
+      "raw_scores": {
+        "Urgent": 48.37,
+        "Controversial": 46.93,
+        "Optimistic": 24.62,
+        "Educational": 6.88
+      }
+    },
+    {
+      "index": 124,
+      "title": "Why is Bill Gates tone policing on climate change?",
+      "topic": "health",
+      "raw_scores": {
+        "Controversial": 99.44,
+        "Urgent": 39.13,
+        "Educational": 25.31,
+        "Optimistic": 7.88
+      }
+    },
+    {
+      "index": 127,
+      "title": "UN climate talks fail to secure new fossil fuel promises",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 96.6,
+        "Urgent": 91.93,
+        "Educational": 7.5,
+        "Optimistic": 0.28
+      }
+    },
+    {
+      "index": 128,
+      "title": "How one mountain town hopes AI can help it fight wildfires",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 73.66,
+        "Optimistic": 19.46,
+        "Controversial": 10.34,
+        "Educational": 1.13
+      }
+    },
+    {
+      "index": 129,
+      "title": "An Invasive Disease-Carrying Mosquito Has Spread to the Rocky Mountains",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 97.42,
+        "Controversial": 96.85,
+        "Educational": 2.31,
+        "Optimistic": 0.17
+      }
+    },
+    {
+      "index": 130,
+      "title": "What's The Point Of COP?",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 99.3,
+        "Urgent": 29.92,
+        "Educational": 29.49,
+        "Optimistic": 0.08
+      }
+    },
+    {
+      "index": 131,
+      "title": "The Odd Symmetry Between Earth’s Northern and Southern Hemispheres Is Breaking Down",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 97.5,
+        "Controversial": 97.19,
+        "Educational": 5.65,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 134,
+      "title": "Senate approves legislation to end shutdown. And, where climate change efforts stand",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 84.57,
+        "Controversial": 83.21,
+        "Educational": 1.21,
+        "Optimistic": 0.69
+      }
+    },
+    {
+      "index": 136,
+      "title": "EU agrees weakened climate target in final-hour deal for COP30",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 86.49,
+        "Controversial": 84.37,
+        "Educational": 15.06,
+        "Optimistic": 7.03
+      }
+    },
+    {
+      "index": 137,
+      "title": "14 U.S. States Most Likely To Survive A Global Climate Crisis",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 76.96,
+        "Controversial": 40.3,
+        "Optimistic": 2.92,
+        "Educational": 1.93
+      }
+    },
+    {
+      "index": 138,
+      "title": "Chance of snow in UK this week after Storm Claudia clears",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 81.85,
+        "Controversial": 73.2,
+        "Educational": 19.13,
+        "Optimistic": 3.07
+      }
+    },
+    {
+      "index": 139,
+      "title": "The new silicon valley (literally)",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 83.33,
+        "Controversial": 41.99,
+        "Optimistic": 17.61,
+        "Educational": 0.34
+      }
+    },
+    {
+      "index": 141,
+      "title": "Alaska Native villages have few options and little US help as climate change devours their land",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 98.29,
+        "Controversial": 69.41,
+        "Educational": 16.41,
+        "Optimistic": 0.21
+      }
+    },
+    {
+      "index": 142,
+      "title": "Iran's Capital Is Moving. The Reason Is an Ecological Catastrophe",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 90.52,
+        "Controversial": 85.96,
+        "Educational": 0.2,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 143,
+      "title": "Elon Musk’s Grokipedia contains copied Wikipedia pages",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 45.18,
+        "Urgent": 42.27,
+        "Educational": 10.67,
+        "Optimistic": 4.73
+      }
+    },
+    {
+      "index": 144,
+      "title": "Countries are gathering for climate negotiations. Here's where the U.S. stands",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 81.47,
+        "Urgent": 79.95,
+        "Educational": 1.61,
+        "Optimistic": 0.85
+      }
+    },
+    {
+      "index": 145,
+      "title": "3 massive changes you'll see as the climate careens toward tipping points",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 83.77,
+        "Controversial": 79.89,
+        "Educational": 4.2,
+        "Optimistic": 0.2
+      }
+    },
+    {
+      "index": 146,
+      "title": "William announces Earthshot Prize 2025 winners in Rio",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 68.86,
+        "Controversial": 60.31,
+        "Optimistic": 14.22,
+        "Educational": 10.64
+      }
+    },
+    {
+      "index": 147,
+      "title": "Climate change intensified India's heatwaves in 2024 - Lancet study",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 96.65,
+        "Controversial": 91.51,
+        "Educational": 3.92,
+        "Optimistic": 0.26
+      }
+    },
+    {
+      "index": 148,
+      "title": "Health officials warn painful disease will become a major threat this decade: 'A large amount of human suffering'",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 98.06,
+        "Controversial": 94.74,
+        "Educational": 0.1,
+        "Optimistic": 0.03
+      }
+    },
+    {
+      "index": 149,
+      "title": "Perhaps we have what we need",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 89.63,
+        "Urgent": 38.37,
+        "Educational": 26.3,
+        "Optimistic": 13.75
+      }
+    },
+    {
+      "index": 150,
+      "title": "COP30: World leaders take aim at Trump for climate inaction",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 96.31,
+        "Controversial": 90.27,
+        "Educational": 16.1,
+        "Optimistic": 2.3
+      }
+    },
+    {
+      "index": 151,
+      "title": "Was climate change to blame for the strength of Hurricane Melissa?",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 99.46,
+        "Urgent": 95.94,
+        "Educational": 13.32,
+        "Optimistic": 0.61
+      }
+    },
+    {
+      "index": 152,
+      "title": "William follows in mother Diana's footsteps with statue photo",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 68.09,
+        "Controversial": 65.95,
+        "Optimistic": 6.71,
+        "Educational": 2.33
+      }
+    },
+    {
+      "index": 153,
+      "title": "Powering AI Could Soon Use as Much Water as 10 Million Americans",
+      "topic": "climate change",
+      "raw_scores": {
+        "Controversial": 87.58,
+        "Urgent": 79.71,
+        "Educational": 0.5,
+        "Optimistic": 0.36
+      }
+    },
+    {
+      "index": 154,
+      "title": "After Ravaging Jamaica, Hurricane Melissa Isn’t Done Yet. Here’s What’s Next",
+      "topic": "climate change",
+      "raw_scores": {
+        "Urgent": 91.58,
+        "Controversial": 82.07,
+        "Educational": 14.54,
+        "Optimistic": 1.71
+      }
+    },
+    {
+      "index": 158,
+      "title": "$1 Trillion in Tech Stocks Sold Off as Market Grows Skeptical of AI",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 95.64,
+        "Urgent": 59.43,
+        "Educational": 2.5,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 159,
+      "title": "Earnings season: Analysis of quarterly results from top market movers",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 46.12,
+        "Controversial": 28.93,
+        "Optimistic": 13.73,
+        "Educational": 6.9
+      }
+    },
+    {
+      "index": 160,
+      "title": "Visa is diving deeper into the creator economy with new AI-powered financial tools",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 62.49,
+        "Optimistic": 34.0,
+        "Controversial": 26.92,
+        "Educational": 13.04
+      }
+    },
+    {
+      "index": 161,
+      "title": "Business owners announce mass exodus from major city as voters approve sweeping new ban: 'Might as well just leave'",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 97.43,
+        "Urgent": 89.23,
+        "Educational": 0.1,
+        "Optimistic": 0.01
+      }
+    },
+    {
+      "index": 162,
+      "title": "Meta's CTO explains why you should treat your relationships like investments",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 80.47,
+        "Urgent": 70.41,
+        "Educational": 59.05,
+        "Optimistic": 18.99
+      }
+    },
+    {
+      "index": 163,
+      "title": "ServiceNow CEO says AI is reorienting the global economy",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 82.87,
+        "Controversial": 71.91,
+        "Educational": 17.8,
+        "Optimistic": 15.56
+      }
+    },
+    {
+      "index": 165,
+      "title": "Markets guru Liz Ann Sonders says the AI boom isn't dot-com bubble 2.0 — but disappointment could roil the economy",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 90.66,
+        "Urgent": 80.24,
+        "Educational": 8.62,
+        "Optimistic": 6.43
+      }
+    },
+    {
+      "index": 166,
+      "title": "I moved to New York City on a whim after almost a decade in Florida. Here are the 11 biggest surprises, so far.",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 96.97,
+        "Urgent": 73.51,
+        "Educational": 20.29,
+        "Optimistic": 0.36
+      }
+    },
+    {
+      "index": 167,
+      "title": "Another Major Tech Company Just Announced Thousands of Layoffs",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 95.02,
+        "Controversial": 89.69,
+        "Optimistic": 0.04,
+        "Educational": 0.01
+      }
+    },
+    {
+      "index": 168,
+      "title": "The penny is no more. Good riddance.",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 93.65,
+        "Urgent": 90.25,
+        "Educational": 37.45,
+        "Optimistic": 0.19
+      }
+    },
+    {
+      "index": 169,
+      "title": "See inside American's new Airbus A321XLR, a long-range jet loaded with premium seats soon flying to the US and beyond",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 76.1,
+        "Optimistic": 46.88,
+        "Educational": 28.66,
+        "Controversial": 16.77
+      }
+    },
+    {
+      "index": 170,
+      "title": "Apollo Global Management’s Business Model Transformation",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 82.58,
+        "Urgent": 78.68,
+        "Optimistic": 9.34,
+        "Educational": 7.77
+      }
+    },
+    {
+      "index": 171,
+      "title": "Man becomes first to circumnavigate world on plane in economy class - in 67 hours",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 82.72,
+        "Controversial": 62.07,
+        "Optimistic": 24.0,
+        "Educational": 12.14
+      }
+    },
+    {
+      "index": 172,
+      "title": "The 7 parts of the US economy that are already in a recession",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 86.11,
+        "Controversial": 48.69,
+        "Educational": 0.36,
+        "Optimistic": 0.04
+      }
+    },
+    {
+      "index": 173,
+      "title": "Why Reels' $50 billion business is great for Meta, but not creators",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 98.62,
+        "Urgent": 89.73,
+        "Optimistic": 14.5,
+        "Educational": 10.36
+      }
+    },
+    {
+      "index": 175,
+      "title": "The whole economy is a casino. Businesses like Kalshi, Polymarket, and FanDuel are cashing in.",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 80.45,
+        "Controversial": 62.39,
+        "Optimistic": 15.59,
+        "Educational": 2.17
+      }
+    },
+    {
+      "index": 178,
+      "title": "People are having fewer kids. Their choice is transforming the world's economy",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 96.31,
+        "Controversial": 96.08,
+        "Educational": 15.5,
+        "Optimistic": 3.3
+      }
+    },
+    {
+      "index": 179,
+      "title": "New Trump Administration Energy Rule Would Enable Data Centers with ‘Large Loads’",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 96.29,
+        "Controversial": 96.03,
+        "Optimistic": 11.44,
+        "Educational": 0.31
+      }
+    },
+    {
+      "index": 180,
+      "title": "Impact of US government shutdown far worse than expected, White House adviser says",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 88.06,
+        "Controversial": 81.55,
+        "Educational": 9.7,
+        "Optimistic": 3.98
+      }
+    },
+    {
+      "index": 181,
+      "title": "World's First Green Fuel Levy To Add Almost $32 To Air Fares",
+      "topic": "economy business",
+      "raw_scores": {
+        "Controversial": 87.1,
+        "Urgent": 72.76,
+        "Educational": 6.19,
+        "Optimistic": 2.12
+      }
+    },
+    {
+      "index": 182,
+      "title": "PR giant HAVAS Red relocates Pittsburgh office after decades downtown",
+      "topic": "economy business",
+      "raw_scores": {
+        "Urgent": 91.68,
+        "Controversial": 84.55,
+        "Optimistic": 27.3,
+        "Educational": 0.32
+      }
+    },
+    {
+      "index": 185,
+      "title": "Bugonia is a galaxy brained masterpiece",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 92.98,
+        "Urgent": 68.19,
+        "Educational": 0.16,
+        "Optimistic": 0.05
+      }
+    },
+    {
+      "index": 186,
+      "title": "Science Keeps Dismantling Trump’s Tylenol-Autism Scare",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 99.41,
+        "Urgent": 77.63,
+        "Optimistic": 8.68,
+        "Educational": 7.7
+      }
+    },
+    {
+      "index": 187,
+      "title": "How deep-sea mining could threaten a vital ocean food source",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 96.08,
+        "Urgent": 86.16,
+        "Educational": 17.6,
+        "Optimistic": 0.38
+      }
+    },
+    {
+      "index": 188,
+      "title": "Rediscovered Fossil Redraws the Map of Woolly Mammoth Territory",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 87.83,
+        "Controversial": 79.22,
+        "Educational": 14.67,
+        "Optimistic": 0.75
+      }
+    },
+    {
+      "index": 189,
+      "title": "Science Explains Why It’s So Typical for First-Year Students to Pack on Pounds",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 75.28,
+        "Controversial": 47.77,
+        "Educational": 6.04,
+        "Optimistic": 1.53
+      }
+    },
+    {
+      "index": 190,
+      "title": "Sea Urchins Are Basically Brains Covered in Spikes, Study Finds",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 84.71,
+        "Controversial": 72.03,
+        "Educational": 20.31,
+        "Optimistic": 5.61
+      }
+    },
+    {
+      "index": 192,
+      "title": "8 Times Scientists and Inventors Tragically Died for Their Experiments",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 89.28,
+        "Controversial": 88.4,
+        "Educational": 0.53,
+        "Optimistic": 0.01
+      }
+    },
+    {
+      "index": 194,
+      "title": "Aliens Might Not Do Physics Like We Do—and That’s a Problem",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 99.08,
+        "Urgent": 48.01,
+        "Educational": 0.77,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 195,
+      "title": "Astronomers Just Found a Sneaky Asteroid Near the Sun—and It Highlights a Dangerous Blind Spot",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 95.78,
+        "Urgent": 89.21,
+        "Educational": 3.07,
+        "Optimistic": 0.08
+      }
+    },
+    {
+      "index": 196,
+      "title": "Best Adaptogen Drinks and Functional Drinks of 2025: Get Clear",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 65.98,
+        "Controversial": 52.9,
+        "Educational": 24.7,
+        "Optimistic": 8.82
+      }
+    },
+    {
+      "index": 197,
+      "title": "Google updates its weather forecasts with a new AI model",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 28.88,
+        "Optimistic": 27.98,
+        "Controversial": 12.34,
+        "Educational": 11.16
+      }
+    },
+    {
+      "index": 198,
+      "title": "An Alzheimer's researcher walks 2 miles a day to keep his brain healthy as he ages. Here's the science.",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 78.01,
+        "Controversial": 23.32,
+        "Educational": 2.94,
+        "Optimistic": 0.76
+      }
+    },
+    {
+      "index": 199,
+      "title": "What Would it Take to Convince a Neuroscientist That an AI is Conscious?",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 92.99,
+        "Urgent": 54.45,
+        "Educational": 4.07,
+        "Optimistic": 1.17
+      }
+    },
+    {
+      "index": 200,
+      "title": "Type 1 diabetes is worse in the young - here's why",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 95.75,
+        "Controversial": 81.44,
+        "Educational": 42.42,
+        "Optimistic": 0.9
+      }
+    },
+    {
+      "index": 202,
+      "title": "Penn State trustees approve $42.7 million worth of projects across University Park",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 57.96,
+        "Controversial": 27.67,
+        "Optimistic": 25.84,
+        "Educational": 6.74
+      }
+    },
+    {
+      "index": 204,
+      "title": "The CDC revives debunked 'link' between childhood vaccines and autism",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 99.5,
+        "Urgent": 85.81,
+        "Educational": 5.91,
+        "Optimistic": 0.32
+      }
+    },
+    {
+      "index": 205,
+      "title": "We Finally Know the Birthplace of the Mars-Sized Rock That Spawned Our Moon",
+      "topic": "science research",
+      "raw_scores": {
+        "Urgent": 80.04,
+        "Educational": 56.84,
+        "Controversial": 48.9,
+        "Optimistic": 7.61
+      }
+    },
+    {
+      "index": 206,
+      "title": "Nike is trying to sell you ‘mind-body’ shoes",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 89.73,
+        "Urgent": 64.87,
+        "Optimistic": 17.54,
+        "Educational": 4.69
+      }
+    },
+    {
+      "index": 207,
+      "title": "UK Signs Scaled-Back Scientific Collaboration With China",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 90.62,
+        "Urgent": 76.66,
+        "Optimistic": 6.16,
+        "Educational": 5.83
+      }
+    },
+    {
+      "index": 208,
+      "title": "All Lupus Cases May Be Linked To a Common Virus, Study Finds",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 83.69,
+        "Urgent": 82.96,
+        "Educational": 32.26,
+        "Optimistic": 13.34
+      }
+    },
+    {
+      "index": 209,
+      "title": "A CEO accidentally gave a new project the same name as a famous OnlyFans model — and quickly changed it",
+      "topic": "science research",
+      "raw_scores": {
+        "Controversial": 89.85,
+        "Urgent": 60.83,
+        "Educational": 18.81,
+        "Optimistic": 8.7
+      }
+    },
+    {
+      "index": 214,
+      "title": "This viral AI pen didn’t help me cheat",
+      "topic": "education",
+      "raw_scores": {
+        "Controversial": 95.3,
+        "Urgent": 55.35,
+        "Educational": 34.46,
+        "Optimistic": 0.34
+      }
+    },
+    {
+      "index": 216,
+      "title": "Tech companies don’t care that students use their AI agents to cheat",
+      "topic": "education",
+      "raw_scores": {
+        "Controversial": 96.44,
+        "Urgent": 59.81,
+        "Optimistic": 4.33,
+        "Educational": 2.6
+      }
+    },
+    {
+      "index": 226,
+      "title": "N.J. school district employee arrested in drug ring bust, prosecutors say",
+      "topic": "education",
+      "raw_scores": {
+        "Controversial": 88.73,
+        "Urgent": 84.36,
+        "Educational": 56.88,
+        "Optimistic": 8.6
+      }
+    },
+    {
+      "index": 227,
+      "title": "Mortgages and AI to be added to the curriculum in English schools",
+      "topic": "education",
+      "raw_scores": {
+        "Controversial": 85.2,
+        "Urgent": 73.32,
+        "Educational": 8.11,
+        "Optimistic": 0.05
+      }
+    },
+    {
+      "index": 230,
+      "title": "Football Manager has finally added women's teams after 20 years. I put the game to the test",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 72.95,
+        "Controversial": 65.01,
+        "Educational": 23.31,
+        "Optimistic": 9.23
+      }
+    },
+    {
+      "index": 232,
+      "title": "Sports pirates just got some bad news",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 96.3,
+        "Controversial": 89.95,
+        "Educational": 0.68,
+        "Optimistic": 0.02
+      }
+    },
+    {
+      "index": 233,
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Oct. 31, #403",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 56.88,
+        "Controversial": 34.5,
+        "Educational": 30.35,
+        "Optimistic": 11.03
+      }
+    },
+    {
+      "index": 234,
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Oct. 25, #397",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 53.05,
+        "Controversial": 35.33,
+        "Educational": 30.59,
+        "Optimistic": 9.83
+      }
+    },
+    {
+      "index": 235,
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Nov. 1, #404",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 60.9,
+        "Controversial": 33.9,
+        "Educational": 30.48,
+        "Optimistic": 10.32
+      }
+    },
+    {
+      "index": 236,
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Oct. 29, #401",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 58.14,
+        "Controversial": 37.26,
+        "Educational": 30.15,
+        "Optimistic": 11.71
+      }
+    },
+    {
+      "index": 237,
+      "title": "Today's NYT Connections: Sports Edition Hints and Answers for Nov. 22, #425",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 56.46,
+        "Controversial": 33.79,
+        "Educational": 29.39,
+        "Optimistic": 10.44
+      }
+    },
+    {
+      "index": 238,
+      "title": "YouTube now rewards your likes with fun animations",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 28.48,
+        "Optimistic": 27.91,
+        "Educational": 22.54,
+        "Controversial": 13.29
+      }
+    },
+    {
+      "index": 239,
+      "title": "YouTube and Disney may be at war, but fans caught in the crossfire during sports season",
+      "topic": "sports",
+      "raw_scores": {
+        "Controversial": 98.67,
+        "Urgent": 94.74,
+        "Educational": 1.71,
+        "Optimistic": 0.6
+      }
+    },
+    {
+      "index": 240,
+      "title": "Sports Cars That are Surprisingly Reliable",
+      "topic": "sports",
+      "raw_scores": {
+        "Controversial": 32.98,
+        "Urgent": 26.51,
+        "Educational": 18.29,
+        "Optimistic": 16.46
+      }
+    },
+    {
+      "index": 242,
+      "title": "YouTube TV, ESPN, and Disney: the latest on the blackout",
+      "topic": "sports",
+      "raw_scores": {
+        "Controversial": 99.29,
+        "Urgent": 82.33,
+        "Educational": 11.57,
+        "Optimistic": 1.6
+      }
+    },
+    {
+      "index": 243,
+      "title": "Cleveland Guardians’ pitchers indicted for rigging online bets",
+      "topic": "sports",
+      "raw_scores": {
+        "Controversial": 96.95,
+        "Urgent": 90.98,
+        "Optimistic": 15.81,
+        "Educational": 8.27
+      }
+    },
+    {
+      "index": 246,
+      "title": "Everything a sports dietitian — and busy mom of 2 — eats to build muscle and fuel for workouts",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 72.89,
+        "Educational": 69.89,
+        "Controversial": 33.02,
+        "Optimistic": 14.94
+      }
+    },
+    {
+      "index": 247,
+      "title": "Baseball broke containment during the World Series",
+      "topic": "sports",
+      "raw_scores": {
+        "Urgent": 75.45,
+        "Controversial": 71.09,
+        "Educational": 34.0,
+        "Optimistic": 16.81
+      }
+    },
+    {
+      "index": 248,
+      "title": "The Sports-Betting Disaster",
+      "topic": "sports",
+      "raw_scores": {
+        "Controversial": 98.64,
+        "Urgent": 93.99,
+        "Educational": 0.09,
+        "Optimistic": 0.02
+      }
+    }
+  ],
+  "insight": "72% of articles never appear in Top 10, regardless of user settings"
+}

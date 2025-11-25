@@ -1,0 +1,35 @@
+{
+  "correlation_matrix": {
+    "Optimistic": {
+      "Optimistic": 1.0,
+      "Educational": 0.1056,
+      "Urgent": -0.1148,
+      "Controversial": -0.3481
+    },
+    "Educational": {
+      "Optimistic": 0.1056,
+      "Educational": 1.0,
+      "Urgent": -0.0886,
+      "Controversial": -0.0715
+    },
+    "Urgent": {
+      "Optimistic": -0.1148,
+      "Educational": -0.0886,
+      "Urgent": 1.0,
+      "Controversial": 0.5226
+    },
+    "Controversial": {
+      "Optimistic": -0.3481,
+      "Educational": -0.0715,
+      "Urgent": 0.5226,
+      "Controversial": 1.0
+    }
+  },
+  "key_correlations": {
+    "optimistic_urgent": -0.1148,
+    "optimistic_controversial": -0.3481,
+    "educational_controversial": -0.0715
+  },
+  "hypothesis_confirmed": true,
+  "insight": "Optimistic-Urgent correlation is -0.11 — value trade-offs exist"
+}

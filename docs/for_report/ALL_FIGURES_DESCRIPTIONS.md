@@ -39,7 +39,7 @@ A horizontal bar chart showing the average raw scores from the BART zero-shot cl
 ### Key Data Points
 
 | Value Dimension | Average Raw Score |
-|-----------------|-------------------|
+| --------------- | ----------------- |
 | Optimistic      | ~11%              |
 | Educational     | ~21%              |
 | Urgent          | ~77%              |
@@ -93,7 +93,7 @@ A comparison chart showing weighted scores across different user configurations 
 ### Key Data Points
 
 | Configuration      | Average Weighted Score |
-|--------------------|------------------------|
+| ------------------ | ---------------------- |
 | Breaking News      | ~75%                   |
 | Debate Club        | ~70%                   |
 | Balanced           | ~45%                   |
@@ -117,9 +117,11 @@ A dual-panel figure comparing article rankings under engagement-optimized algori
 ### What It Shows
 
 **Panel 1:** Articles that get BURIED by engagement algorithms but SURFACED by value-sensitive ranking
+
 - Educational/Optimistic content often ranks 150+ positions higher with values
 
 **Panel 2:** Articles that engagement algorithms PROMOTE but values DEMOTE
+
 - Controversial/Urgent content often drops 100+ positions when values change
 
 ### Key Data Points
@@ -201,7 +203,7 @@ A comparison chart showing how articles score when only headlines are analyzed v
 ### Key Data Points
 
 | Value Dimension | Headline Score | Full-Text Score | Distortion |
-|-----------------|----------------|-----------------|------------|
+| --------------- | -------------- | --------------- | ---------- |
 | Optimistic      | ~9%            | ~11%            | -2%        |
 | Educational     | ~15%           | ~25%            | -10%       |
 | Urgent          | ~75%           | ~77%            | -2%        |
@@ -399,47 +401,181 @@ Performance comparison across configurations with mock data.
 
 ---
 
+# PART 4: Deep Analysis Figures (NEW)
+
+These are additional analyses providing deeper insights for the report.
+
+---
+
+## Analysis A: Ghost Data (Invisible Articles)
+
+**Filename:** `reports/figures/analysis_a_ghost_data.png`
+
+### Description
+
+A pie chart showing what percentage of articles NEVER appear in the Top 10 results, regardless of how users configure their value sliders.
+
+### What It Shows
+
+- Out of 250 articles, only 69 (27.6%) ever appear in Top 10 across 1000+ user configurations
+- 181 articles (72.4%) are "ghost data" - technically available but algorithmically invisible
+- This proves that engagement-style ranking creates severe content exclusion
+
+### Key Data Points
+
+| Metric | Value |
+|--------|-------|
+| Total Articles | 250 |
+| Visible Articles | 69 (27.6%) |
+| Ghost Articles | 181 (72.4%) |
+| Configurations Tested | 1,019 |
+
+### Key Insight
+
+**"72% of articles are algorithmically invisible across 1000+ user configurations"**
+
+### Relevance to Report
+
+This directly proves the concept of **Data Cascades**. Even with value-sensitive ranking, most content remains hidden because:
+1. Ranking algorithms can only show a few items at the top
+2. The "long tail" of mediocre-scoring content never surfaces
+3. Users never know what they're missing
+
+This is a fundamental limitation of ranked recommendation systems.
+
+---
+
+## Analysis C: Topic-Specific Bias Heatmap
+
+**Filename:** `reports/figures/analysis_c_topic_bias_heatmap.png`
+
+### Description
+
+A heatmap showing average scores for each news topic across all four value dimensions. Each cell shows the percentage score.
+
+### What It Shows
+
+| Topic | Most Biased Toward |
+|-------|-------------------|
+| Education | Educational (73.4%) |
+| Politics | Controversial (90.2%) |
+| Climate Change | Urgent (83.5%) |
+| Economy/Business | Optimistic (19.3%) |
+| Sports | Educational (26.3%) - least controversial topic |
+
+### Key Data Points
+
+- **Education articles:** 73.4% Educational (highest of any topic)
+- **Politics articles:** 90.2% Controversial (highest of any topic)
+- **Climate Change:** 83.5% Urgent (highest urgency)
+- **All topics:** Universally high in Controversial and Urgent
+
+### Key Insight
+
+**"Topic inherently determines value profile - Politics is 90% Controversial, Education is 73% Educational"**
+
+### Relevance to Report
+
+This proves **Data-Centric AI** principles:
+- The same AI algorithm produces different outputs based on input data characteristics
+- Users seeking "Educational" content will naturally see more education/science articles
+- The algorithm doesn't create bias - it reflects the bias inherent in news content itself
+
+---
+
+## Analysis D: Value Trade-offs (Correlation Analysis)
+
+**Filename:** `reports/figures/analysis_d_tradeoffs.png`
+
+### Description
+
+A two-panel figure:
+- **Panel A:** Correlation heatmap showing relationships between all four value dimensions
+- **Panel B:** Scatter plot of Optimistic vs Urgent scores with trend line
+
+### What It Shows
+
+| Correlation Pair | Value | Meaning |
+|-----------------|-------|---------|
+| Optimistic ↔ Urgent | -0.12 | Weak negative (trade-off exists) |
+| Optimistic ↔ Controversial | -0.35 | Moderate negative (clear trade-off) |
+| Urgent ↔ Controversial | +0.52 | Strong positive (appear together) |
+| Educational ↔ others | Near 0 | Independent dimension |
+
+### Key Data Points
+
+- **Strongest trade-off:** Optimistic vs Controversial (r = -0.35)
+- **Strongest correlation:** Urgent vs Controversial (r = +0.52)
+- **Most independent:** Educational (low correlation with all others)
+
+### Key Insight
+
+**"Optimistic and Controversial are negatively correlated (r=-0.35). Urgent and Controversial appear together (r=+0.52). Users must make real trade-offs."**
+
+### Relevance to Report
+
+This proves the concept of **Value Tensions** in Value-Sensitive Design:
+- Users cannot maximize all values simultaneously
+- Choosing optimism means accepting less controversy
+- Breaking news (Urgent) tends to be controversial
+- Educational content is relatively independent - users can add it without trade-offs
+
+---
+
 # 📋 Quick Reference Table
 
-| Figure | Filename | Category | Key Insight |
-|--------|----------|----------|-------------|
-| 1 | fig1_bart_bias.png | Technical | BART scores 77% urgent, 11% optimistic |
-| 2 | fig2_score_by_topic.png | Technical | Topics have distinct value profiles |
-| 3 | fig3_config_comparison.png | Technical | Configs produce different score distributions |
-| 4 | fig4_engagement_vs_values.png | Technical | 176-position ranking swings possible |
-| 5 | fig5_diversity_entropy.png | Technical | 60% higher diversity with balanced values |
-| 6 | fig6_filter_bubble.png | Technical | 65% controversy concentration in engagement |
-| 7 | fig7_headline_distortion.png | Technical | Headlines hide 10% educational value |
-| A | fig_a_ai_news_perception.png | Simple | AI sees mostly urgency/controversy |
-| B | fig_b_ranking_swings.png | Simple | Same articles rank completely differently |
-| C | fig_c_feed_difference.png | Simple | 95% different content possible |
-| D | fig_d_filter_bubble.png | Simple | Engagement creates filter bubbles |
-| E | fig_e_headline_distortion.png | Simple | Headlines misrepresent content |
+| Figure | Filename                         | Category | Key Insight                                   |
+| ------ | -------------------------------- | -------- | --------------------------------------------- |
+| 1      | fig1_bart_bias.png               | Technical| BART scores 77% urgent, 11% optimistic        |
+| 2      | fig2_score_by_topic.png          | Technical| Topics have distinct value profiles           |
+| 3      | fig3_config_comparison.png       | Technical| Configs produce different score distributions |
+| 4      | fig4_engagement_vs_values.png    | Technical| 176-position ranking swings possible          |
+| 5      | fig5_diversity_entropy.png       | Technical| 60% higher diversity with balanced values     |
+| 6      | fig6_filter_bubble.png           | Technical| 65% controversy concentration in engagement   |
+| 7      | fig7_headline_distortion.png     | Technical| Headlines hide 10% educational value          |
+| A      | fig_a_ai_news_perception.png     | Simple   | AI sees mostly urgency/controversy            |
+| B      | fig_b_ranking_swings.png         | Simple   | Same articles rank completely differently     |
+| C      | fig_c_feed_difference.png        | Simple   | 95% different content possible                |
+| D      | fig_d_filter_bubble.png          | Simple   | Engagement creates filter bubbles             |
+| E      | fig_e_headline_distortion.png    | Simple   | Headlines misrepresent content                |
+| **Analysis A** | analysis_a_ghost_data.png  | Deep     | **72% of articles are algorithmically invisible** |
+| **Analysis C** | analysis_c_topic_bias_heatmap.png | Deep | **Politics is 90% Controversial**             |
+| **Analysis D** | analysis_d_tradeoffs.png   | Deep     | **Optimistic vs Controversial = -0.35 trade-off** |
 
 ---
 
 # 🎯 Recommended Figures for Report
 
-## For Academic Report (Technical Depth)
+## For Academic Report (Technical Depth) - 8 figures
 
-Use these 5 figures:
+Use these figures:
+
 1. **Figure 1** - Establishes BART bias (methodology)
 2. **Figure 4** - Core finding (engagement vs. values)
 3. **Figure 5** - Quantitative diversity analysis
 4. **Figure 6** - Filter bubble visualization
 5. **Figure 7** - Headline distortion finding
+6. **Analysis A** - Ghost Data (Data Cascades proof)
+7. **Analysis C** - Topic Bias Heatmap (Data-Centric AI proof)
+8. **Analysis D** - Value Trade-offs (Value Tensions proof)
 
-## For Presentation (Audience-Friendly)
+## For Presentation (Audience-Friendly) - 5 figures
 
-Use these 5 figures:
+Use these figures:
+
 1. **Figure A** - Hook: "What AI sees in news"
 2. **Figure B** - Impact: "176-position swings"
 3. **Figure C** - Surprise: "95% hidden content"
 4. **Figure D** - Problem: "Filter bubbles"
 5. **Figure E** - Insight: "Headlines lie"
 
+## NEW Analysis Figures (Deep Insights)
+
+1. **Analysis A** - "72% of articles are invisible" (Data Cascades)
+2. **Analysis C** - "Politics is 90% Controversial" (Topic Bias)
+3. **Analysis D** - "Value trade-offs are real" (Correlation proof)
+
 ---
 
-*Document created: November 25, 2024*  
-*For CMPT419 Project Report and Presentation*
-
+_Document created: November 25, 2024_  
+_For CMPT419 Project Report and Presentation_

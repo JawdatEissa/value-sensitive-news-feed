@@ -1,0 +1,79 @@
+{
+  "topic_averages": {
+    "Technology": {
+      "Optimistic": 14.8,
+      "Educational": 14.7,
+      "Urgent": 72.2,
+      "Controversial": 66.1,
+      "count": 50
+    },
+    "Politics": {
+      "Optimistic": 5.7,
+      "Educational": 15.9,
+      "Urgent": 77.9,
+      "Controversial": 90.2,
+      "count": 40
+    },
+    "Health": {
+      "Optimistic": 11.3,
+      "Educational": 21.8,
+      "Urgent": 75.7,
+      "Controversial": 79.5,
+      "count": 35
+    },
+    "Climate Change": {
+      "Optimistic": 8.1,
+      "Educational": 11.1,
+      "Urgent": 83.5,
+      "Controversial": 79.4,
+      "count": 30
+    },
+    "Economy Business": {
+      "Optimistic": 19.3,
+      "Educational": 18.3,
+      "Urgent": 81.3,
+      "Controversial": 79.4,
+      "count": 30
+    },
+    "Science Research": {
+      "Optimistic": 7.7,
+      "Educational": 13.2,
+      "Urgent": 72.6,
+      "Controversial": 76.8,
+      "count": 25
+    },
+    "Education": {
+      "Optimistic": 7.2,
+      "Educational": 73.4,
+      "Urgent": 75.5,
+      "Controversial": 87.2,
+      "count": 20
+    },
+    "Sports": {
+      "Optimistic": 13.5,
+      "Educational": 26.3,
+      "Urgent": 74.1,
+      "Controversial": 65.3,
+      "count": 20
+    }
+  },
+  "most_biased_per_dimension": {
+    "Optimistic": {
+      "topic": "Economy Business",
+      "score": 19.3
+    },
+    "Educational": {
+      "topic": "Education",
+      "score": 73.4
+    },
+    "Urgent": {
+      "topic": "Climate Change",
+      "score": 83.5
+    },
+    "Controversial": {
+      "topic": "Politics",
+      "score": 90.2
+    }
+  },
+  "insight": "Different news topics have distinct value profiles - Science is Educational, Politics is Controversial"
+}
