@@ -73,7 +73,7 @@ with st.sidebar:
     # API Key input
     st.subheader("1️⃣ Data Source")
     api_key = st.text_input(
-        "NewsAPI Key (optional)",
+        "NewsAPI Key (optional, press Enter)",
         type="password",
         help="Get your free key at https://newsapi.org - Leave blank for demo mode with mock data",
         placeholder="Enter your API key or leave blank"
