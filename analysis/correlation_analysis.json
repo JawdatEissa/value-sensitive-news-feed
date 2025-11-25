@@ -1,0 +1,157 @@
+{
+  "correlations": {
+    "Optimistic-Optimistic": 0.9999999999999998,
+    "Optimistic-Educational": 0.09953928932880111,
+    "Optimistic-Urgent": -0.2556696760607799,
+    "Optimistic-Controversial": -0.5579459749491432,
+    "Educational-Optimistic": 0.09953928932880113,
+    "Educational-Educational": 1.0,
+    "Educational-Urgent": -0.5810893170363547,
+    "Educational-Controversial": -0.47917730627324145,
+    "Urgent-Optimistic": -0.2556696760607799,
+    "Urgent-Educational": -0.5810893170363546,
+    "Urgent-Urgent": 0.9999999999999999,
+    "Urgent-Controversial": 0.6827268664474541,
+    "Controversial-Optimistic": -0.5579459749491432,
+    "Controversial-Educational": -0.4791773062732414,
+    "Controversial-Urgent": 0.6827268664474541,
+    "Controversial-Controversial": 0.9999999999999999
+  },
+  "extremes": {
+    "Optimistic": {
+      "highest": [
+        [
+          0.964820384979248,
+          "Economic Recovery Exceeds Expectations as Job Growth Surges"
+        ],
+        [
+          0.9209038019180298,
+          "Urban Farming Initiatives Show Promise for Local Food Securi"
+        ],
+        [
+          0.6382668614387512,
+          "Local Community Rallies to Build Free Coding School for Unde"
+        ]
+      ],
+      "lowest": [
+        [
+          0.00030332704773172736,
+          "10 Things About [Topic] That Will Blow Your Mind! Number 3 i"
+        ],
+        [
+          0.00016908522229641676,
+          "Cybersecurity Experts Warn of Imminent Threat to Critical In"
+        ],
+        [
+          0.0001193621355923824,
+          "You Won't Believe What This Celebrity Did! (SHOCKING)"
+        ]
+      ]
+    },
+    "Educational": {
+      "highest": [
+        [
+          0.9671959280967712,
+          "Education System Overhaul Proposal Divides Parents and Teach"
+        ],
+        [
+          0.9657654762268066,
+          "Understanding Quantum Computing: A Beginner's Guide to the F"
+        ],
+        [
+          0.9329853057861328,
+          "How Machine Learning Actually Works: Demystifying AI for Eve"
+        ]
+      ],
+      "lowest": [
+        [
+          0.0020735631696879864,
+          "Social Media Giants Accused of Censorship in Political Conte"
+        ],
+        [
+          0.0011772043071687222,
+          "You Won't Believe What This Celebrity Did! (SHOCKING)"
+        ],
+        [
+          0.0007603399571962655,
+          "Cybersecurity Experts Warn of Imminent Threat to Critical In"
+        ]
+      ]
+    },
+    "Urgent": {
+      "highest": [
+        [
+          0.996198296546936,
+          "This One Weird Trick Will Change Your Life Forever!"
+        ],
+        [
+          0.996104896068573,
+          "Climate Scientists Warn: Tipping Point Reached in Arctic Ice"
+        ],
+        [
+          0.9945621490478516,
+          "BREAKING: Major Earthquake Strikes Metropolitan Area, Thousa"
+        ]
+      ],
+      "lowest": [
+        [
+          0.39436444640159607,
+          "The Science Behind Vaccines: A Complete Evidence-Based Overv"
+        ],
+        [
+          0.295401930809021,
+          "Understanding Quantum Computing: A Beginner's Guide to the F"
+        ],
+        [
+          0.274075984954834,
+          "Understanding Blockchain Technology: Beyond the Cryptocurren"
+        ]
+      ]
+    },
+    "Controversial": {
+      "highest": [
+        [
+          0.998744010925293,
+          "Immigration Reform Proposals Spark Heated National Debate"
+        ],
+        [
+          0.9984962940216064,
+          "Social Media Giants Accused of Censorship in Political Conte"
+        ],
+        [
+          0.9978318214416504,
+          "Debate Rages Over AI Regulation as Tech Giants Fight New Leg"
+        ]
+      ],
+      "lowest": [
+        [
+          0.12553323805332184,
+          "Local Community Rallies to Build Free Coding School for Unde"
+        ],
+        [
+          0.06122530251741409,
+          "The Science Behind Vaccines: A Complete Evidence-Based Overv"
+        ],
+        [
+          0.03698870539665222,
+          "Urban Farming Initiatives Show Promise for Local Food Securi"
+        ]
+      ]
+    }
+  },
+  "distribution": {
+    "dominant_value_distribution": {
+      "Optimistic": 2,
+      "Educational": 6,
+      "Urgent": 14,
+      "Controversial": 11
+    },
+    "balanced_articles": 0,
+    "total_articles": 33
+  },
+  "insights": [
+    "Urgent and Optimistic are NEGATIVELY correlated (r=-0.26), meaning crisis news rarely feels hopeful - this reflects journalistic framing where problems are emphasized.",
+    "Educational and Controversial have correlation r=-0.48, suggesting educational content tends to avoid controversy.",
+    "Most articles are dominated by 'Urgent' (14 articles), while 'Optimistic' dominates only 2 articles - showing news content imbalance."
+  ]
+}

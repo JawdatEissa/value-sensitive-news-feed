@@ -9,7 +9,9 @@
 ## 🔍 Investigation Summary
 
 ### The Reported Issue
+
 User tested "Lifelong Learner" configuration:
+
 - Optimistic: 60%
 - Educational: 100%
 - Urgent: 20%
@@ -25,20 +27,22 @@ User tested "Lifelong Learner" configuration:
 
 ### BART Model Raw Scores (Before Any Processing)
 
-| Value Dimension | Min Score | Max Score | **Average** |
-|-----------------|-----------|-----------|-------------|
+| Value Dimension | Min Score | Max Score | **Average**  |
+| --------------- | --------- | --------- | ------------ |
 | Optimistic      | 0.0%      | 96.5%     | **14.4%** ⚠️ |
-| Educational     | 0.1%      | 96.7%     | **26.0%** |
+| Educational     | 0.1%      | 96.7%     | **26.0%**    |
 | Urgent          | 27.4%     | 99.6%     | **81.5%** ⭐ |
-| Controversial   | 3.7%      | 99.9%     | **63.8%** |
+| Controversial   | 3.7%      | 99.9%     | **63.8%**    |
 
 ### Key Finding: **BART Model Bias**
 
 The BART model naturally scores most news articles as:
+
 - **HIGH on Urgent/Controversial** (crisis, breaking news, debates)
 - **LOW on Optimistic/Educational** (solutions, explainers)
 
 **This is NOT a bug** - it reflects real news content:
+
 - News is inherently focused on problems, crises, and controversies
 - Solution-focused, educational content is genuinely less common
 - The model correctly identifies this difference
@@ -50,11 +54,13 @@ The BART model naturally scores most news articles as:
 ### The Math
 
 The weighted average formula:
+
 ```
 score = SUM(model_score × weight) / SUM(weight) × 100
 ```
 
 For "Lifelong Learner" (Opt:60, Edu:100, Urg:20, Con:30):
+
 - **Heavily weights** Optimistic (60) and Educational (100)
 - These dimensions have **LOW average scores** (14%, 26%)
 - The weighted average is pulled down by these low scores
@@ -62,6 +68,7 @@ For "Lifelong Learner" (Opt:60, Edu:100, Urg:20, Con:30):
 ### Example Calculation
 
 For an article with typical scores:
+
 - Optimistic: 10% (most articles score low)
 - Educational: 30% (average)
 - Urgent: 85% (most articles score high)
@@ -80,15 +87,15 @@ Weighted Score = (0.10×0.60 + 0.30×1.00 + 0.85×0.20 + 0.60×0.30) / (0.60+1.0
 
 ## 📊 All Configuration Test Results
 
-| Configuration | Average | Min | Max | Spread |
-|---------------|---------|-----|-----|--------|
-| Morning Motivation | 27.6% | 13.0% | 70.0% | 57.0% |
-| News Junkie | 58.9% | 27.9% | 84.3% | 56.4% |
-| **Lifelong Learner** | **33.3%** | 15.9% | 69.1% | 53.2% |
-| Balanced (All 50) | 46.4% | 28.2% | 72.2% | 44.0% |
-| Optimistic Only | 14.4% | 0.0% | 96.5% | 96.5% |
-| Educational Only | 26.0% | 0.1% | 96.7% | 96.6% |
-| Urgent Only | 81.5% | 27.4% | 99.6% | 72.2% |
+| Configuration        | Average   | Min   | Max   | Spread |
+| -------------------- | --------- | ----- | ----- | ------ |
+| Morning Motivation   | 27.6%     | 13.0% | 70.0% | 57.0%  |
+| News Junkie          | 58.9%     | 27.9% | 84.3% | 56.4%  |
+| **Lifelong Learner** | **33.3%** | 15.9% | 69.1% | 53.2%  |
+| Balanced (All 50)    | 46.4%     | 28.2% | 72.2% | 44.0%  |
+| Optimistic Only      | 14.4%     | 0.0%  | 96.5% | 96.5%  |
+| Educational Only     | 26.0%     | 0.1%  | 96.7% | 96.6%  |
+| Urgent Only          | 81.5%     | 27.4% | 99.6% | 72.2%  |
 
 ### Interpretation
 
@@ -123,19 +130,25 @@ Weighted Score = (0.10×0.60 + 0.30×1.00 + 0.85×0.20 + 0.60×0.30) / (0.60+1.0
 ## 🔧 Improvements Made
 
 ### 1. Score Normalization
+
 Added per-dimension normalization to ensure all dimensions have 0-100 range:
+
 ```python
 ValueScorer.normalize_scores(articles, value_labels)
 ```
 
 ### 2. Better Metrics Display
+
 Changed from confusing metrics to:
+
 - **"Top Match"**: Shows best-scoring article (most relevant)
 - **"Score Spread"**: Shows discrimination range (higher = better differentiation)
 - **"Avg Relevance"**: With explanation that lower is normal
 
 ### 3. Contextual Labels
+
 Added context to each article:
+
 - 🥇 **TOP MATCH** (rank #1)
 - 🥈 **Top 3** (ranks #2-3)
 - ⬆️ **Above Avg** (score > avg + 25% of spread)
@@ -143,7 +156,9 @@ Added context to each article:
 - ➖ **Average** (middle range)
 
 ### 4. Score Interpretation Caption
+
 Added explanatory text:
+
 > "Scores show relative relevance, not article quality. A 53-point spread means the algorithm is effectively distinguishing articles based on your preferences."
 
 ---
@@ -153,6 +168,7 @@ Added explanatory text:
 Even though averages are "low", the **RANKINGS are correct**:
 
 ### Lifelong Learner Top 5:
+
 1. [69%] **Education System Overhaul** - High Educational score
 2. [68%] **Community Coding School** - High Educational + Optimistic
 3. [59%] **Ocean Cleanup Invention** - Balanced high scores
@@ -160,6 +176,7 @@ Even though averages are "low", the **RANKINGS are correct**:
 5. [56%] **How ML Works** - High Educational
 
 ### Lifelong Learner Bottom 3:
+
 - [19%] Solar Breakthrough (low Educational despite being optimistic)
 - [18%] Cybersecurity Threat (high Urgent, low Educational/Optimistic)
 - [16%] Medical Breakthrough (surprisingly low - model bias)
@@ -187,6 +204,7 @@ Even though averages are "low", the **RANKINGS are correct**:
 3. **`scoring_analysis_results.json`**: Raw data from analysis
 
 Run them anytime:
+
 ```bash
 python test_scoring_analysis.py
 python test_normalization_fix.py
@@ -197,11 +215,13 @@ python test_normalization_fix.py
 ## 🎯 Recommendations
 
 ### For Users:
+
 1. **Focus on rankings**, not absolute scores
 2. **Compare top vs bottom** articles to see differentiation
 3. **Lower average scores are expected** for Optimistic/Educational configs
 
 ### For Future Development:
+
 1. Consider **custom labels** users can define
 2. Add **percentile rankings** ("Top 10% match for your preferences")
 3. Train **custom classifier** on balanced dataset
@@ -211,17 +231,16 @@ python test_normalization_fix.py
 
 ## ✅ Summary
 
-| Question | Answer |
-|----------|--------|
-| Is the algorithm broken? | **NO** |
-| Is 31% average a bug? | **NO** - mathematically correct |
-| Do rankings work? | **YES** - correct ordering |
-| Should we change the formula? | **NO** - but improved display |
+| Question                       | Answer                                    |
+| ------------------------------ | ----------------------------------------- |
+| Is the algorithm broken?       | **NO**                                    |
+| Is 31% average a bug?          | **NO** - mathematically correct           |
+| Do rankings work?              | **YES** - correct ordering                |
+| Should we change the formula?  | **NO** - but improved display             |
 | Is this useful for the report? | **YES** - shows data-centric AI in action |
 
-**The "low scores" are a FEATURE, not a bug.** They reflect real differences in how the model perceives value dimensions, which itself demonstrates the course concepts about training data influence.
+**The "low scores" are a FEATURE.** They reflect real differences in how the model perceives value dimensions, which itself demonstrates the course concepts about training data influence.
 
 ---
 
-*Analysis completed: November 24, 2024*
-
+_Analysis completed: November 24, 2024_

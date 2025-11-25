@@ -1,0 +1,87 @@
+{
+  "persona_distribution": {
+    "Crisis Reporter": 20,
+    "Solutions Journalist": 1,
+    "Breaking News": 2,
+    "Explainer": 4,
+    "Debate Starter": 2,
+    "Deep Dive": 1,
+    "Hot Take": 2,
+    "Feel Good Story": 1
+  },
+  "persona_examples": {
+    "Crisis Reporter": [
+      "Breakthrough in Solar Technology Could Power Citie",
+      "Medical Breakthrough: New Treatment Cures 90% of P",
+      "Tech Companies Pledge Billions to Digital Literacy"
+    ],
+    "Solutions Journalist": [
+      "Student Invents Device to Clean Ocean Plastic Usin"
+    ],
+    "Breaking News": [
+      "Economic Recovery Exceeds Expectations as Job Grow",
+      "Electric Vehicle Adoption Grows Steadily Despite I"
+    ],
+    "Explainer": [
+      "Local Community Rallies to Build Free Coding Schoo",
+      "Understanding Quantum Computing: A Beginner's Guid",
+      "How Machine Learning Actually Works: Demystifying "
+    ],
+    "Debate Starter": [
+      "Global Collaboration Leads to Historic Environment",
+      "New Study Explains Why Misinformation Spreads Fast"
+    ],
+    "Deep Dive": [
+      "The Science Behind Vaccines: A Complete Evidence-B"
+    ],
+    "Hot Take": [
+      "Remote Work Study Shows Mixed Results for Producti",
+      "Artificial Intelligence in Healthcare: Opportuniti"
+    ],
+    "Feel Good Story": [
+      "Urban Farming Initiatives Show Promise for Local F"
+    ]
+  },
+  "outliers": [
+    {
+      "title": "Student Invents Device to Clean Ocean Plastic Usin",
+      "unusual_aspects": [
+        "Optimistic: HIGH (z=1.9)"
+      ]
+    },
+    {
+      "title": "Economic Recovery Exceeds Expectations as Job Grow",
+      "unusual_aspects": [
+        "Optimistic: HIGH (z=3.2)"
+      ]
+    },
+    {
+      "title": "Local Community Rallies to Build Free Coding Schoo",
+      "unusual_aspects": [
+        "Educational: HIGH (z=1.8)",
+        "Optimistic: HIGH (z=1.9)",
+        "Controversial: LOW (z=-1.5)"
+      ]
+    },
+    {
+      "title": "Understanding Quantum Computing: A Beginner's Guid",
+      "unusual_aspects": [
+        "Educational: HIGH (z=2.1)",
+        "Urgent: LOW (z=-2.5)"
+      ]
+    },
+    {
+      "title": "How Machine Learning Actually Works: Demystifying ",
+      "unusual_aspects": [
+        "Educational: HIGH (z=2.0)",
+        "Urgent: LOW (z=-1.5)"
+      ]
+    }
+  ],
+  "insights": [
+    "Articles cluster into 8 distinct 'personas' based on value profiles. The most common is 'Crisis Reporter' (20 articles), while 'Solutions Journalist' is rarest (1 articles).",
+    "The persona classification reveals a fundamental tension in news: 'Crisis Reporter' articles (high Urgency, low Optimism) dominate, while 'Solutions Journalist' articles are rare - reflecting Hammoudeh & Lowd's insight that training data shapes what the model considers 'newsworthy'.",
+    "Similar articles cluster together regardless of topic - an educational piece about climate change may be more similar (in value profile) to an educational piece about technology than to a crisis piece about climate change. This suggests value dimensions capture something DIFFERENT from topical categories.",
+    "Outlier analysis reveals that articles breaking the 'typical news' mold (e.g., highly optimistic content, non-controversial explainers) are statistically rare - supporting the project's premise that engagement-driven algorithms would deprioritize this content."
+  ]
+}

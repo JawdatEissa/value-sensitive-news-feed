@@ -1,0 +1,200 @@
+{
+  "volatility_analysis": [
+    {
+      "title": "Urban Farming Initiatives Show Promise for Local Food S",
+      "mean_rank": 19.5,
+      "min_rank": 4,
+      "max_rank": 32,
+      "rank_spread": 28,
+      "volatility": 12.062338081814818
+    },
+    {
+      "title": "Understanding Quantum Computing: A Beginner's Guide to ",
+      "mean_rank": 19.125,
+      "min_rank": 6,
+      "max_rank": 33,
+      "rank_spread": 27,
+      "volatility": 11.95237947021429
+    },
+    {
+      "title": "Local Community Rallies to Build Free Coding School for",
+      "mean_rank": 11.0,
+      "min_rank": 1,
+      "max_rank": 27,
+      "rank_spread": 26,
+      "volatility": 11.180339887498949
+    },
+    {
+      "title": "Understanding Blockchain Technology: Beyond the Cryptoc",
+      "mean_rank": 19.25,
+      "min_rank": 7,
+      "max_rank": 31,
+      "rank_spread": 24,
+      "volatility": 11.042531412678889
+    },
+    {
+      "title": "How Machine Learning Actually Works: Demystifying AI fo",
+      "mean_rank": 16.875,
+      "min_rank": 5,
+      "max_rank": 29,
+      "rank_spread": 24,
+      "volatility": 11.00497046792948
+    },
+    {
+      "title": "The Science Behind Vaccines: A Complete Evidence-Based ",
+      "mean_rank": 22.125,
+      "min_rank": 10,
+      "max_rank": 33,
+      "rank_spread": 23,
+      "volatility": 10.728903718460707
+    },
+    {
+      "title": "Immigration Reform Proposals Spark Heated National Deba",
+      "mean_rank": 14.875,
+      "min_rank": 4,
+      "max_rank": 25,
+      "rank_spread": 21,
+      "volatility": 8.78119439484174
+    },
+    {
+      "title": "This One Weird Trick Will Change Your Life Forever!",
+      "mean_rank": 12.375,
+      "min_rank": 3,
+      "max_rank": 23,
+      "rank_spread": 20,
+      "volatility": 8.71690168580557
+    },
+    {
+      "title": "Climate Change Explained: What the IPCC Report Really M",
+      "mean_rank": 11.625,
+      "min_rank": 3,
+      "max_rank": 24,
+      "rank_spread": 21,
+      "volatility": 8.410373059502177
+    },
+    {
+      "title": "You Won't Believe What This Celebrity Did! (SHOCKING)",
+      "mean_rank": 18.125,
+      "min_rank": 7,
+      "max_rank": 28,
+      "rank_spread": 21,
+      "volatility": 8.115378919064716
+    }
+  ],
+  "stable_articles": [
+    {
+      "title": "Education System Overhaul Proposal Divides Parents and ",
+      "mean_rank": 2.0,
+      "min_rank": 1,
+      "max_rank": 5,
+      "rank_spread": 4,
+      "volatility": 1.7320508075688772
+    },
+    {
+      "title": "New Study on Social Media Impact Reveals Complex Effect",
+      "mean_rank": 14.875,
+      "min_rank": 11,
+      "max_rank": 18,
+      "rank_spread": 7,
+      "volatility": 2.315032397181517
+    },
+    {
+      "title": "New Study Explains Why Misinformation Spreads Faster Th",
+      "mean_rank": 25.25,
+      "min_rank": 20,
+      "max_rank": 30,
+      "rank_spread": 10,
+      "volatility": 3.072051431861127
+    },
+    {
+      "title": "Global Collaboration Leads to Historic Environmental Pr",
+      "mean_rank": 14.875,
+      "min_rank": 8,
+      "max_rank": 20,
+      "rank_spread": 12,
+      "volatility": 3.9191038516477206
+    },
+    {
+      "title": "Tech Companies Pledge Billions to Digital Literacy Prog",
+      "mean_rank": 16.75,
+      "min_rank": 12,
+      "max_rank": 22,
+      "rank_spread": 10,
+      "volatility": 4.054318685056714
+    }
+  ],
+  "config_comparison": {
+    "configs": [
+      "Morning Motivation",
+      "News Junkie"
+    ],
+    "biggest_changes": [
+      {
+        "title": "Urban Farming Initiatives Show Promise for Local F",
+        "rank_before": 4,
+        "rank_after": 32,
+        "change": -28
+      },
+      {
+        "title": "Local Community Rallies to Build Free Coding Schoo",
+        "rank_before": 1,
+        "rank_after": 24,
+        "change": -23
+      },
+      {
+        "title": "Understanding Quantum Computing: A Beginner's Guid",
+        "rank_before": 8,
+        "rank_after": 31,
+        "change": -23
+      },
+      {
+        "title": "How Machine Learning Actually Works: Demystifying ",
+        "rank_before": 7,
+        "rank_after": 29,
+        "change": -22
+      },
+      {
+        "title": "The Science Behind Vaccines: A Complete Evidence-B",
+        "rank_before": 11,
+        "rank_after": 33,
+        "change": -22
+      },
+      {
+        "title": "Understanding Blockchain Technology: Beyond the Cr",
+        "rank_before": 9,
+        "rank_after": 30,
+        "change": -21
+      },
+      {
+        "title": "Immigration Reform Proposals Spark Heated National",
+        "rank_before": 25,
+        "rank_after": 4,
+        "change": 21
+      },
+      {
+        "title": "This One Weird Trick Will Change Your Life Forever",
+        "rank_before": 23,
+        "rank_after": 3,
+        "change": 20
+      },
+      {
+        "title": "Economic Recovery Exceeds Expectations as Job Grow",
+        "rank_before": 2,
+        "rank_after": 20,
+        "change": -18
+      },
+      {
+        "title": "Political Division Deepens as Both Parties Refuse ",
+        "rank_before": 26,
+        "rank_after": 8,
+        "change": 18
+      }
+    ]
+  },
+  "insights": [
+    "The most volatile article 'Urban Farming Initiatives Show Promise f...' swings from rank #4 to #32 depending on user preferences - a 28-position swing!",
+    "The most stable article 'Education System Overhaul Proposal Divid...' stays within a 4-position range regardless of weights, suggesting it scores consistently across all value dimensions.",
+    "When switching from 'Morning Motivation' (Optimistic) to 'News Junkie' (Urgent) config, articles shift up to 28 positions - demonstrating how radically the same dataset can be reordered based on user values.",
+    "This sensitivity analysis shows the algorithm is WORKING AS INTENDED: it dramatically reorders content based on stated preferences, giving users real control over their information diet."
+  ]
+}
