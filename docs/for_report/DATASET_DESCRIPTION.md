@@ -43,12 +43,12 @@ Each article contains:
 
 Each article was scored using the **facebook/bart-large-mnli** zero-shot classification model. The model analyzed the combined title + description text and assigned probability scores (0-100%) for how well the article matches each of four value dimensions:
 
-| Value Dimension   | What It Measures                                 |
-| ----------------- | ------------------------------------------------ |
-| **Optimistic**    | Positive, hopeful, solution-focused content      |
-| **Educational**   | Informative, teaches something, explains concepts|
-| **Urgent**        | Time-sensitive, breaking news, crisis-related    |
-| **Controversial** | Debate-provoking, polarizing, conflict-focused   |
+| Value Dimension   | What It Measures                                  |
+| ----------------- | ------------------------------------------------- |
+| **Optimistic**    | Positive, hopeful, solution-focused content       |
+| **Educational**   | Informative, teaches something, explains concepts |
+| **Urgent**        | Time-sensitive, breaking news, crisis-related     |
+| **Controversial** | Debate-provoking, polarizing, conflict-focused    |
 
 ---
 
@@ -82,9 +82,9 @@ Raw BART scores were also normalized per-dimension using min-max scaling to crea
 
 ## Data Files
 
-| File | Description |
-| ---- | ----------- |
-| `analysis/real_articles_dataset.json` | Raw articles before scoring |
+| File                                    | Description                                     |
+| --------------------------------------- | ----------------------------------------------- |
+| `analysis/real_articles_dataset.json`   | Raw articles before scoring                     |
 | `analysis/scored_articles_dataset.json` | Articles with BART scores and normalized scores |
 
 ---
@@ -97,4 +97,3 @@ Raw BART scores were also normalized per-dimension using min-max scaling to crea
 
 _Document created: November 25, 2024_  
 _For CMPT419 Project Report_
-
