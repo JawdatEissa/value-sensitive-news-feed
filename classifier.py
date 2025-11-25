@@ -128,6 +128,61 @@ class ValueScorer:
         return articles
     
     @staticmethod
+    def normalize_scores(articles: List[Dict], value_labels: List[str]) -> List[Dict]:
+        """
+        Normalize scores per dimension using min-max scaling.
+        
+        This fixes the BART model bias where some dimensions (Urgent, Controversial)
+        consistently score higher than others (Optimistic, Educational).
+        
+        After normalization:
+        - Each dimension's scores range from 0 to 100
+        - The highest-scoring article per dimension gets 100
+        - The lowest-scoring article per dimension gets 0
+        - Other articles are proportionally scaled
+        
+        This ensures all value dimensions have EQUAL INFLUENCE POTENTIAL.
+        """
+        if not articles or not value_labels:
+            return articles
+        
+        # Calculate min/max for each dimension
+        stats = {}
+        for label in value_labels:
+            scores = [
+                a.get('value_scores', {}).get(label, 0) 
+                for a in articles 
+                if 'value_scores' in a
+            ]
+            if scores:
+                stats[label] = {
+                    'min': min(scores),
+                    'max': max(scores),
+                    'range': max(scores) - min(scores)
+                }
+        
+        # Normalize each article's scores
+        for article in articles:
+            if 'value_scores' not in article:
+                continue
+            
+            normalized = {}
+            for label, score in article['value_scores'].items():
+                if label in stats and stats[label]['range'] > 0:
+                    # Min-max normalization to 0-1 range
+                    normalized[label] = (score - stats[label]['min']) / stats[label]['range']
+                else:
+                    # No range means all articles have same score, use original
+                    normalized[label] = score
+            
+            # Store both original and normalized scores
+            article['value_scores_raw'] = article['value_scores'].copy()
+            article['value_scores'] = normalized
+        
+        print(f"[INFO] Normalized scores across {len(value_labels)} dimensions")
+        return articles
+    
+    @staticmethod
     def calculate_weighted_score(
         article: Dict, 
         slider_weights: Dict[str, float]

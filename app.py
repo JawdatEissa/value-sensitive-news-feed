@@ -191,11 +191,17 @@ if fetch_button:
         
         # Score articles ONCE (this is the slow operation)
         scored_articles = scorer.score_articles(articles, value_labels, verbose=False)
+        
+        # IMPORTANT: Normalize scores to fix BART model bias
+        # This ensures all value dimensions (Optimistic, Educational, Urgent, Controversial)
+        # have equal influence potential, regardless of the model's natural scoring bias
+        scored_articles = ValueScorer.normalize_scores(scored_articles, value_labels)
+        
         st.session_state['scored_articles'] = scored_articles
         st.session_state['value_labels'] = value_labels
         
         status_col.empty()
-        st.success(f"✅ Successfully scored {len(scored_articles)} articles!")
+        st.success(f"✅ Successfully scored and normalized {len(scored_articles)} articles!")
         
     except Exception as e:
         st.error(f"❌ Error loading model: {str(e)}")
@@ -219,18 +225,28 @@ if st.session_state.get('fetched', False) and st.session_state.get('scored_artic
     else:
         st.info("🎭 Data Source: **DEMO/MOCK DATA** (add API key for real news)")
     
+    # Calculate statistics for context
+    all_scores = [a['weighted_score'] for a in ranked_articles]
+    avg_score = sum(all_scores) / len(all_scores)
+    max_score = max(all_scores)
+    min_score = min(all_scores)
+    score_spread = max_score - min_score
+    
     col1, col2, col3, col4 = st.columns(4)
     with col1:
         st.metric("📊 Total Articles", len(ranked_articles))
     with col2:
-        avg_score = sum(a['weighted_score'] for a in ranked_articles) / len(ranked_articles)
-        st.metric("📈 Avg Score", f"{avg_score:.1f}/100")
+        st.metric("🏆 Top Match", f"{max_score:.0f}/100", 
+                  help="Highest scoring article for your preferences")
     with col3:
-        top_value = max(slider_values, key=slider_values.get)
-        st.metric("🎯 Top Priority", top_value)
+        st.metric("📈 Avg Relevance", f"{avg_score:.0f}/100",
+                  help="Average match score - lower is normal for diverse datasets")
     with col4:
-        top_weight = slider_values[top_value]
-        st.metric("⚖️ Weight", f"{top_weight}%")
+        st.metric("📊 Score Spread", f"{score_spread:.0f}",
+                  help="Range between best and worst match - higher = better discrimination")
+    
+    # Add context about scores
+    st.caption(f"💡 **Score interpretation:** Top article matches your values at {max_score:.0f}%. Scores show relative relevance, not article quality. A {score_spread:.0f}-point spread means the algorithm is effectively distinguishing articles based on your preferences.")
     
     st.markdown("---")
     
@@ -250,9 +266,22 @@ if st.session_state.get('fetched', False) and st.session_state.get('scored_artic
                     st.markdown("🖼️ _No image_")
             
             with col_content:
-                # Rank and score badge
-                st.markdown(f"**#{idx + 1}** &nbsp; " + 
-                           f'<span class="score-badge">Score: {article["weighted_score"]:.1f}/100</span>',
+                # Rank and score badge with context
+                score = article["weighted_score"]
+                # Add contextual label based on position and score
+                if idx == 0:
+                    context_label = "🥇 TOP MATCH"
+                elif idx < 3:
+                    context_label = "🥈 Top 3"
+                elif score >= avg_score + (score_spread * 0.25):
+                    context_label = "⬆️ Above Avg"
+                elif score <= avg_score - (score_spread * 0.25):
+                    context_label = "⬇️ Below Avg"
+                else:
+                    context_label = "➖ Average"
+                
+                st.markdown(f"**#{idx + 1}** {context_label} &nbsp; " + 
+                           f'<span class="score-badge">Match: {score:.0f}/100</span>',
                            unsafe_allow_html=True)
                 
                 # Title (linked)

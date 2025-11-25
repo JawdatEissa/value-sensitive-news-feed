@@ -1,0 +1,125 @@
+{
+  "raw_score_stats": {
+    "Optimistic": {
+      "min": 0.0001193621355923824,
+      "max": 0.964820384979248,
+      "avg": 0.14380045442918676
+    },
+    "Educational": {
+      "min": 0.0007603399571962655,
+      "max": 0.9671959280967712,
+      "avg": 0.25950510549591854
+    },
+    "Urgent": {
+      "min": 0.274075984954834,
+      "max": 0.996198296546936,
+      "avg": 0.8148542471004255
+    },
+    "Controversial": {
+      "min": 0.03698870539665222,
+      "max": 0.998744010925293,
+      "avg": 0.6384901338905999
+    }
+  },
+  "config_results": [
+    {
+      "config": "Morning Motivation",
+      "weights": {
+        "Optimistic": 100,
+        "Educational": 70,
+        "Urgent": 20,
+        "Controversial": 10
+      },
+      "avg": 27.613939393939393,
+      "min": 12.96,
+      "max": 69.97,
+      "spread": 57.01,
+      "top_article": "Local Community Rallies to Build Free Coding Schoo"
+    },
+    {
+      "config": "News Junkie",
+      "weights": {
+        "Optimistic": 30,
+        "Educational": 40,
+        "Urgent": 100,
+        "Controversial": 80
+      },
+      "avg": 58.90363636363636,
+      "min": 27.9,
+      "max": 84.32,
+      "spread": 56.419999999999995,
+      "top_article": "Education System Overhaul Proposal Divides Parents"
+    },
+    {
+      "config": "Lifelong Learner",
+      "weights": {
+        "Optimistic": 60,
+        "Educational": 100,
+        "Urgent": 20,
+        "Controversial": 30
+      },
+      "avg": 33.34878787878788,
+      "min": 15.91,
+      "max": 69.12,
+      "spread": 53.21000000000001,
+      "top_article": "Education System Overhaul Proposal Divides Parents"
+    },
+    {
+      "config": "Balanced (All 50)",
+      "weights": {
+        "Optimistic": 50,
+        "Educational": 50,
+        "Urgent": 50,
+        "Controversial": 50
+      },
+      "avg": 46.416363636363634,
+      "min": 28.16,
+      "max": 72.21,
+      "spread": 44.05,
+      "top_article": "Education System Overhaul Proposal Divides Parents"
+    },
+    {
+      "config": "Single: Optimistic Only",
+      "weights": {
+        "Optimistic": 100,
+        "Educational": 0,
+        "Urgent": 0,
+        "Controversial": 0
+      },
+      "avg": 14.38030303030303,
+      "min": 0.01,
+      "max": 96.48,
+      "spread": 96.47,
+      "top_article": "Economic Recovery Exceeds Expectations as Job Grow"
+    },
+    {
+      "config": "Single: Educational Only",
+      "weights": {
+        "Optimistic": 0,
+        "Educational": 100,
+        "Urgent": 0,
+        "Controversial": 0
+      },
+      "avg": 25.95090909090909,
+      "min": 0.08,
+      "max": 96.72,
+      "spread": 96.64,
+      "top_article": "Education System Overhaul Proposal Divides Parents"
+    },
+    {
+      "config": "Single: Urgent Only",
+      "weights": {
+        "Optimistic": 0,
+        "Educational": 0,
+        "Urgent": 100,
+        "Controversial": 0
+      },
+      "avg": 81.4860606060606,
+      "min": 27.41,
+      "max": 99.62,
+      "spread": 72.21000000000001,
+      "top_article": "This One Weird Trick Will Change Your Life Forever"
+    }
+  ],
+  "diagnosis": "Low scores are expected behavior due to weighted average formula and conservative zero-shot classification."
+}

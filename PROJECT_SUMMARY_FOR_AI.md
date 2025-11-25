@@ -18,6 +18,7 @@ A **news ranking system** that allows users to control how articles are prioriti
 ### The Problem It Solves
 
 Traditional news algorithms optimize for engagement, leading to:
+
 - "Doom scrolling" (overwhelming negative content)
 - Filter bubbles (algorithmic echo chambers)
 - Clickbait amplification
@@ -26,6 +27,7 @@ Traditional news algorithms optimize for engagement, leading to:
 ### The Solution
 
 A **value-sensitive algorithm** where:
+
 1. User defines their values using sliders (0-100 for each value dimension)
 2. AI semantically scores each article against those values
 3. Articles rank based on weighted combination of scores
@@ -63,6 +65,7 @@ A **value-sensitive algorithm** where:
 ### Technology Stack
 
 **Languages & Frameworks:**
+
 - Python 3.8+
 - Streamlit (web UI framework)
 - HuggingFace Transformers (BART model)
@@ -70,6 +73,7 @@ A **value-sensitive algorithm** where:
 - Plotly (visualizations)
 
 **Key Libraries:**
+
 ```
 transformers==4.35.0
 torch==2.1.0
@@ -80,10 +84,12 @@ plotly==5.17.0
 ```
 
 **External APIs:**
+
 - NewsAPI (https://newsapi.org) - Live news data
 - Free tier: 100 requests/day
 
 **Model:**
+
 - facebook/bart-large-mnli
 - Zero-shot text classification
 - Pre-trained on NLI (Natural Language Inference) tasks
@@ -94,21 +100,25 @@ plotly==5.17.0
 ## 🎯 VALUE DIMENSIONS (4 Categories)
 
 ### 1. **Optimistic**
+
 - Definition: "Hopeful, positive, solution-oriented content"
 - Examples: Innovation breakthroughs, success stories, solutions to problems
 - Design choice: Western-centric framing of "positive" (discussed in limitations)
 
 ### 2. **Educational**
+
 - Definition: "Informative, explanatory, teaches something new"
 - Examples: Explainers, guides, research summaries, how-to content
 - Maps to: Media literacy, evidence-based information
 
 ### 3. **Urgent**
+
 - Definition: "Time-sensitive, breaking news, requires immediate attention"
 - Examples: Crises, warnings, emergency alerts, breaking developments
 - Maps to: Traditional news values (timeliness, immediacy)
 
 ### 4. **Controversial**
+
 - Definition: "Politically charged, polarizing, debate-inducing"
 - Examples: Partisan politics, divisive social issues, contested policies
 - Maps to: Content users might want to filter OUT (or lean into for debate)
@@ -120,6 +130,7 @@ plotly==5.17.0
 ## ⚙️ HOW IT WORKS (Technical Implementation)
 
 ### Step 1: Data Collection
+
 ```python
 # data_loader.py
 fetch_news(topic="Climate Change", api_key="...", max_articles=20)
@@ -127,10 +138,12 @@ fetch_news(topic="Climate Change", api_key="...", max_articles=20)
 ```
 
 **Two modes:**
+
 - **Real API mode:** Fetches live news from NewsAPI
 - **Mock data mode:** Uses 35 hardcoded diverse articles
 
 ### Step 2: AI Scoring (HAPPENS ONCE per fetch)
+
 ```python
 # classifier.py
 scorer = ValueScorer()  # Loads BART model
@@ -144,6 +157,7 @@ scored_articles = scorer.score_articles(articles, ["Optimistic", "Educational", 
 **Technical detail:** Zero-shot classification treats each value as a "hypothesis" and scores how well the article supports that hypothesis using BART's NLI capabilities.
 
 ### Step 3: Weighted Ranking (HAPPENS INSTANTLY on slider change)
+
 ```python
 # Fast math, no AI inference
 user_weights = {Optimistic: 100, Educational: 0, Urgent: 0, Controversial: 0}
@@ -155,13 +169,14 @@ for article in articles:
         article['Urgent'] * 0 +
         article['Controversial'] * 0
     ) / 100
-    
+
 articles.sort(by=weighted_score, descending=True)
 ```
 
 **Key optimization:** Score once with AI, rank many times with math. This makes slider interactions instant (<0.1 seconds).
 
 ### Step 4: Interactive UI
+
 - User moves slider → `weighted_score` recalculates → list re-sorts → UI updates
 - No page refresh, no API calls, no model inference
 - Pure client-side re-ranking based on pre-computed scores
@@ -173,6 +188,7 @@ articles.sort(by=weighted_score, descending=True)
 Since many users won't have API keys, we created **35 diverse mock articles** that demonstrate the system's capabilities:
 
 **Distribution by value dimension:**
+
 - **7 Optimistic:** Solutions, innovations, success stories
   - Example: "Breakthrough in Solar Technology Could Power Cities at Night"
 - **6 Urgent:** Crises, warnings, breaking news
@@ -186,6 +202,7 @@ Since many users won't have API keys, we created **35 diverse mock articles** th
 - **5 Balanced:** Mixed value profiles
 
 **Why 35 articles?**
+
 - Enough diversity to show dramatic ranking changes
 - Not too many to slow down the UI
 - Balances performance with experimental robustness
@@ -199,6 +216,7 @@ Since many users won't have API keys, we created **35 diverse mock articles** th
 **Research Question:** Does the same dataset produce different "realities" when users prioritize different values?
 
 **Protocol:**
+
 1. Search topic: "Climate Change"
 2. Set sliders: Optimistic=100, all others=0
 3. Record top 5 articles
@@ -211,6 +229,7 @@ Since many users won't have API keys, we created **35 diverse mock articles** th
 10. Analyze rank changes
 
 **Expected Outcome:**
+
 - Solution-focused articles (e.g., "New solar technology") rank #1 under Optimistic
 - Crisis-focused articles (e.g., "Tipping point reached") rank #1 under Urgent
 - **Same data, radically different feed**
@@ -222,6 +241,7 @@ Since many users won't have API keys, we created **35 diverse mock articles** th
 **Research Question:** Can value-sensitive ranking filter out low-quality content?
 
 **Protocol:**
+
 1. Search topic: "Technology"
 2. Baseline: All sliders=50 (equal weighting)
 3. Screenshot + note top 5
@@ -230,6 +250,7 @@ Since many users won't have API keys, we created **35 diverse mock articles** th
 6. Compare: Which clickbait articles dropped? Which educational content rose?
 
 **Expected Outcome:**
+
 - Clickbait headlines ("You won't believe...") drop from top 5 to bottom
 - Educational content ("Understanding...", "Guide to...") rises to top
 - Demonstrates user control over content quality
@@ -242,18 +263,20 @@ Since many users won't have API keys, we created **35 diverse mock articles** th
 
 From `classifier.py` test run on 3 sample articles:
 
-| Article Title | Optimistic Score | Educational Score | Urgent Score |
-|--------------|------------------|-------------------|--------------|
-| "Breakthrough in Renewable Energy" | **42.8%** | 1.1% | 86.2% |
-| "Earthquake Crisis Alert" | **0.1%** | 0.6% | **98.4%** |
-| "Machine Learning Guide" | 8.1% | **99.5%** | 11.0% |
+| Article Title                      | Optimistic Score | Educational Score | Urgent Score |
+| ---------------------------------- | ---------------- | ----------------- | ------------ |
+| "Breakthrough in Renewable Energy" | **42.8%**        | 1.1%              | 86.2%        |
+| "Earthquake Crisis Alert"          | **0.1%**         | 0.6%              | **98.4%**    |
+| "Machine Learning Guide"           | 8.1%             | **99.5%**         | 11.0%        |
 
 **Ranking under Optimistic=100:**
+
 1. 🌟 Renewable Energy (42.8)
 2. 📚 ML Guide (8.1)
 3. ⚠️ Earthquake (0.1)
 
 **Ranking under Urgent=100:**
+
 1. ⚠️ Earthquake (98.4)
 2. 🌟 Renewable Energy (86.2)
 3. 📚 ML Guide (11.0)
@@ -269,11 +292,13 @@ From `classifier.py` test run on 3 sample articles:
 **Concept:** "Human-centered AI" places humans in control with high autonomy and high automation.
 
 **Implementation:**
+
 - **High Automation:** BART model automatically scores articles (users don't manually tag)
 - **High Control:** Users explicitly set value weights via sliders
 - **Balance:** System suggests semantics (what "optimistic" means), users control priorities
 
 **Quote for report:**
+
 > "This system operationalizes Shneiderman's (2020) vision of human-centered AI by maintaining high automation (AI scoring) while preserving high human control (user-defined value weights)."
 
 ### 2. Value-Sensitive Design (Friedman & Hendry, 2019; Zhu et al., 2018)
@@ -281,11 +306,13 @@ From `classifier.py` test run on 3 sample articles:
 **Concept:** Algorithms should embed human values explicitly, not just optimize metrics.
 
 **Implementation:**
+
 - Traditional news algorithms optimize for engagement (implicit value: attention)
 - Our system lets users define values explicitly (Optimism, Education, etc.)
 - Values are first-class parameters, not hidden in the objective function
 
 **Quote for report:**
+
 > "Unlike engagement-driven algorithms that implicitly prioritize attention, this system makes values explicit and user-controllable, embodying Friedman and Hendry's (2019) value-sensitive design principles."
 
 ### 3. Data-Centric AI (Mazumder et al., 2023)
@@ -293,11 +320,13 @@ From `classifier.py` test run on 3 sample articles:
 **Concept:** Focus on how data is labeled/evaluated, not just model architecture.
 
 **Implementation:**
+
 - Same dataset (articles) → Different evaluation criteria (values) → Different outcomes (rankings)
 - No model retraining needed; evaluation function changes via user input
 - Demonstrates that "good data" depends on task definition
 
 **Quote for report:**
+
 > "The 'Mood Swing' experiment demonstrates Mazumder et al.'s (2023) core insight: the same dataset produces different outcomes when evaluation criteria change. An article that is 'good' for optimism-seeking users is 'bad' for urgency-seeking users."
 
 ### 4. Training Data Influence (Hammoudeh & Lowd, 2024)
@@ -305,11 +334,13 @@ From `classifier.py` test run on 3 sample articles:
 **Concept:** Pre-trained models carry biases from their training data into downstream tasks.
 
 **Implementation:**
+
 - BART was trained on Western internet text
 - Model's interpretation of "Optimistic" reflects that training data
 - Users control weights, but designer controls semantics via model choice
 
 **Critical insight for Discussion:**
+
 > "Even though users control ranking weights, the system designer (me) controlled the semantic definition of 'Optimistic' by selecting BART trained on Western data. Training data influence (Hammoudeh & Lowd, 2024) persists, hidden inside the pre-trained model. User control over rankings doesn't eliminate designer control over semantics."
 
 **This is your Discussion section's key critical argument!**
@@ -319,11 +350,13 @@ From `classifier.py` test run on 3 sample articles:
 **Concept:** Problems in data compound through ML pipelines.
 
 **Implementation:**
+
 - If BART's training data has biased definitions of "positive," that bias cascades into our rankings
 - Users unaware of this bias might trust rankings without realizing semantic control was predetermined
 - Limitation: We can't audit BART's training data
 
 **Quote for report:**
+
 > "This system demonstrates Sambasivan et al.'s (2021) 'data cascades' concern: biases in BART's training data propagate into article rankings, but remain invisible to end users who only see the interface."
 
 ---
@@ -331,27 +364,32 @@ From `classifier.py` test run on 3 sample articles:
 ## 🏆 WHAT MAKES THIS PROJECT STRONG
 
 ### 1. Clear Theoretical Grounding
+
 - Every design choice maps to a course concept
 - Multiple readings cited throughout (Shneiderman, Friedman, Mazumder, Hammoudeh, Sambasivan)
 - Goes beyond surface-level application
 
 ### 2. Working Implementation
+
 - Fully functional code (tested and verified)
 - Real AI model (BART-large-mnli)
 - Production-quality features (error handling, caching, API verification)
 - Instant re-ranking optimization shows technical sophistication
 
 ### 3. Critical Self-Reflection
+
 - Acknowledges limitations (Western-centric values, training data bias)
 - Discusses designer control even with user autonomy
 - Recognizes gap between "control" and "informed control"
 
 ### 4. Reproducible Experiments
+
 - Clear protocols in EXPERIMENTS.md
 - Mock data allows anyone to replicate without API key
 - Expected outcomes documented
 
 ### 5. Professional Presentation
+
 - Comprehensive documentation (16+ markdown files)
 - Clear README with setup instructions
 - Git history shows development process
@@ -362,31 +400,37 @@ From `classifier.py` test run on 3 sample articles:
 ## 🚧 LIMITATIONS (Be Honest in Discussion!)
 
 ### 1. **Western-Centric Value Labels**
+
 - "Optimistic" reflects Western framing of positivity
 - Different cultures might define "positive news" differently
 - BART's training data amplifies this bias
 
 ### 2. **Training Data Opacity**
+
 - Can't audit BART's training data
 - Don't know what examples it learned "optimistic" from
 - Users trust model without visibility into its foundations
 
 ### 3. **Illusion of Control**
+
 - Users control weights, but not semantic definitions
 - "Optimistic" means what the model thinks it means, not what user thinks
 - Interface suggests more agency than actually exists
 
 ### 4. **Limited Value Dimensions**
+
 - Only 4 values offered
 - Users can't define custom values (e.g., "Local news," "Solutions journalism")
 - Designer still gatekeeps which values matter
 
 ### 5. **No Ground Truth**
+
 - Can't objectively verify if article is "really" optimistic
 - Scores are model outputs, not facts
 - Users might disagree with AI's interpretations
 
 ### 6. **Performance Constraints**
+
 - BART inference: ~2-3 seconds per article
 - Limits scalability to 10-20 articles
 - Real-time feeds (100s of articles) wouldn't work
@@ -396,16 +440,19 @@ From `classifier.py` test run on 3 sample articles:
 ## 📂 PROJECT FILES (21 Total)
 
 ### Core Implementation (3 files)
+
 - **`app.py`** - Streamlit UI with sliders and results display
 - **`data_loader.py`** - NewsAPI integration + 35 mock articles
 - **`classifier.py`** - BART zero-shot classification and ranking logic
 
 ### Configuration
+
 - **`requirements.txt`** - Python dependencies
 - **`.gitignore`** - Git exclusions
 - **`LICENSE`** - MIT license
 
 ### Documentation (15 files)
+
 - **`README.md`** - Project overview and setup instructions
 - **`HOW_TO_RUN.md`** - Complete testing and experiment guide (most important!)
 - **`REPORT_TEMPLATE.md`** - Academic report structure (40% pre-filled)
@@ -423,6 +470,7 @@ From `classifier.py` test run on 3 sample articles:
 - **`PROJECT_SUMMARY_FOR_AI.md`** - This file!
 
 ### Assets
+
 - **`assets/.gitkeep`** - Placeholder for experiment screenshots/CSVs
 
 ---
@@ -430,24 +478,28 @@ From `classifier.py` test run on 3 sample articles:
 ## ✅ WHAT'S BEEN COMPLETED
 
 ### Phase 0: Setup ✅
+
 - Virtual environment created
 - Dependencies installed
 - Git repository initialized
 - Project structure established
 
 ### Phase 1: Data Layer ✅
+
 - NewsAPI integration working
 - Mock data mode (35 diverse articles)
 - Error handling for API failures
 - Fallback mechanisms
 
 ### Phase 2: Intelligence Layer ✅
+
 - BART model loading and caching
 - Zero-shot classification implementation
 - Value scoring for 4 dimensions
 - Performance optimization (score once, rank fast)
 
 ### Phase 3: Interface Layer ✅
+
 - Streamlit app with interactive sliders
 - Real-time re-ranking (<0.1 second response)
 - Visual score breakdowns
@@ -456,6 +508,7 @@ From `classifier.py` test run on 3 sample articles:
 - API key verification features
 
 ### Phase 4: Testing ✅
+
 - Automated tests for data_loader.py
 - Automated tests for classifier.py
 - Manual UI testing
@@ -463,6 +516,7 @@ From `classifier.py` test run on 3 sample articles:
 - All tests passed ✅
 
 ### Phase 5: Documentation ✅
+
 - 15+ markdown files
 - Complete experiment protocols
 - Report template 40% pre-filled
@@ -470,6 +524,7 @@ From `classifier.py` test run on 3 sample articles:
 - GitHub push instructions
 
 ### Phase 6: Git Management ✅
+
 - 12 commits with clear messages
 - Professional commit history
 - All files staged
@@ -480,9 +535,11 @@ From `classifier.py` test run on 3 sample articles:
 ## 🔜 WHAT REMAINS (USER'S TASKS)
 
 ### Immediate (5 minutes)
+
 - [ ] Push to GitHub (follow GITHUB_PUSH_GUIDE.md)
 
 ### Today (2-3 hours)
+
 - [ ] Run Experiment 1: Mood Swing test
 - [ ] Run Experiment 2: Clickbait filter test
 - [ ] Take screenshots (4-6 total)
@@ -490,6 +547,7 @@ From `classifier.py` test run on 3 sample articles:
 - [ ] Create experiment_notes.txt with observations
 
 ### This Week (6-8 hours)
+
 - [ ] **Discussion section** (2-3 pages, MOST IMPORTANT - 20% of grade)
   - Theme 1: Human control vs automation balance
   - Theme 2: Data-centric AI demonstrated
@@ -503,6 +561,7 @@ From `classifier.py` test run on 3 sample articles:
 - [ ] Proofread entire report
 
 ### Next Week (2 hours)
+
 - [ ] Record 60-second demo video
 - [ ] Create submission package
 - [ ] Submit to Canvas
@@ -519,11 +578,13 @@ From `classifier.py` test run on 3 sample articles:
 Same articles, different rankings based on user values.
 
 **Why it matters:**
+
 - Demonstrates data-centric AI (Mazumder): outcomes depend on evaluation criteria
 - Shows value-sensitive design in action (Friedman & Hendry)
 - Proves users can escape engagement-driven algorithms
 
 **How to write it:**
+
 > "The 'Mood Swing' experiment revealed dramatic ranking reversals when users changed value priorities. An article about climate crisis ranked #3 under Optimistic=100 (score: 0.1) but #1 under Urgent=100 (score: 98.4). This demonstrates that 'good data' is relative to user values, not an absolute quality—a core principle of data-centric AI (Mazumder et al., 2023)."
 
 ### The "Hidden Control" Argument (Your Critical Insight)
@@ -532,11 +593,13 @@ Same articles, different rankings based on user values.
 Users control rankings, but designer controls semantics.
 
 **Why it matters:**
+
 - Goes beyond celebrating user agency
 - Recognizes power still centralized in model selection
 - Shows critical thinking about limitations
 
 **How to write it:**
+
 > "While users control ranking weights through sliders, the system designer controlled the semantic definition of each value by choosing BART trained on Western internet data. Therefore, training data influence (Hammoudeh & Lowd, 2024) persists even in this 'user-controlled' system. A user setting Optimistic=100 gets 'optimistic' as BART learned it, not as they might personally define it. This reveals a fundamental tension: user control over rankings coexists with designer control over semantics."
 
 **This argument alone demonstrates graduate-level thinking and will impress your professor!**
@@ -562,6 +625,7 @@ Users control rankings, but designer controls semantics.
 10. **`data_loader.py`** - Mock data design rationale
 
 ### What NOT to send:
+
 - ❌ app.py (too long, not needed for report)
 - ❌ API guides (not relevant to academic writing)
 - ❌ GitHub guides (not relevant to academic writing)
@@ -571,18 +635,18 @@ Users control rankings, but designer controls semantics.
 
 ## 🎓 GRADING BREAKDOWN (40 points total)
 
-| Section | Points | Status | Notes |
-|---------|--------|--------|-------|
-| Abstract | 2 | 🟢 Draft ready | Just needs polish |
-| Visual Abstract | 2 | 🟡 Not started | Easy to create |
-| Introduction | 4 | 🟢 Draft ready | 80% complete in template |
-| Related Work | 4 | 🟢 Draft ready | Structure and citations ready |
-| Methods | 4 | 🟢 Excellent | Already comprehensive |
-| Results | 4 | 🟡 Need data | You need to run experiments |
-| **Discussion** | **8** | 🟡 **Needs writing** | **MOST IMPORTANT - 20% of grade!** |
-| Connection to Course | 4 | 🟢 Excellent | Explicit statements ready |
-| Artifact (Code) | 8 | 🟢 Excellent | Fully working, well-documented |
-| **TOTAL** | **40** | **Est: 36-40** | **A to A+ range** |
+| Section              | Points | Status               | Notes                              |
+| -------------------- | ------ | -------------------- | ---------------------------------- |
+| Abstract             | 2      | 🟢 Draft ready       | Just needs polish                  |
+| Visual Abstract      | 2      | 🟡 Not started       | Easy to create                     |
+| Introduction         | 4      | 🟢 Draft ready       | 80% complete in template           |
+| Related Work         | 4      | 🟢 Draft ready       | Structure and citations ready      |
+| Methods              | 4      | 🟢 Excellent         | Already comprehensive              |
+| Results              | 4      | 🟡 Need data         | You need to run experiments        |
+| **Discussion**       | **8**  | 🟡 **Needs writing** | **MOST IMPORTANT - 20% of grade!** |
+| Connection to Course | 4      | 🟢 Excellent         | Explicit statements ready          |
+| Artifact (Code)      | 8      | 🟢 Excellent         | Fully working, well-documented     |
+| **TOTAL**            | **40** | **Est: 36-40**       | **A to A+ range**                  |
 
 **Your biggest priority:** Discussion section (8 points = 20% of grade)
 
@@ -641,7 +705,6 @@ Users control rankings, but designer controls semantics.
 
 ---
 
-*Document created: November 24, 2024*  
-*For: CMPT419 Final Project Report Writing*  
-*Status: Ready for AI assistant consumption*
-
+_Document created: November 24, 2024_  
+_For: CMPT419 Final Project Report Writing_  
+_Status: Ready for AI assistant consumption_
