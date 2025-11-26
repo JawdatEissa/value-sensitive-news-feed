@@ -367,7 +367,8 @@ def fig6_filter_bubble():
     
     ax.set_xlabel('Number of Articles in Top 20')
     ax.set_title('Value Distribution in Top 20 Results (Filter Bubble Analysis)', fontweight='bold')
-    ax.legend(loc='lower right', title='Value')
+    # Move legend outside plot to avoid overlap
+    ax.legend(loc='upper center', bbox_to_anchor=(0.5, -0.12), ncol=4, title='Value')
     ax.invert_yaxis()
     
     # Add concentration annotations

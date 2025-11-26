@@ -146,7 +146,8 @@ def figure_b_ranking_swings():
     ax.set_xlabel('Rank Position (lower = shown first)', fontsize=14)
     ax.set_xlim(0, 200)
     ax.invert_yaxis()
-    ax.legend(loc='lower right', fontsize=12)
+    # Move legend outside plot to avoid overlap
+    ax.legend(loc='upper center', bbox_to_anchor=(0.5, -0.15), ncol=2, fontsize=12)
     
     ax.set_title('Same Articles, Dramatically Different Rankings', fontsize=20, fontweight='bold', pad=20)
     
