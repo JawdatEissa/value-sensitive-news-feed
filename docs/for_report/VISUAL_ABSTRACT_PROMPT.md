@@ -1,4 +1,4 @@
-# Visual Abstract Creation Prompt
+# Visual Abstract Creation Prompt (v2)
 
 **Purpose:** Detailed specifications for creating a Visual Abstract that scores 2/2 on the rubric.
 
@@ -6,213 +6,354 @@
 
 ## Rubric Requirements (What We Must Hit)
 
-| Requirement | How We Address It |
-|-------------|-------------------|
-| "Clear concise visual" | Clean 3-layer architecture with minimal text |
-| "Explains what project does" | Shows Data → AI Scoring → User Control → Ranked Feed |
-| "Explains motivation" | Contrast "Engagement Feed" vs "Value-Sensitive Feed" |
-| "Feedback loop or architecture" | User sliders → instant re-ranking loop |
-| "Centerpiece for presentation" | Bold, readable, professional design |
+| Requirement                     | How We Address It                                              |
+| ------------------------------- | -------------------------------------------------------------- |
+| "Clear concise visual"          | Clean 3-layer architecture with formula shown                  |
+| "Explains what project does"    | Shows Data → Classification Example → Weighting → Ranked Feed  |
+| "Explains motivation"           | Contrast "Engagement Feed" vs "Value-Sensitive Feed"           |
+| "Feedback loop or architecture" | User weights → scoring formula → re-ranking                    |
+| "Centerpiece for presentation"  | Bold, readable, shows the math clearly                         |
 
 ---
 
-## DETAILED PROMPT FOR DIAGRAM CREATION
+## DETAILED LAYOUT SPECIFICATION
 
-### Option A: Use with AI Image Generators (DALL-E, Midjourney)
-
-```
-Create a professional infographic-style system architecture diagram for an academic project.
-
-LAYOUT: Horizontal flow, left to right, with 3 main sections:
-
-SECTION 1 (LEFT) - "DATA LAYER":
-- Icon: News/newspaper stack or API cloud
-- Label: "250 Real News Articles"
-- Subtitle: "8 Topics via NewsAPI"
-- Color: Blue (#2196F3)
-
-SECTION 2 (CENTER) - "INTELLIGENCE LAYER":
-- Icon: Brain or neural network
-- Label: "BART Zero-Shot Classification"
-- Show 4 colored bars representing scores:
-  - Green bar: "Optimistic 11%"
-  - Blue bar: "Educational 21%"
-  - Orange bar: "Urgent 77%"
-  - Red bar: "Controversial 78%"
-- Color: Purple (#9C27B0)
-
-SECTION 3 (RIGHT) - "INTERFACE LAYER":
-- Icon: Sliders/dashboard
-- Label: "User Value Controls"
-- Show 4 slider icons
-- Arrow pointing to "Ranked News Feed"
-- Color: Green (#4CAF50)
-
-BOTTOM: Circular feedback arrow from "Ranked Feed" back to "User Controls" with label "Real-time Re-ranking"
-
-TOP BANNER: Title "Value-Sensitive News Ranking" with subtitle "From Engagement to User Values"
-
-CONTRAST BOX (optional): Small comparison showing:
-- Left: "Traditional: Engagement-Optimized → 65% Controversial"
-- Right: "Ours: Value-Sensitive → Balanced Feed"
-
-Style: Clean, minimalist, academic poster style. White background. Sans-serif fonts. High contrast.
-```
-
----
-
-### Option B: Manual Creation (PowerPoint/Figma/Canva)
-
-#### Layout Specifications
+### Full Visual Abstract Layout
 
 ```
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                    VALUE-SENSITIVE NEWS RANKING                              │
-│         "From Engagement Optimization to User-Defined Values"                │
-├─────────────────────────────────────────────────────────────────────────────┤
-│                                                                              │
-│  ┌──────────────┐      ┌──────────────────┐      ┌──────────────────┐       │
-│  │  DATA LAYER  │      │ INTELLIGENCE     │      │  INTERFACE       │       │
-│  │              │      │    LAYER         │      │    LAYER         │       │
-│  │  [API Icon]  │ ───► │  [Brain Icon]    │ ───► │  [Sliders]       │       │
-│  │              │      │                  │      │                  │       │
-│  │  250 Real    │      │  BART Model      │      │  User Controls   │       │
-│  │  Articles    │      │  Scores Each     │      │  Weight Values   │       │
-│  │              │      │  Article on      │      │                  │       │
-│  │  8 Topics    │      │  4 Dimensions    │      │  ○ Optimistic    │       │
-│  │  • Tech      │      │                  │      │  ○ Educational   │       │
-│  │  • Politics  │      │  ┌────────────┐  │      │  ○ Urgent        │       │
-│  │  • Health    │      │  │Opt:  11%   │  │      │  ○ Controversial │       │
-│  │  • Climate   │      │  │Edu:  21%   │  │      │                  │       │
-│  │  • Economy   │      │  │Urg:  77%   │  │      └────────┬─────────┘       │
-│  │  • Science   │      │  │Con:  78%   │  │               │                 │
-│  │  • Education │      │  └────────────┘  │               │                 │
-│  │  • Sports    │      │                  │               ▼                 │
-│  └──────────────┘      └──────────────────┘      ┌──────────────────┐       │
-│         │                                         │  RANKED FEED     │       │
-│         │                                         │  [Article List]  │       │
-│         │                                         │  1. Article A    │       │
-│         │              ◄─────────────────────────│  2. Article B    │       │
-│         │              Real-time Re-ranking       │  3. Article C    │       │
-│         │              Feedback Loop              └──────────────────┘       │
-│                                                                              │
-├─────────────────────────────────────────────────────────────────────────────┤
-│  KEY INSIGHT                                                                 │
-│  ┌─────────────────────────────┐    ┌─────────────────────────────┐         │
-│  │  ENGAGEMENT FEED            │    │  VALUE-SENSITIVE FEED       │         │
-│  │  65% Controversial          │ vs │  User-Defined Balance       │         │
-│  │  Articles buried by clicks  │    │  176-position ranking swings│         │
-│  └─────────────────────────────┘    └─────────────────────────────┘         │
-└─────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────────────────┐
+│                         VALUE-SENSITIVE NEWS RANKING                                      │
+│              "From Engagement Optimization to User-Defined Values"                        │
+├──────────────────────────────────────────────────────────────────────────────────────────┤
+│                                                                                           │
+│  ┌─────────────────┐      ┌────────────────────────────────┐      ┌───────────────────┐  │
+│  │   DATA LAYER    │      │      INTELLIGENCE LAYER        │      │  INTERFACE LAYER  │  │
+│  │                 │      │                                │      │                   │  │
+│  │   [API Icon]    │      │   BART Zero-Shot Classification│      │   User Weights    │  │
+│  │                 │      │                                │      │                   │  │
+│  │  NewsAPI.org    │ ───► │   Example Article:             │      │  Optimistic ──●── │  │
+│  │                 │      │   "Scientists discover cure"   │      │     w₁ = 0.8      │  │
+│  │  250 Articles   │      │                                │      │                   │  │
+│  │  8 Topics       │      │   ┌─────────────────────────┐  │      │  Educational ──●─ │  │
+│  │                 │      │   │ "Is this Optimistic?"   │  │      │     w₂ = 0.6      │  │
+│  │  • Technology   │      │   │    → Score: 0.85        │  │      │                   │  │
+│  │  • Politics     │      │   │                         │  │      │  Urgent ─●─────── │  │
+│  │  • Health       │      │   │ "Is this Educational?"  │  │      │     w₃ = 0.2      │  │
+│  │  • Climate      │      │   │    → Score: 0.72        │  │      │                   │  │
+│  │  • Economy      │      │   │                         │  │      │  Controversial ●─ │  │
+│  │  • Science      │      │   │ "Is this Urgent?"       │  │      │     w₄ = 0.1      │  │
+│  │  • Education    │      │   │    → Score: 0.45        │  │      │                   │  │
+│  │  • Sports       │      │   │                         │  │      └─────────┬─────────┘  │
+│  │                 │      │   │ "Is this Controversial?"│  │                │            │
+│  └─────────────────┘      │   │    → Score: 0.30        │  │                │            │
+│                           │   └─────────────────────────┘  │                │            │
+│                           │                                │                ▼            │
+│                           │   Output: [0.85, 0.72, 0.45, 0.30]              │            │
+│                           │              s₁    s₂    s₃    s₄              │            │
+│                           └────────────────────┬───────────┘                │            │
+│                                                │                            │            │
+│                                                ▼                            │            │
+│                           ┌────────────────────────────────────────────────┐│            │
+│                           │              SCORING FORMULA                   ││            │
+│                           │                                                ││            │
+│                           │   Final Score = (s₁×w₁ + s₂×w₂ + s₃×w₃ + s₄×w₄)│◄───────────┘│
+│                           │                 ─────────────────────────────  │             │
+│                           │                        w₁ + w₂ + w₃ + w₄       │             │
+│                           │                                                │             │
+│                           │   = (0.85×0.8 + 0.72×0.6 + 0.45×0.2 + 0.30×0.1)│             │
+│                           │     ─────────────────────────────────────────  │             │
+│                           │                  0.8 + 0.6 + 0.2 + 0.1         │             │
+│                           │                                                │             │
+│                           │   = 1.222 / 1.7 = 0.72 (72%)                   │             │
+│                           └────────────────────────────────────────────────┘             │
+│                                                │                                          │
+│                                                ▼                                          │
+│                           ┌────────────────────────────────────────────────┐             │
+│                           │              RANKED NEWS FEED                  │             │
+│                           │                                                │             │
+│                           │   1. "Scientists discover cure..."    (72%)    │             │
+│                           │   2. "New education policy..."        (68%)    │             │
+│                           │   3. "Climate summit results..."      (54%)    │             │
+│                           │   4. "Political debate heats up..."   (31%)    │             │
+│                           └────────────────────────────────────────────────┘             │
+│                                                                                           │
+├──────────────────────────────────────────────────────────────────────────────────────────┤
+│  KEY INSIGHT                                                                              │
+│  ┌─────────────────────────────────┐         ┌─────────────────────────────────┐         │
+│  │     ENGAGEMENT FEED             │         │     VALUE-SENSITIVE FEED        │         │
+│  │     Fixed algorithm             │   vs    │     User controls weights       │         │
+│  │     65% Controversial content   │         │     Up to 176-position swings   │         │
+│  └─────────────────────────────────┘         └─────────────────────────────────┘         │
+└──────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### Color Palette
+## SECTION-BY-SECTION SPECIFICATIONS
 
-| Element | Color | Hex Code |
-|---------|-------|----------|
-| Data Layer | Blue | #2196F3 |
-| Intelligence Layer | Purple | #9C27B0 |
-| Interface Layer | Green | #4CAF50 |
-| Optimistic | Light Green | #8BC34A |
-| Educational | Blue | #03A9F4 |
-| Urgent | Orange | #FF9800 |
-| Controversial | Red | #F44336 |
-| Background | White | #FFFFFF |
-| Text | Dark Gray | #333333 |
-| Arrows | Gray | #757575 |
+### 1. DATA LAYER (Left)
 
----
+**Purpose:** Show data source
 
-### Key Elements to Include
+**Content:**
+- NewsAPI.org logo or API icon
+- "250 Real Articles"
+- "8 Topics" with bullet list:
+  - Technology, Politics, Health, Climate
+  - Economy, Science, Education, Sports
 
-#### MUST HAVE (for 2/2):
-1. ✅ **Three-layer architecture** (Data → AI → User)
-2. ✅ **The 4 value dimensions** with percentages
-3. ✅ **User sliders** showing control
-4. ✅ **Feedback loop arrow** (real-time re-ranking)
-5. ✅ **Contrast** between engagement vs value-sensitive
-
-#### NICE TO HAVE:
-- Key statistics (176-position swing, 72% ghost data)
-- Small icons for each layer
-- Topic list in Data Layer
-
-#### AVOID:
-- ❌ Too much text
-- ❌ Complex flowcharts
-- ❌ Technical jargon
-- ❌ More than 3 colors per layer
+**Color:** Blue (#2196F3)
 
 ---
 
-### Caption (Use with figure)
+### 2. INTELLIGENCE LAYER (Center)
 
-**Short version:**
-> "The Value-Sensitive News Ranking Pipeline. Articles are fetched from NewsAPI, scored by BART on 4 value dimensions, and re-ranked in real-time based on user slider inputs."
+**Purpose:** Show HOW zero-shot classification works
 
-**Long version:**
-> "Visual Abstract: Our system implements Value-Sensitive Design in news aggregation. The Data Layer collects 250 articles via stratified sampling. The Intelligence Layer uses BART zero-shot classification to score each article on Optimistic (11%), Educational (21%), Urgent (77%), and Controversial (78%) dimensions—revealing inherent news bias. The Interface Layer allows users to set value weights via sliders, triggering real-time re-ranking. Unlike engagement-optimized feeds (65% controversial), our system enables user-defined information diets with ranking swings of up to 176 positions."
+**Content:**
 
----
+**Header:** "BART Zero-Shot Classification"
 
-### Tools Recommended
-
-| Tool | Best For | Difficulty |
-|------|----------|------------|
-| **Canva** | Quick, professional templates | Easy |
-| **Figma** | Precise control, collaboration | Medium |
-| **PowerPoint** | Already familiar, exportable | Easy |
-| **draw.io** | Free, flowchart-focused | Easy |
-| **Lucidchart** | Professional diagrams | Medium |
-| **DALL-E/Midjourney** | AI-generated (less control) | Easy |
-
----
-
-### Example Prompt for Canva/Figma
-
+**Example Box:**
 ```
-1. Create a horizontal infographic (1920x1080 px)
-2. Add title: "Value-Sensitive News Ranking"
-3. Create 3 rounded rectangles side by side:
-   - Blue box: "DATA LAYER" with newspaper icon
-   - Purple box: "INTELLIGENCE LAYER" with brain icon
-   - Green box: "INTERFACE LAYER" with slider icon
-4. Add arrows between boxes (→)
-5. Inside purple box, add 4 small horizontal bars with percentages
-6. Below green box, add "RANKED FEED" output
-7. Add curved arrow from output back to green box labeled "Real-time Feedback"
-8. At bottom, add comparison box: "Engagement (65% Controversial) vs Values (User Choice)"
+Example Article: "Scientists discover cure for rare disease"
+
+┌─────────────────────────────────────┐
+│  Hypothesis Testing:                │
+│                                     │
+│  "Is this Optimistic?"    → 0.85    │
+│  "Is this Educational?"   → 0.72    │
+│  "Is this Urgent?"        → 0.45    │
+│  "Is this Controversial?" → 0.30    │
+└─────────────────────────────────────┘
+
+Output Scores: [s₁, s₂, s₃, s₄]
+               [0.85, 0.72, 0.45, 0.30]
 ```
 
+**Color:** Purple (#9C27B0)
+
 ---
 
-### Validation Checklist
+### 3. INTERFACE LAYER (Right)
+
+**Purpose:** Show user controls with clear weight values
+
+**Content:**
+
+**Header:** "User Weights"
+
+```
+Optimistic     ──────────●──  w₁ = 0.8
+Educational    ────────●────  w₂ = 0.6  
+Urgent         ──●──────────  w₃ = 0.2
+Controversial  ●────────────  w₄ = 0.1
+```
+
+**Key elements:**
+- 4 horizontal slider bars
+- Slider position shows weight value
+- Weight label (w₁, w₂, etc.) next to each
+- Numeric value shown (0.8, 0.6, etc.)
+
+**Color:** Green (#4CAF50)
+
+---
+
+### 4. SCORING FORMULA (Center-Bottom)
+
+**Purpose:** Show the math clearly
+
+**Content:**
+
+```
+                    SCORING FORMULA
+                    
+    Final Score = (s₁ × w₁) + (s₂ × w₂) + (s₃ × w₃) + (s₄ × w₄)
+                  ─────────────────────────────────────────────
+                           w₁ + w₂ + w₃ + w₄
+
+    Example:
+    = (0.85 × 0.8) + (0.72 × 0.6) + (0.45 × 0.2) + (0.30 × 0.1)
+      ─────────────────────────────────────────────────────────
+                      0.8 + 0.6 + 0.2 + 0.1
+    
+    = 0.68 + 0.43 + 0.09 + 0.03
+      ─────────────────────────
+              1.7
+    
+    = 1.23 / 1.7 = 0.72 (72%)
+```
+
+**Color:** Orange border (#FF9800)
+
+---
+
+### 5. RANKED FEED (Bottom)
+
+**Purpose:** Show the output
+
+**Content:**
+```
+RANKED NEWS FEED (by Final Score)
+
+1. "Scientists discover cure..."       72%
+2. "New education policy..."           68%
+3. "Climate summit results..."         54%
+4. "Political debate heats up..."      31%
+```
+
+---
+
+## AI IMAGE GENERATOR PROMPT
+
+```
+Create a professional academic infographic showing a news ranking system architecture.
+
+LAYOUT: Vertical flow with 3 main sections across the top, formula in middle, output at bottom.
+
+TOP ROW (3 boxes side by side):
+
+BOX 1 - DATA LAYER (Blue #2196F3):
+- Cloud/API icon
+- Text: "NewsAPI.org"
+- "250 Articles, 8 Topics"
+- Arrow pointing right
+
+BOX 2 - INTELLIGENCE LAYER (Purple #9C27B0):
+- Brain icon
+- Text: "BART Zero-Shot Classification"
+- Show example: Article text with 4 questions
+- "Is this Optimistic?" → 0.85
+- "Is this Educational?" → 0.72
+- "Is this Urgent?" → 0.45
+- "Is this Controversial?" → 0.30
+- Output: [0.85, 0.72, 0.45, 0.30]
+- Arrow pointing right
+
+BOX 3 - INTERFACE LAYER (Green #4CAF50):
+- Slider icon
+- Text: "User Weights"
+- 4 horizontal sliders with labels:
+  - Optimistic: w₁ = 0.8 (slider mostly right)
+  - Educational: w₂ = 0.6 (slider center-right)
+  - Urgent: w₃ = 0.2 (slider mostly left)
+  - Controversial: w₄ = 0.1 (slider far left)
+- Arrow pointing down
+
+MIDDLE ROW - SCORING FORMULA (Orange border #FF9800):
+- Large box showing the weighted average formula
+- Formula: (s₁×w₁ + s₂×w₂ + s₃×w₃ + s₄×w₄) / (w₁+w₂+w₃+w₄)
+- Show example calculation = 72%
+- Arrows from both Intelligence and Interface layers pointing into this box
+
+BOTTOM ROW - OUTPUT (Gray #757575):
+- Text: "Ranked News Feed"
+- List of 4 articles with percentage scores, sorted by score
+- 1. Article A (72%)
+- 2. Article B (68%)
+- 3. Article C (54%)
+- 4. Article D (31%)
+
+FOOTER - KEY INSIGHT:
+- Two side-by-side boxes
+- Left: "Engagement Feed: 65% Controversial"
+- Right: "Value-Sensitive Feed: User Choice"
+
+Style: Clean academic poster, white background, minimal text, clear arrows showing flow.
+Title at top: "Value-Sensitive News Ranking"
+```
+
+---
+
+## SIMPLIFIED VERSION (If space is limited)
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│                   VALUE-SENSITIVE NEWS RANKING                          │
+├────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│   DATA          BART CLASSIFICATION         USER WEIGHTS                │
+│   ────          ──────────────────          ────────────                │
+│   250           "Is this [VALUE]?"          Optimistic: 0.8             │
+│   Articles  →   → Optimistic: 0.85      →   Educational: 0.6            │
+│   8 Topics      → Educational: 0.72         Urgent: 0.2                 │
+│                 → Urgent: 0.45              Controversial: 0.1          │
+│                 → Controversial: 0.30                                   │
+│                                                 │                       │
+│                                                 ▼                       │
+│                        ┌────────────────────────────────────┐           │
+│                        │  Score = Σ(sᵢ × wᵢ) / Σ(wᵢ)       │           │
+│                        │       = 72% → RANK #1              │           │
+│                        └────────────────────────────────────┘           │
+│                                                                         │
+│   ENGAGEMENT: Fixed, 65% Controversial                                  │
+│   OURS: User-controlled, 176-position swings possible                   │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## CANVA/FIGMA STEP-BY-STEP
+
+1. **Canvas:** 1920 × 1080 px (16:9 presentation slide)
+
+2. **Title Bar:**
+   - "Value-Sensitive News Ranking" (36pt, bold)
+   - Subtitle: "From Engagement to User Values" (18pt, italic)
+
+3. **Three Top Boxes (equal width):**
+   - Blue box: DATA LAYER
+   - Purple box: INTELLIGENCE LAYER  
+   - Green box: INTERFACE LAYER
+
+4. **Intelligence Layer Detail:**
+   - Add text box: "Example: 'Scientists discover cure...'"
+   - Add 4 lines showing hypothesis testing:
+     - "Optimistic? → 0.85"
+     - "Educational? → 0.72"
+     - "Urgent? → 0.45"
+     - "Controversial? → 0.30"
+
+5. **Interface Layer Detail:**
+   - Add 4 slider graphics (rectangles with circle handles)
+   - Position handles to show different weights
+   - Label each: "w₁ = 0.8", "w₂ = 0.6", etc.
+
+6. **Formula Box (center, below top row):**
+   - Orange border
+   - Show formula with actual numbers
+   - Result: "= 72%"
+
+7. **Output Box (bottom):**
+   - "Ranked Feed" header
+   - 4 article placeholders with scores
+
+8. **Arrows:**
+   - Add curved arrows connecting layers
+   - Data → Intelligence → Interface → Formula → Output
+
+---
+
+## VALIDATION CHECKLIST
 
 Before submitting, verify:
 
-- [ ] Can someone understand what the system does in 10 seconds?
-- [ ] Is the motivation clear (engagement → values)?
-- [ ] Are the 3 layers visually distinct?
-- [ ] Is there a feedback loop shown?
-- [ ] Are the 4 value dimensions visible?
-- [ ] Is it readable from 6 feet away (presentation test)?
-- [ ] Does it fit on one slide?
+- [ ] Can you see HOW classification works? (hypothesis testing)
+- [ ] Are the 4 scores (s₁, s₂, s₃, s₄) clearly shown?
+- [ ] Are the 4 weights (w₁, w₂, w₃, w₄) clearly shown with sliders?
+- [ ] Is the formula visible and understandable?
+- [ ] Is there an example calculation?
+- [ ] Does the output show ranked articles?
+- [ ] Is the motivation clear (engagement vs values)?
 
 ---
 
-## FINAL TIP
+## CAPTION (Use with figure)
 
-> **The visual abstract should answer these questions at a glance:**
-> 1. What goes IN? (News articles)
-> 2. What does the AI DO? (Score on 4 values)
-> 3. What does the USER control? (Sliders)
-> 4. What comes OUT? (Personalized ranked feed)
-> 5. WHY is this better? (Values > Engagement)
+> **Visual Abstract:** The Value-Sensitive News Ranking Pipeline. (1) The Data Layer fetches 250 articles from NewsAPI across 8 topics. (2) The Intelligence Layer uses BART zero-shot classification to score each article by asking "Is this [Optimistic/Educational/Urgent/Controversial]?" and recording entailment probabilities. (3) The Interface Layer allows users to set weight values (w₁–w₄) via sliders. (4) The Scoring Formula computes a weighted average: Σ(score × weight) / Σ(weights), producing a final percentage that determines article ranking. Unlike engagement-optimized feeds that concentrate 65% on controversial content, our system allows 176-position ranking swings based on user values.
 
 ---
 
-_Prompt created: November 25, 2024_  
+_Prompt v2 created: November 25, 2024_  
 _For CMPT419 Visual Abstract (2 points)_
-
