@@ -4,131 +4,229 @@
 
 A news aggregation system that ranks articles based on **user-defined values** rather than engagement metrics.
 
+![Visual Abstract](visual_abstract.png)
+
 ---
 
-## 🎯 Project Vision
+## 🎯 What This Project Does
 
-Standard news algorithms optimize for clicks and engagement, often leading to "doom-scrolling" and filter bubbles. This project reimagines news ranking by allowing users to explicitly control what values matter to them—Optimism, Educational Value, Urgency, or Controversy—using AI-powered semantic scoring.
+Standard news algorithms optimize for clicks and engagement, leading to "doom-scrolling" and filter bubbles. This project reimagines news ranking by letting users explicitly control what values matter to them.
+
+**Instead of:** Algorithm decides what's "engaging" → You see controversial/urgent content  
+**With this system:** You choose your values → You see content that matches YOUR priorities
+
+---
+
+## 🔬 Key Research Findings
+
+Analysis of **250 real news articles** revealed:
+
+| Finding | Insight |
+|---------|---------|
+| **Mood Swing Effect** | Same articles can swing **176 positions** in ranking based on user values |
+| **Ghost Data** | **72% of articles** never appear in Top 10, regardless of settings |
+| **Topic Bias** | Politics is 90% Controversial, Education is 73% Educational |
+| **Value Trade-offs** | Optimistic and Controversial are negatively correlated (r=-0.35) |
+
+---
 
 ## ✨ Features
 
-- 🤖 **Zero-Shot Classification**: Uses BART-large-MNLI to semantically score articles
-- 🎚️ **User-Controlled Values**: Real-time slider-based ranking controls
+- 🤖 **Zero-Shot Classification**: BART-large-MNLI scores articles on 4 value dimensions
+- 🎚️ **User-Controlled Values**: Real-time slider-based ranking (Optimistic, Educational, Urgent, Controversial)
 - 📰 **Live News Data**: Pulls from NewsAPI across any topic
-- 📊 **Transparent Scoring**: Visual breakdown of why each article ranked where it did
-- 🔄 **Instant Re-ranking**: Results update in real-time as you adjust values
-
-## 🏗️ Architecture
-
-```
-NewsAPI → Value Scoring Engine (BART) → User Interface (Streamlit)
-```
-
-1. **Data Layer**: Fetch articles from NewsAPI
-2. **Intelligence Layer**: Score articles against value dimensions using zero-shot classification
-3. **Interface Layer**: Interactive Streamlit dashboard with value sliders
-
-## 🚀 Installation
-
-### Prerequisites
-- Python 3.8+
-- NewsAPI key (free at https://newsapi.org/)
-
-### Setup
-
-```bash
-# Clone the repository
-git clone <your-repo-url>
-cd value-news-feed
-
-# Create virtual environment
-python -m venv venv
-
-# Activate virtual environment
-# Windows:
-venv\Scripts\activate
-# Mac/Linux:
-source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Configure API key
-copy .env.example .env
-# Edit .env and add your NewsAPI key
-```
-
-## 📖 Usage
-
-```bash
-# Run the Streamlit app
-streamlit run app.py
-```
-
-Then:
-1. Enter your NewsAPI key (or leave blank for mock data)
-2. Search for a topic (e.g., "Climate Change", "Technology")
-3. Adjust the value sliders to prioritize what matters to you
-4. Watch articles re-rank in real-time!
-
-## 🎓 Connection to Course Concepts
-
-This project operationalizes:
-- **Human-Centered AI** (Shneiderman): High control + high automation
-- **Value-Sensitive Design** (Zhu et al.): Embedding human values in algorithms
-- **Data-Centric AI** (Mazumder): Same data, different outcomes based on values
-- **Training Data Influence** (Hammoudeh & Lowd): Acknowledging pre-trained model biases
-
-## 📊 Key Findings
-
-The "Mood Swing" experiment demonstrates how the same dataset produces radically different realities:
-- **Optimism = 100**: "Solar innovations could reverse climate change"
-- **Urgency = 100**: "Climate catastrophe: Scientists warn of tipping points"
-
-This reveals the power of algorithmic ranking in shaping our information environment.
-
-## 🤔 Limitations & Future Work
-
-**Current Limitations:**
-- Assumes users know their own values
-- BART model may have biases from training data
-- Value labels are Western-centric
-- Doesn't prevent filter bubbles (users might over-optimize)
-
-**Future Directions:**
-- Personalized value presets
-- Multi-stakeholder perspectives (CARE principles)
-- Longitudinal study: Do user values change over time?
-- User studies to validate value labels
-
-## 📝 Technical Details
-
-**Zero-Shot Classification Formula:**
-
-```
-FinalScore = Σ(P(value_i | article) × w_i)
-where w_i = slider_value_i / 100
-```
-
-**Libraries Used:**
-- `streamlit`: Interactive UI
-- `transformers`: BART model for zero-shot classification
-- `requests`: NewsAPI integration
-- `pandas`: Data manipulation
-- `plotly`: Visualizations
-
-## 📄 License
-
-MIT License - see LICENSE file for details
-
-## 🙏 Acknowledgments
-
-- Course: CMPT419 - Human & Data-Centered AI
-- NewsAPI for data access
-- HuggingFace for pre-trained models
-- Course readings that inspired this work
+- 📊 **Transparent Scoring**: See why each article ranked where it did
+- 🔄 **Instant Re-ranking**: Results update in real-time as you adjust sliders
 
 ---
 
-**Built with ❤️ for a more value-aligned information ecosystem**
+## 🚀 Quick Start (One Command)
 
+### Prerequisites
+- Python 3.8+
+- (Optional) NewsAPI key from https://newsapi.org/ - works without it using demo data
+
+### Installation & Run
+
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/value-news-feed.git
+cd value-news-feed
+
+# Create and activate virtual environment
+python -m venv venv
+venv\Scripts\activate        # Windows
+# source venv/bin/activate   # Mac/Linux
+
+# Install all dependencies
+pip install -r requirements.txt
+
+# Run the app
+streamlit run app.py
+```
+
+**That's it!** The app will open in your browser at `http://localhost:8501`
+
+---
+
+## 📖 How to Use
+
+1. **Enter NewsAPI Key** (optional) - Leave blank to use demo data with 66 mock articles
+2. **Search for a topic** - e.g., "Climate Change", "Technology", "Sports"
+3. **Adjust the value sliders**:
+   - **Optimistic**: Prioritize positive, solution-focused content
+   - **Educational**: Prioritize informative, explanatory content
+   - **Urgent**: Prioritize breaking news, time-sensitive content
+   - **Controversial**: Prioritize debate-provoking, polarizing content
+4. **Watch articles re-rank in real-time!**
+
+### Presets
+Use built-in presets for common scenarios:
+- **Morning Motivation**: High Optimistic + Educational
+- **Lifelong Learner**: High Educational, balanced others
+- **Breaking News**: High Urgent + Controversial
+- **Debate Club**: High Controversial + Educational
+
+---
+
+## 🏗️ System Architecture
+
+```
+┌─────────────┐      ┌─────────────────┐      ┌─────────────────┐
+│ DATA LAYER  │      │ INTELLIGENCE    │      │ INTERFACE LAYER │
+│             │      │ LAYER           │      │                 │
+│ NewsAPI.org │ ──►  │ BART Zero-Shot  │ ──►  │ User Weights    │
+│ 250 Articles│      │ Classification  │      │ w₁, w₂, w₃, w₄  │
+│ 8 Topics    │      │ → 4 Scores      │      │ (Sliders)       │
+└─────────────┘      └────────┬────────┘      └────────┬────────┘
+                              │                        │
+                              ▼                        ▼
+                    ┌──────────────────────────────────────┐
+                    │         SCORING FORMULA              │
+                    │  Score = Σ(sᵢ × wᵢ) / Σ(wᵢ)         │
+                    └──────────────────────────────────────┘
+                                       │
+                                       ▼
+                              ┌─────────────────┐
+                              │  RANKED FEED    │
+                              │  (Sorted by     │
+                              │   Final Score)  │
+                              └─────────────────┘
+```
+
+---
+
+## 📁 Project Structure
+
+```
+value-news-feed/
+├── app.py                  # Main Streamlit application
+├── classifier.py           # BART zero-shot scoring engine
+├── data_loader.py          # NewsAPI integration + mock data
+├── requirements.txt        # Python dependencies
+├── visual_abstract.png     # System architecture diagram
+│
+├── analysis/               # Analysis results (JSON)
+│   ├── scored_articles_dataset.json
+│   ├── engagement_vs_values.json
+│   └── ...
+│
+├── reports/figures/        # Generated visualizations
+│   ├── fig1_bart_bias.png
+│   ├── analysis_a1_ghost_by_topic.png
+│   └── ...
+│
+├── scripts/                # Analysis & figure generation
+│   ├── generate_figures.py
+│   └── ...
+│
+├── tests/                  # Analysis scripts
+│   ├── analysis_ghost_data.py
+│   └── ...
+│
+└── docs/                   # Documentation
+    ├── for_report/         # Academic report materials
+    └── guides/             # User guides
+```
+
+---
+
+## 📊 Sample Figures
+
+### BART Model Bias
+The AI scores news as 77% Urgent/Controversial but only 11% Optimistic:
+
+![BART Bias](reports/figures/fig1_bart_bias.png)
+
+### Ghost Data: What You Never See
+72% of articles never appear in Top 10, regardless of your settings:
+
+![Ghost Data](reports/figures/analysis_a1_ghost_by_topic.png)
+
+---
+
+## 🎓 Academic Context
+
+**Course:** CMPT 419 - Human-Centered and Data-Centered AI/ML
+
+This project operationalizes concepts from:
+- **Human-Centered AI** (Shneiderman): High control + high automation
+- **Value-Sensitive Design** (Zhu et al.): Embedding human values in algorithms
+- **Data-Centric AI** (Mazumder): Same data, different outcomes based on evaluation criteria
+- **Training Data Influence** (Hammoudeh & Lowd): Pre-trained model biases constrain user agency
+- **Data Cascades** (Sambasivan): Upstream decisions propagate downstream
+
+---
+
+## 📝 Technical Details
+
+### Zero-Shot Classification
+Each article is scored by asking BART: "Is this text [Optimistic/Educational/Urgent/Controversial]?"
+
+```python
+# Scoring formula
+Final_Score = (s₁×w₁ + s₂×w₂ + s₃×w₃ + s₄×w₄) / (w₁ + w₂ + w₃ + w₄)
+
+# Where:
+# s₁-s₄ = BART probability scores (0-100%)
+# w₁-w₄ = User slider weights (0-100)
+```
+
+### Dependencies
+| Package | Purpose |
+|---------|---------|
+| `streamlit` | Interactive web UI |
+| `transformers` | BART model for classification |
+| `torch` | PyTorch backend |
+| `requests` | NewsAPI integration |
+| `pandas` | Data manipulation |
+| `matplotlib` | Static visualizations |
+| `plotly` | Interactive charts |
+
+---
+
+## 🤔 Limitations
+
+- **Training Data Bias**: BART learned "news = crisis" from its corpus, limiting optimistic scores
+- **Western-Centric Values**: Value labels may not translate across cultures
+- **No User Studies**: System not validated with real users yet
+- **Doesn't Prevent Bubbles**: Users might over-optimize for single values
+
+---
+
+## 📄 License
+
+MIT License - see [LICENSE](LICENSE) file
+
+---
+
+## 🙏 Acknowledgments
+
+- **Course**: CMPT 419 - Human & Data-Centered AI (Simon Fraser University)
+- **NewsAPI**: Real-time news data access
+- **HuggingFace**: Pre-trained BART model
+- **Course Readings**: Chancellor, Shneiderman, Sambasivan, Zhu, Mazumder, Hammoudeh & Lowd
+
+---
+
+**Built for a more value-aligned information ecosystem** 🌍

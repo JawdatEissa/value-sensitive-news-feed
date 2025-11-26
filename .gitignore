@@ -1,17 +1,18 @@
-# Python
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-.Python
-venv/
-env/
-ENV/
 
-# Environment variables
+# Environment variables (contains API keys)
 .env
 
-# IDEs
+# IDE
 .vscode/
 .idea/
 *.swp
@@ -21,16 +22,13 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Project specific
-assets/*.png
-assets/*.jpg
-assets/*.mp4
-!assets/.gitkeep
+# Jupyter
+.ipynb_checkpoints/
 
-# Streamlit
-.streamlit/
+# Model cache (large files)
+.cache/
 
-# Testing
-.pytest_cache/
+# Temporary files
+*.tmp
+*.temp
 *.log
-
