@@ -6,13 +6,13 @@
 
 ## Rubric Requirements (What We Must Hit)
 
-| Requirement                     | How We Address It                                              |
-| ------------------------------- | -------------------------------------------------------------- |
-| "Clear concise visual"          | Clean 3-layer architecture with formula shown                  |
-| "Explains what project does"    | Shows Data → Classification Example → Weighting → Ranked Feed  |
-| "Explains motivation"           | Contrast "Engagement Feed" vs "Value-Sensitive Feed"           |
-| "Feedback loop or architecture" | User weights → scoring formula → re-ranking                    |
-| "Centerpiece for presentation"  | Bold, readable, shows the math clearly                         |
+| Requirement                     | How We Address It                                             |
+| ------------------------------- | ------------------------------------------------------------- |
+| "Clear concise visual"          | Clean 3-layer architecture with formula shown                 |
+| "Explains what project does"    | Shows Data → Classification Example → Weighting → Ranked Feed |
+| "Explains motivation"           | Contrast "Engagement Feed" vs "Value-Sensitive Feed"          |
+| "Feedback loop or architecture" | User weights → scoring formula → re-ranking                   |
+| "Centerpiece for presentation"  | Bold, readable, shows the math clearly                        |
 
 ---
 
@@ -21,70 +21,76 @@
 ### Full Visual Abstract Layout
 
 ```
-┌──────────────────────────────────────────────────────────────────────────────────────────┐
-│                         VALUE-SENSITIVE NEWS RANKING                                      │
-│              "From Engagement Optimization to User-Defined Values"                        │
-├──────────────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                           │
-│  ┌─────────────────┐      ┌────────────────────────────────┐      ┌───────────────────┐  │
-│  │   DATA LAYER    │      │      INTELLIGENCE LAYER        │      │  INTERFACE LAYER  │  │
-│  │                 │      │                                │      │                   │  │
-│  │   [API Icon]    │      │   BART Zero-Shot Classification│      │   User Weights    │  │
-│  │                 │      │                                │      │                   │  │
-│  │  NewsAPI.org    │ ───► │   Example Article:             │      │  Optimistic ──●── │  │
-│  │                 │      │   "Scientists discover cure"   │      │     w₁ = 0.8      │  │
-│  │  250 Articles   │      │                                │      │                   │  │
-│  │  8 Topics       │      │   ┌─────────────────────────┐  │      │  Educational ──●─ │  │
-│  │                 │      │   │ "Is this Optimistic?"   │  │      │     w₂ = 0.6      │  │
-│  │  • Technology   │      │   │    → Score: 0.85        │  │      │                   │  │
-│  │  • Politics     │      │   │                         │  │      │  Urgent ─●─────── │  │
-│  │  • Health       │      │   │ "Is this Educational?"  │  │      │     w₃ = 0.2      │  │
-│  │  • Climate      │      │   │    → Score: 0.72        │  │      │                   │  │
-│  │  • Economy      │      │   │                         │  │      │  Controversial ●─ │  │
-│  │  • Science      │      │   │ "Is this Urgent?"       │  │      │     w₄ = 0.1      │  │
-│  │  • Education    │      │   │    → Score: 0.45        │  │      │                   │  │
-│  │  • Sports       │      │   │                         │  │      └─────────┬─────────┘  │
-│  │                 │      │   │ "Is this Controversial?"│  │                │            │
-│  └─────────────────┘      │   │    → Score: 0.30        │  │                │            │
-│                           │   └─────────────────────────┘  │                │            │
-│                           │                                │                ▼            │
-│                           │   Output: [0.85, 0.72, 0.45, 0.30]              │            │
-│                           │              s₁    s₂    s₃    s₄              │            │
-│                           └────────────────────┬───────────┘                │            │
-│                                                │                            │            │
-│                                                ▼                            │            │
-│                           ┌────────────────────────────────────────────────┐│            │
-│                           │              SCORING FORMULA                   ││            │
-│                           │                                                ││            │
-│                           │   Final Score = (s₁×w₁ + s₂×w₂ + s₃×w₃ + s₄×w₄)│◄───────────┘│
-│                           │                 ─────────────────────────────  │             │
-│                           │                        w₁ + w₂ + w₃ + w₄       │             │
-│                           │                                                │             │
-│                           │   = (0.85×0.8 + 0.72×0.6 + 0.45×0.2 + 0.30×0.1)│             │
-│                           │     ─────────────────────────────────────────  │             │
-│                           │                  0.8 + 0.6 + 0.2 + 0.1         │             │
-│                           │                                                │             │
-│                           │   = 1.222 / 1.7 = 0.72 (72%)                   │             │
-│                           └────────────────────────────────────────────────┘             │
-│                                                │                                          │
-│                                                ▼                                          │
-│                           ┌────────────────────────────────────────────────┐             │
-│                           │              RANKED NEWS FEED                  │             │
-│                           │                                                │             │
-│                           │   1. "Scientists discover cure..."    (72%)    │             │
-│                           │   2. "New education policy..."        (68%)    │             │
-│                           │   3. "Climate summit results..."      (54%)    │             │
-│                           │   4. "Political debate heats up..."   (31%)    │             │
-│                           └────────────────────────────────────────────────┘             │
-│                                                                                           │
-├──────────────────────────────────────────────────────────────────────────────────────────┤
-│  KEY INSIGHT                                                                              │
-│  ┌─────────────────────────────────┐         ┌─────────────────────────────────┐         │
-│  │     ENGAGEMENT FEED             │         │     VALUE-SENSITIVE FEED        │         │
-│  │     Fixed algorithm             │   vs    │     User controls weights       │         │
-│  │     65% Controversial content   │         │     Up to 176-position swings   │         │
-│  └─────────────────────────────────┘         └─────────────────────────────────┘         │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                                                                  │
+│                              VALUE-SENSITIVE NEWS RANKING                                        │
+│                   "From Engagement Optimization to User-Defined Values"                          │
+│                                                                                                  │
+├─────────────────────────────────────────────────────────────────────────────────────────────────┤
+│                                                                                                  │
+│                                                                                                  │
+│  ┌─────────────────┐            ┌────────────────────────────────┐            ┌───────────────────┐
+│  │                 │            │                                │            │                   │
+│  │   DATA LAYER    │            │      INTELLIGENCE LAYER        │            │  INTERFACE LAYER  │
+│  │                 │            │                                │            │                   │
+│  │   [API Icon]    │            │   BART Zero-Shot Classification│            │   User Weights    │
+│  │                 │            │                                │            │                   │
+│  │  NewsAPI.org    │            │   Example Article:             │            │  Optimistic ──●── │
+│  │                 │  ────────► │   "Scientists discover cure"   │            │     w₁ = 0.8      │
+│  │  250 Articles   │            │                                │            │                   │
+│  │  8 Topics       │            │   ┌─────────────────────────┐  │            │  Educational ──●─ │
+│  │                 │            │   │ "Is this Optimistic?"   │  │            │     w₂ = 0.6      │
+│  │  • Technology   │            │   │    → Score: 0.85        │  │            │                   │
+│  │  • Politics     │            │   │                         │  │            │  Urgent ─●─────── │
+│  │  • Health       │            │   │ "Is this Educational?"  │  │            │     w₃ = 0.2      │
+│  │  • Climate      │            │   │    → Score: 0.72        │  │            │                   │
+│  │  • Economy      │            │   │                         │  │            │  Controversial ●─ │
+│  │  • Science      │            │   │ "Is this Urgent?"       │  │            │     w₄ = 0.1      │
+│  │  • Education    │            │   │    → Score: 0.45        │  │            │                   │
+│  │  • Sports       │            │   │                         │  │  ────────► └─────────┬─────────┘
+│  │                 │            │   │ "Is this Controversial?"│  │                      │
+│  └─────────────────┘            │   │    → Score: 0.30        │  │                      │
+│                                 │   └─────────────────────────┘  │                      │
+│                                 │                                │                      │
+│                                 │   Output: [0.85, 0.72, 0.45, 0.30]                    │
+│                                 │              s₁    s₂    s₃    s₄                    │
+│                                 └────────────────────┬───────────┘                      │
+│                                                      │                                  │
+│                                                      │                                  │
+│                                                      ▼                                  │
+│                                                                                         │
+│                      ┌──────────────────────────────────────────────────────┐           │
+│                      │                                                      │           │
+│                      │                  SCORING FORMULA                     │           │
+│                      │                                                      │◄──────────┘
+│                      │   Final Score = (s₁×w₁ + s₂×w₂ + s₃×w₃ + s₄×w₄)      │
+│                      │                 ─────────────────────────────────    │
+│                      │                        w₁ + w₂ + w₃ + w₄             │
+│                      │                                                      │
+│                      │   = (0.85×0.8 + 0.72×0.6 + 0.45×0.2 + 0.30×0.1)      │
+│                      │     ─────────────────────────────────────────────    │
+│                      │                  0.8 + 0.6 + 0.2 + 0.1               │
+│                      │                                                      │
+│                      │   = 1.23 / 1.7 = 0.72 (72%)                          │
+│                      │                                                      │
+│                      └──────────────────────────────────────────────────────┘
+│                                                      │
+│                                                      │
+│                                                      ▼
+│                                                                                         
+│                      ┌──────────────────────────────────────────────────────┐
+│                      │                                                      │
+│                      │                 RANKED NEWS FEED                     │
+│                      │                                                      │
+│                      │   1. "Scientists discover cure..."         (72%)     │
+│                      │   2. "New education policy..."             (68%)     │
+│                      │   3. "Climate summit results..."           (54%)     │
+│                      │   4. "Political debate heats up..."        (31%)     │
+│                      │                                                      │
+│                      └──────────────────────────────────────────────────────┘
+│                                                                                                  │
+│                                                                                                  │
+└─────────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -96,6 +102,7 @@
 **Purpose:** Show data source
 
 **Content:**
+
 - NewsAPI.org logo or API icon
 - "250 Real Articles"
 - "8 Topics" with bullet list:
@@ -115,6 +122,7 @@
 **Header:** "BART Zero-Shot Classification"
 
 **Example Box:**
+
 ```
 Example Article: "Scientists discover cure for rare disease"
 
@@ -145,12 +153,13 @@ Output Scores: [s₁, s₂, s₃, s₄]
 
 ```
 Optimistic     ──────────●──  w₁ = 0.8
-Educational    ────────●────  w₂ = 0.6  
+Educational    ────────●────  w₂ = 0.6
 Urgent         ──●──────────  w₃ = 0.2
 Controversial  ●────────────  w₄ = 0.1
 ```
 
 **Key elements:**
+
 - 4 horizontal slider bars
 - Slider position shows weight value
 - Weight label (w₁, w₂, etc.) next to each
@@ -168,7 +177,7 @@ Controversial  ●────────────  w₄ = 0.1
 
 ```
                     SCORING FORMULA
-                    
+
     Final Score = (s₁ × w₁) + (s₂ × w₂) + (s₃ × w₃) + (s₄ × w₄)
                   ─────────────────────────────────────────────
                            w₁ + w₂ + w₃ + w₄
@@ -177,11 +186,11 @@ Controversial  ●────────────  w₄ = 0.1
     = (0.85 × 0.8) + (0.72 × 0.6) + (0.45 × 0.2) + (0.30 × 0.1)
       ─────────────────────────────────────────────────────────
                       0.8 + 0.6 + 0.2 + 0.1
-    
+
     = 0.68 + 0.43 + 0.09 + 0.03
       ─────────────────────────
               1.7
-    
+
     = 1.23 / 1.7 = 0.72 (72%)
 ```
 
@@ -194,6 +203,7 @@ Controversial  ●────────────  w₄ = 0.1
 **Purpose:** Show the output
 
 **Content:**
+
 ```
 RANKED NEWS FEED (by Final Score)
 
@@ -255,12 +265,7 @@ BOTTOM ROW - OUTPUT (Gray #757575):
 - 3. Article C (54%)
 - 4. Article D (31%)
 
-FOOTER - KEY INSIGHT:
-- Two side-by-side boxes
-- Left: "Engagement Feed: 65% Controversial"
-- Right: "Value-Sensitive Feed: User Choice"
-
-Style: Clean academic poster, white background, minimal text, clear arrows showing flow.
+Style: Clean academic poster, white background, generous spacing between elements, minimal text, clear arrows showing flow. NO footer or legend needed.
 Title at top: "Value-Sensitive News Ranking"
 ```
 
@@ -269,27 +274,33 @@ Title at top: "Value-Sensitive News Ranking"
 ## SIMPLIFIED VERSION (If space is limited)
 
 ```
-┌────────────────────────────────────────────────────────────────────────┐
-│                   VALUE-SENSITIVE NEWS RANKING                          │
-├────────────────────────────────────────────────────────────────────────┤
-│                                                                         │
-│   DATA          BART CLASSIFICATION         USER WEIGHTS                │
-│   ────          ──────────────────          ────────────                │
-│   250           "Is this [VALUE]?"          Optimistic: 0.8             │
-│   Articles  →   → Optimistic: 0.85      →   Educational: 0.6            │
-│   8 Topics      → Educational: 0.72         Urgent: 0.2                 │
-│                 → Urgent: 0.45              Controversial: 0.1          │
-│                 → Controversial: 0.30                                   │
-│                                                 │                       │
-│                                                 ▼                       │
-│                        ┌────────────────────────────────────┐           │
-│                        │  Score = Σ(sᵢ × wᵢ) / Σ(wᵢ)       │           │
-│                        │       = 72% → RANK #1              │           │
-│                        └────────────────────────────────────┘           │
-│                                                                         │
-│   ENGAGEMENT: Fixed, 65% Controversial                                  │
-│   OURS: User-controlled, 176-position swings possible                   │
-└────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                                                                               │
+│                        VALUE-SENSITIVE NEWS RANKING                           │
+│                                                                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                               │
+│                                                                               │
+│   DATA                    BART CLASSIFICATION              USER WEIGHTS      │
+│   ────                    ──────────────────               ────────────      │
+│                                                                               │
+│   250                     "Is this [VALUE]?"               Optimistic: 0.8   │
+│   Articles      →         → Optimistic: 0.85        →      Educational: 0.6  │
+│   8 Topics                → Educational: 0.72              Urgent: 0.2       │
+│                           → Urgent: 0.45                   Controversial: 0.1│
+│                           → Controversial: 0.30                              │
+│                                                                  │           │
+│                                                                  ▼           │
+│                                                                               │
+│                      ┌────────────────────────────────────┐                  │
+│                      │                                    │                  │
+│                      │   Score = Σ(sᵢ × wᵢ) / Σ(wᵢ)      │                  │
+│                      │        = 72% → RANK #1             │                  │
+│                      │                                    │                  │
+│                      └────────────────────────────────────┘                  │
+│                                                                               │
+│                                                                               │
+└──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -299,15 +310,18 @@ Title at top: "Value-Sensitive News Ranking"
 1. **Canvas:** 1920 × 1080 px (16:9 presentation slide)
 
 2. **Title Bar:**
+
    - "Value-Sensitive News Ranking" (36pt, bold)
    - Subtitle: "From Engagement to User Values" (18pt, italic)
 
 3. **Three Top Boxes (equal width):**
+
    - Blue box: DATA LAYER
-   - Purple box: INTELLIGENCE LAYER  
+   - Purple box: INTELLIGENCE LAYER
    - Green box: INTERFACE LAYER
 
 4. **Intelligence Layer Detail:**
+
    - Add text box: "Example: 'Scientists discover cure...'"
    - Add 4 lines showing hypothesis testing:
      - "Optimistic? → 0.85"
@@ -316,16 +330,19 @@ Title at top: "Value-Sensitive News Ranking"
      - "Controversial? → 0.30"
 
 5. **Interface Layer Detail:**
+
    - Add 4 slider graphics (rectangles with circle handles)
    - Position handles to show different weights
    - Label each: "w₁ = 0.8", "w₂ = 0.6", etc.
 
 6. **Formula Box (center, below top row):**
+
    - Orange border
    - Show formula with actual numbers
    - Result: "= 72%"
 
 7. **Output Box (bottom):**
+
    - "Ranked Feed" header
    - 4 article placeholders with scores
 
